@@ -71,9 +71,37 @@
       "width_px": 1254,
       "height_px": 1254,
       "sha256": "d1615bb0552cfa6860ee3356a9430f805f00d890a38c8d32909b57af70a8043d",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message_attachment",
+        "source": "sediment://file_000000009cd48210b06468997c1815b0",
+        "document_title": "NativeTalking — Validation EN-CONTEXTE et préparation des SCÈNES",
+        "source_sha256": "1ebaf6f8d9a26ef8b22567b082bf76932f0f36205db8ce923796a170bcc19f0c",
+        "section": "1. Valider les références EN-CONTEXTE / ref-005 — chiot_contexte.png",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation fourni dans le document source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique en-contexte NativeTalking, pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Silhouette complète et reconnaissable.",
+          "Expression accueillante.",
+          "Grandes surfaces à colorier.",
+          "Hiérarchie entre le sujet principal et le décor.",
+          "Mise en contexte domestique : niche, gamelle et objets environnants."
+        ],
+        "restrictions": [
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva."
+        ],
+        "exceptions": [
+          {
+            "feature": "Hachures présentes dans la niche.",
+            "scope": "Uniquement cette référence ref-005 dans sa version identifiée par sha256.",
+            "restriction": "Ne constitue pas une autorisation générale d’ajouter des ombrages décoratifs."
+          }
+        ]
+      },
       "exif_orientation": null,
       "metadata_dpi": null
     },
@@ -85,9 +113,33 @@
       "width_px": 794,
       "height_px": 737,
       "sha256": "d87c767ea610dec2b25d40f94eafe1ce3955e944ff735924c0da4726c249b495",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message_attachment",
+        "source": "sediment://file_000000009cd48210b06468997c1815b0",
+        "document_title": "NativeTalking — Validation EN-CONTEXTE et préparation des SCÈNES",
+        "source_sha256": "1ebaf6f8d9a26ef8b22567b082bf76932f0f36205db8ce923796a170bcc19f0c",
+        "section": "1. Valider les références EN-CONTEXTE / ref-006 — gants_contexte.png",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation fourni dans le document source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique en-contexte NativeTalking, pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Narration visuelle et interactions entre personnages.",
+          "Objet de vocabulaire représenté dans une action compréhensible.",
+          "Expressions orientant le regard.",
+          "Détails caractéristiques des gants.",
+          "Intégration cohérente du paysage et des motifs décoratifs.",
+          "Mot cible identifiable sans être nécessairement l’élément le plus grand."
+        ],
+        "restrictions": [
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Motifs de flocons acceptés dans cette référence, sans devenir une règle générale."
+        ],
+        "exceptions": []
+      },
       "exif_orientation": 1,
       "metadata_dpi": [
         96.012,
@@ -102,9 +154,33 @@
       "width_px": 794,
       "height_px": 734,
       "sha256": "4ec815e65b205028de18c24543c0ce47b87a1c51bc6f9e2a1c6260a308332f14",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message_attachment",
+        "source": "sediment://file_000000009cd48210b06468997c1815b0",
+        "document_title": "NativeTalking — Validation EN-CONTEXTE et préparation des SCÈNES",
+        "source_sha256": "1ebaf6f8d9a26ef8b22567b082bf76932f0f36205db8ce923796a170bcc19f0c",
+        "section": "1. Valider les références EN-CONTEXTE / ref-007 — pluie_contexte.png",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation fourni dans le document source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique en-contexte NativeTalking, pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Phénomène naturel représenté par plusieurs indices visuels.",
+          "Gouttes, flaques et impacts circulaires.",
+          "Présence d’un personnage secondaire.",
+          "Cohérence entre le décor et le mot cible.",
+          "Composition narrative compréhensible.",
+          "Répétitions nécessaires à la représentation de la pluie autorisées."
+        ],
+        "restrictions": [
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Éléments de végétation acceptés dans cette référence."
+        ],
+        "exceptions": []
+      },
       "exif_orientation": 1,
       "metadata_dpi": [
         96.012,
@@ -119,9 +195,32 @@
       "width_px": 1254,
       "height_px": 1254,
       "sha256": "88806dbb14a08d6e5cae4ce08132ee199ff4919cfe12ed7513029f9a9c9516ca",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message_attachment",
+        "source": "sediment://file_000000009cd48210b06468997c1815b0",
+        "document_title": "NativeTalking — Validation EN-CONTEXTE et préparation des SCÈNES",
+        "source_sha256": "1ebaf6f8d9a26ef8b22567b082bf76932f0f36205db8ce923796a170bcc19f0c",
+        "section": "1. Valider les références EN-CONTEXTE / ref-008 — poirier_contexte.png",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation fourni dans le document source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique en-contexte de style et de narration NativeTalking, pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Formes arrondies et expressions joyeuses.",
+          "Interactions entre personnages.",
+          "Relation entre fruit et arbre.",
+          "Détails caractéristiques des poires et du feuillage.",
+          "Composition chaleureuse et narrative."
+        ],
+        "restrictions": [
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Ne pas utiliser comme modèle prioritaire de hiérarchie visuelle du mot « poirier » : l’arbre est partiellement hors cadre. Cette limite ne remet pas en cause la validation artistique."
+        ],
+        "exceptions": []
+      },
       "exif_orientation": null,
       "metadata_dpi": null
     },

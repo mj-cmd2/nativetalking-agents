@@ -39,12 +39,14 @@ Pour un cas exceptionnel justifié artistiquement, `art_director` peut proposer 
 
 ### Composition et complexité
 
-- Sujet principal immédiatement identifiable et visuellement dominant.
+- Sujet principal immédiatement identifiable et visuellement dominant ; en contexte, appliquer la précision ci-dessous sur l'identification du mot cible.
 - Silhouette lisible, proportions cohérentes et aucun élément important coupé.
 - Formes simples, grandes surfaces à colorier et détails intérieurs limités.
 - Composition aérée avec suffisamment d'espaces blancs.
 - Décor limité aux éléments utiles à la compréhension du sujet ou de la scène.
 - Aucun texte intégré directement dans les illustrations.
+
+**Identification du mot en contexte :** dans une illustration `en-contexte`, le mot cible doit être clairement identifiable sans nécessairement être l'élément le plus grand. La composition, les interactions entre personnages et les éléments du décor peuvent contribuer à sa compréhension. Les éléments narratifs doivent faciliter l'identification du vocabulaire sans créer d'ambiguïté excessive.
 
 **Trois catégories d'illustrations :**
 
