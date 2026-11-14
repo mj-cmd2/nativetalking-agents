@@ -41,10 +41,13 @@ Chaque illustration doit faciliter l'identification du mot représenté et donne
 - Décor limité aux éléments utiles à la compréhension du sujet ou de la scène.
 - Aucun texte intégré directement dans les illustrations.
 
-**Deux types d'illustrations :**
+**Trois catégories d'illustrations :**
 
-- **Sujet isolé :** un personnage ou objet principal, fond blanc, sans décor superflu.
-- **Scène contextualisée :** sujet principal mis en situation, décor simple et cohérent, sans surcharge visuelle.
+- **Solo (`solo`) :** un personnage ou objet principal isolé, fond blanc, sans décor superflu.
+- **En contexte (`en-contexte`) :** sujet ou mot principal mis en situation, avec des éléments de contexte utiles à son identification, dans un décor simple et cohérent, sans surcharge visuelle.
+- **Scène (`scene`) :** composition d'ensemble montrant plusieurs sujets ou interactions autour d'un thème commun, avec un décor simple et cohérent, sans surcharge visuelle.
+
+Le brief précise la catégorie, le sujet ou thème à représenter et les références validées applicables. Le nombre de sujets ne fixe pas à lui seul une catégorie ; les cas ambigus font l'objet d'un arbitrage humain. Cette distinction n'autorise aucune complexité ou densité supplémentaire au-delà des règles validées.
 
 ## 3. Dimensions et formats
 
@@ -57,8 +60,9 @@ Chaque illustration doit faciliter l'identification du mot représenté et donne
 
 ### Formats de création
 
-- Illustration isolée : ratio 1:1 lorsque prévu dans le brief.
-- Scène contextualisée : ratio 4:3 lorsque prévu dans le brief.
+- Solo : ratio 1:1 lorsque prévu dans le brief.
+- En contexte : ratio 4:3 lorsque prévu dans le brief.
+- Scène : ratio et orientation à préciser et à valider dans le brief ; aucun format par défaut n'est ajouté.
 
 Ces ratios correspondent à des formats de création et non nécessairement aux dimensions finales des pages.
 
