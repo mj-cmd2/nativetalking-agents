@@ -22,15 +22,19 @@
         "en-contexte"
       ],
       "type_plan_status": "proposed_not_started",
-      "status": "blocked_source_file",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
+      "status": "awaiting_production_authorization",
+      "source": "existing_project",
+      "source_reference": "assets/validated/solo/marmotte_solo_v1.png",
+      "approved_version": "v1",
+      "approved_asset_ids": [
+        "asset-marmotte-solo-v1"
+      ],
       "reference_candidates": [],
       "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "Solo approuvé signalé par l’utilisateur ; image visible dans le chat mais fichier exploitable absent. Ne pas régénérer."
+        "approved_production_asset": true,
+        "asset_id": "asset-marmotte-solo-v1",
+        "sha256": "a88b7e2279ceca7edcdbca5196f18cdf2b6252633bc72fa3f0621f29cdff0345",
+        "artistic_reference_note": "Solo final approuvé présent ; version en contexte non produite."
       },
       "canva_inventory": {
         "search_status": "reported_by_user_not_verified_here",
@@ -49,11 +53,12 @@
           }
         ],
         "validation_evidence": "L’utilisateur a explicitement signalé cette marmotte validée dans la conversation ; fichier exact à vérifier après réception.",
-        "manual_action": "Joindre le PNG original comme fichier téléchargeable ; contrôler la correspondance avec le média approuvé."
+        "manual_action": null
       },
       "notes": [
-        "Solo approuvé signalé par l’utilisateur ; image visible dans le chat mais fichier exploitable absent. Ne pas régénérer.",
-        "Toute version en contexte nécessite un nouveau contrôle qualité et une nouvelle validation humaine."
+        "Solo fourni dans Git par l’utilisateur, reçu et vérifié visuellement. Ne pas régénérer.",
+        "Source Canva rapportée, sans récupération automatique.",
+        "La génération en contexte reste suspendue jusqu’à autorisation explicite ; sa validation sera indépendante."
       ]
     },
     {

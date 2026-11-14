@@ -611,9 +611,25 @@
       "width_px": 1254,
       "height_px": 1254,
       "sha256": "f23177dba0a7fa008598e23be2ff5c3119afe30d59d701f2fd234021e923f9ee",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message",
+        "source": "Conversation NativeTalking — message utilisateur « Démarrage de la production du carnet montagne », section 1 : confirmation explicite de la validation de ref-016.",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Horodatage exact de la validation antérieure non fourni ; confirmation explicite dans le message courant."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique solo du hibou dans la version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Illustration solo du hibou approuvée comme référence artistique."
+        ],
+        "restrictions": [
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration Canva.",
+          "Ne pas assimiler automatiquement ce hibou à la chouette du carnet montagne."
+        ],
+        "exceptions": []
+      },
       "exif_orientation": null,
       "metadata_dpi": null
     },

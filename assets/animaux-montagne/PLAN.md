@@ -4,11 +4,11 @@ La liste exacte des 12 associations et leur ordre sont conservés dans `producti
 
 ## Inventaire
 
-La bibliothèque de production est créée vide : aucun des 12 mots n’a encore de fichier final local archivé. Les 17 images de `references/` ne sont pas transférées à cette bibliothèque.
+La bibliothèque contient désormais le solo approuvé de la marmotte, reçu dans Git et identifié dans le manifeste. Aucun fichier final local n’est encore archivé pour les 11 autres mots. Les 17 images de `references/` ne sont pas transférées à cette bibliothèque.
 
 | Mot | Référence locale possible (pas un asset final) | Canva |
 | --- | --- | --- |
-| La marmotte / The Marmot | Aucune référence locale ; solo approuvé signalé par l’utilisateur | L’hiver, DAHaLbY9tQ0, page 2, média MAHaLny0gFY : information rapportée, non vérifiée ici ; upload du fichier requis |
+| La marmotte / The Marmot | `assets/validated/solo/marmotte_solo_v1.png`, solo approuvé v1 | L’hiver, DAHaLbY9tQ0, page 2, média MAHaLny0gFY : provenance rapportée, non vérifiée directement ; fichier reçu via Git |
 | Le chien de berger / The Sheepdog | Chiens génériques : ref-005, ref-006, ref-009 ; aucune identité Sheepdog approuvée | Recherche bloquée, existence inconnue |
 | Le yak / The Yak | Aucun correspondant identifié | Recherche bloquée, existence inconnue |
 | L’élan / The Moose | Cervidés : ref-002, ref-011 ; ne prouvent pas une identité élan | Recherche bloquée, existence inconnue |
@@ -25,7 +25,7 @@ Les références collectives peuvent guider le style dans leurs limites validée
 
 ## Plan proposé
 
-1. Recevoir le fichier de marmotte, l’ouvrir, vérifier son identité et l’approbation de cette version ; l’archiver et renseigner le manifeste avec sa véritable empreinte. L’aperçu dans le chat ne remplace pas un fichier local exploitable.
+1. Réception du solo de marmotte effectuée : fichier ouvert, identité visuelle vérifiée, approbation et empreinte consignées. Attendre la validation du brief et l’accord de production avant toute nouvelle version.
 2. Résoudre l’accès Canva et inventorier les 11 autres mots avant de conclure à une nouvelle création. Pour chaque existant trouvé : design/page/média, preuve humaine et upload manuel du fichier. Le rapport de recherche d’une autre conversation doit rester distingué d’une vérification directe.
 3. Faire valider le brief technique et artistique : type, composition montagnarde, formats, résolution, marges et sources retenues. Ne pas assimiler les caractéristiques alpines des différents animaux ni inventer une espèce à partir du mot générique.
 4. Après autorisation de production, commencer par une marmotte en contexte pour tester la continuité avec le solo. Prévoir de nouveaux solos seulement pour les mots sans existant approuvé après inventaire, puis une version en contexte par mot selon le brief validé.

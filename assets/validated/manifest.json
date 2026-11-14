@@ -15,5 +15,39 @@
     "sha256": "Empreinte des octets du fichier approuvé.",
     "restrictions": "Liste des limites de réutilisation."
   },
-  "assets": []
+  "assets": [
+    {
+      "id": "asset-marmotte-solo-v1",
+      "word_fr": "La marmotte",
+      "word_en": "The Marmot",
+      "type": "solo",
+      "path": "assets/validated/solo/marmotte_solo_v1.png",
+      "approved_version": "v1",
+      "carnet_ids": [
+        "animaux-montagne"
+      ],
+      "provenance": "canva_uploaded",
+      "validation_status": "approved",
+      "validation_evidence": {
+        "source": "Conversation NativeTalking : marmotte explicitement signalée validée par l’utilisateur ; visuel fourni puis fichier ajouté par l’utilisateur dans Git au commit b3c14a7. Correspondance visuelle vérifiée après réception.",
+        "validated_at": null
+      },
+      "sha256": "a88b7e2279ceca7edcdbca5196f18cdf2b6252633bc72fa3f0621f29cdff0345",
+      "restrictions": [
+        "Approbation du solo uniquement ; une nouvelle version en contexte nécessite son propre contrôle qualité et sa validation humaine.",
+        "Ne vaut pas autorisation de modification Canva."
+      ],
+      "provenance_details": {
+        "design_id": "DAHaLbY9tQ0",
+        "page": 2,
+        "media_id": "MAHaLny0gFY",
+        "source_report": "Informations Canva transmises par l’utilisateur depuis une autre conversation, non vérifiées directement ici.",
+        "import_commit": "b3c14a7"
+      },
+      "notes": [
+        "PNG 1254 × 1254 pixels, ouvert et examiné visuellement.",
+        "Nom versionné marmotte_solo_v1.png ; v1 désigne la première version approuvée enregistrée dans la bibliothèque, sans prétendre à une version de génération Canva. Renommage sans altération des octets."
+      ]
+    }
+  ]
 }

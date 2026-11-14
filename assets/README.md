@@ -16,6 +16,8 @@ Nommer sans espaces ni accents : `marmotte_solo_v1.png`, `marmotte_montagne_cont
 
 Les modèles de `references/` restent séparés : validation comme référence artistique, approbation d’une illustration finale et autorisation d’intégration Canva sont trois décisions distinctes. L’archivage n’autorise ni publication GitHub ni modification Canva.
 
-## Marmotte attendue
+## Marmotte enregistrée
 
-Emplacement réservé : `validated/solo/marmotte_solo_v1.png` (aucun fichier image créé). La marmotte est signalée approuvée par l’utilisateur ; la provenance rapportée est le design Canva DAHaLbY9tQ0, page 2, média MAHaLny0gFY. Le visuel est visible dans le chat, mais aucun fichier image exploitable ni identifiant de téléchargement n’a été exposé à cette session. Pas d’entrée au manifeste avant réception des octets et confirmation de leur correspondance avec la version approuvée. Ne pas régénérer cette marmotte.
+`validated/solo/marmotte_solo_v1.png` est présent dans Git (ajout utilisateur au commit `b3c14a7`), ouvert et vérifié visuellement. Son entrée `asset-marmotte-solo-v1` documente la validation humaine, l’empreinte et la provenance rapportée : design Canva DAHaLbY9tQ0, page 2, média MAHaLny0gFY. Aucun téléchargement automatique n’a été effectué.
+
+Le fichier porte le nom versionné marmotte_solo_v1.png ; ses octets et son empreinte restent inchangés. La version approuvée v1 est enregistrée dans le manifeste. Le solo est disponible comme source prioritaire pour une future illustration en contexte, sans autorisation de génération ni validation implicite de cette future image.
