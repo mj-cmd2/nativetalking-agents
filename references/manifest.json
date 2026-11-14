@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-11-12",
+  "path_base": "repository_root",
+  "validation_policy": "Seule une confirmation humaine explicite et documentée de la version exacte et de son périmètre permet de passer à validated. Une modification des octets exige de réexaminer la validation.",
+  "references": [
+    {
+      "id": "ref-001",
+      "category": "couvertures",
+      "path": "references/couvertures/animaux_ferme_couverture.png",
+      "format": "PNG",
+      "width_px": 1055,
+      "height_px": 1491,
+      "sha256": "f9fd4abc4f863c4450aaee8104a09383e0e17f83374378a1da4767a9a85432d4",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": null,
+      "metadata_dpi": null
+    },
+    {
+      "id": "ref-002",
+      "category": "couvertures",
+      "path": "references/couvertures/animaux_forêt_couverture.png",
+      "format": "PNG",
+      "width_px": 1091,
+      "height_px": 1442,
+      "sha256": "d6f5eb77fc68f9daa9af3e398d07087a36d783b9e8994965fcdb6e9061b2f396",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": null,
+      "metadata_dpi": null
+    },
+    {
+      "id": "ref-003",
+      "category": "couvertures",
+      "path": "references/couvertures/automne_couverture.png",
+      "format": "PNG",
+      "width_px": 1122,
+      "height_px": 1402,
+      "sha256": "493ae8b306ab4c12f8613db7ce600e0c1bd2ec7154938cf0c66a293ede40385c",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": null,
+      "metadata_dpi": null
+    },
+    {
+      "id": "ref-004",
+      "category": "couvertures",
+      "path": "references/couvertures/halloween_couverture.png",
+      "format": "PNG",
+      "width_px": 795,
+      "height_px": 1123,
+      "sha256": "0a981cb4fe2faf7ee99cf7d43a04c03f108511f511df31e54440776df478b77e",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": 1,
+      "metadata_dpi": [
+        96.012,
+        96.012
+      ]
+    },
+    {
+      "id": "ref-005",
+      "category": "en-contexte",
+      "path": "references/illustrations/en-contexte/chiot_contexte.png",
+      "format": "PNG",
+      "width_px": 1254,
+      "height_px": 1254,
+      "sha256": "d1615bb0552cfa6860ee3356a9430f805f00d890a38c8d32909b57af70a8043d",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": null,
+      "metadata_dpi": null
+    },
+    {
+      "id": "ref-006",
+      "category": "en-contexte",
+      "path": "references/illustrations/en-contexte/gants_contexte.png",
+      "format": "PNG",
+      "width_px": 794,
+      "height_px": 737,
+      "sha256": "d87c767ea610dec2b25d40f94eafe1ce3955e944ff735924c0da4726c249b495",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": 1,
+      "metadata_dpi": [
+        96.012,
+        96.012
+      ]
+    },
+    {
+      "id": "ref-007",
+      "category": "en-contexte",
+      "path": "references/illustrations/en-contexte/pluie_contexte.png",
+      "format": "PNG",
+      "width_px": 794,
+      "height_px": 734,
+      "sha256": "4ec815e65b205028de18c24543c0ce47b87a1c51bc6f9e2a1c6260a308332f14",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": 1,
+      "metadata_dpi": [
+        96.012,
+        96.012
+      ]
+    },
+    {
+      "id": "ref-008",
+      "category": "en-contexte",
+      "path": "references/illustrations/en-contexte/poirier_contexte.png",
+      "format": "PNG",
+      "width_px": 1254,
+      "height_px": 1254,
+      "sha256": "88806dbb14a08d6e5cae4ce08132ee199ff4919cfe12ed7513029f9a9c9516ca",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": null,
+      "metadata_dpi": null
+    },
+    {
+      "id": "ref-009",
+      "category": "scene",
+      "path": "references/illustrations/scene/animaux_ferme_scene.png",
+      "format": "PNG",
+      "width_px": 677,
+      "height_px": 845,
+      "sha256": "640b2cc1c60801f7d9a83d7ccb464cd2e7327f0d6a0671e8d01bc52ff76e6ffd",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": 1,
+      "metadata_dpi": [
+        96.012,
+        96.012
+      ]
+    },
+    {
+      "id": "ref-010",
+      "category": "scene",
+      "path": "references/illustrations/scene/animaux_foret_scene_1.png",
+      "format": "PNG",
+      "width_px": 380,
+      "height_px": 507,
+      "sha256": "b674ea8ca0d562daf342912454cc18497bb4ab2e11b046a08cc7cf1d6daa4d98",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": 1,
+      "metadata_dpi": [
+        96.012,
+        96.012
+      ]
+    },
+    {
+      "id": "ref-011",
+      "category": "scene",
+      "path": "references/illustrations/scene/animaux_foret_scene_2.png",
+      "format": "PNG",
+      "width_px": 380,
+      "height_px": 507,
+      "sha256": "c7d361a9f1bb694be7bcef1ac932d6d46e7e8f4c894e82ec817ba1e0f9e79cc8",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": 1,
+      "metadata_dpi": [
+        96.012,
+        96.012
+      ]
+    },
+    {
+      "id": "ref-012",
+      "category": "scene",
+      "path": "references/illustrations/scene/animaux_foret_scene_3.png",
+      "format": "PNG",
+      "width_px": 380,
+      "height_px": 507,
+      "sha256": "a6d312eaba65a158e495e5b3ffa109331eaf46109b78be16c6849a1ba0d269d7",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": 1,
+      "metadata_dpi": [
+        96.012,
+        96.012
+      ]
+    },
+    {
+      "id": "ref-013",
+      "category": "scene",
+      "path": "references/illustrations/scene/halloween_scene.png",
+      "format": "PNG",
+      "width_px": 657,
+      "height_px": 876,
+      "sha256": "e2b9e553c8508070daf2e666274c371cbcd98057035c5461eacb2017c0518cad",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": 1,
+      "metadata_dpi": [
+        96.012,
+        96.012
+      ]
+    },
+    {
+      "id": "ref-014",
+      "category": "solo",
+      "path": "references/illustrations/solo/blaireau_solo.png",
+      "format": "PNG",
+      "width_px": 1536,
+      "height_px": 1024,
+      "sha256": "2ca9fcb1a06eef52515562d00de189626dbd4fbe2cbede34cbde98ebf6f1eeb2",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": null,
+      "metadata_dpi": null
+    },
+    {
+      "id": "ref-015",
+      "category": "solo",
+      "path": "references/illustrations/solo/herisson_solo.png",
+      "format": "PNG",
+      "width_px": 1101,
+      "height_px": 1429,
+      "sha256": "445ee5b15675d692434dee3dfa8d117fa21332791f2fa5a3be10fff85c38c219",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": null,
+      "metadata_dpi": null
+    },
+    {
+      "id": "ref-016",
+      "category": "solo",
+      "path": "references/illustrations/solo/hibou_solo.png",
+      "format": "PNG",
+      "width_px": 1254,
+      "height_px": 1254,
+      "sha256": "f23177dba0a7fa008598e23be2ff5c3119afe30d59d701f2fd234021e923f9ee",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": null,
+      "metadata_dpi": null
+    },
+    {
+      "id": "ref-017",
+      "category": "solo",
+      "path": "references/illustrations/solo/lapin_solo.png",
+      "format": "PNG",
+      "width_px": 1151,
+      "height_px": 1367,
+      "sha256": "4deffdef6ed052080f3a11c8823a579edf91fd7a4236afa70df149e4c7b42793",
+      "validation_status": "pending_validation",
+      "validation_evidence": null,
+      "validation_scope": null,
+      "exif_orientation": null,
+      "metadata_dpi": null
+    }
+  ]
+}
