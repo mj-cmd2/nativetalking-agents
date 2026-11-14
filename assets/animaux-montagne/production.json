@@ -21,20 +21,21 @@
         "solo",
         "en-contexte"
       ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_production_authorization",
+      "type_plan_status": "completed_for_solo_and_en_contexte",
+      "status": "approved",
       "source": "existing_project",
       "source_reference": "assets/validated/solo/marmotte_solo_v1.png",
-      "approved_version": "v1",
+      "approved_version": "v4",
       "approved_asset_ids": [
-        "asset-marmotte-solo-v1"
+        "asset-marmotte-solo-v1",
+        "asset-marmotte-montagne-contexte-v4"
       ],
       "reference_candidates": [],
       "project_inventory": {
         "approved_production_asset": true,
         "asset_id": "asset-marmotte-solo-v1",
         "sha256": "a88b7e2279ceca7edcdbca5196f18cdf2b6252633bc72fa3f0621f29cdff0345",
-        "artistic_reference_note": "Solo final approuvé présent ; version en contexte non produite."
+        "artistic_reference_note": "Solo approuvé v1 et version en contexte approuvée v4 archivés."
       },
       "canva_inventory": {
         "search_status": "reported_by_user_not_verified_here",
@@ -56,10 +57,19 @@
         "manual_action": null
       },
       "notes": [
-        "Solo fourni dans Git par l’utilisateur, reçu et vérifié visuellement. Ne pas régénérer.",
-        "Source Canva rapportée, sans récupération automatique.",
-        "La génération en contexte reste suspendue jusqu’à autorisation explicite ; sa validation sera indépendante."
-      ]
+        "Solo existant réutilisé, pas régénéré.",
+        "Production en contexte réellement déléguée ; QA par sous-agent distinct, trois corrections après initiale.",
+        "V4 explicitement approuvée par l’utilisateur puis archivée avec empreinte vérifiée.",
+        "Aucune intégration Canva ni publication GitHub autorisée par cette validation."
+      ],
+      "approved_versions": {
+        "solo": "v1",
+        "en-contexte": "v4"
+      },
+      "approved_files": {
+        "solo": "assets/validated/solo/marmotte_solo_v1.png",
+        "en-contexte": "assets/validated/en-contexte/marmotte_montagne_contexte_v4.png"
+      }
     },
     {
       "id": "montagne-02",
@@ -404,5 +414,6 @@
         "Toute version en contexte nécessite un nouveau contrôle qualité et une nouvelle validation humaine."
       ]
     }
-  ]
+  ],
+  "authorization_scope_note": "Aucune autorisation globale pour les autres mots. La marmotte en contexte a été spécifiquement autorisée, produite et approuvée v4 ; autres productions en attente."
 }

@@ -4,7 +4,7 @@ La liste exacte des 12 associations et leur ordre sont conservés dans `producti
 
 ## Inventaire
 
-La bibliothèque contient désormais le solo approuvé de la marmotte, reçu dans Git et identifié dans le manifeste. Aucun fichier final local n’est encore archivé pour les 11 autres mots. Les 17 images de `references/` ne sont pas transférées à cette bibliothèque.
+La bibliothèque contient le solo approuvé v1 et la marmotte en contexte approuvée v4, identifiés dans le manifeste. Aucun fichier final local n’est encore archivé pour les 11 autres mots. Les 17 images de `references/` ne sont pas transférées à cette bibliothèque.
 
 | Mot | Référence locale possible (pas un asset final) | Canva |
 | --- | --- | --- |
@@ -33,3 +33,7 @@ Les références collectives peuvent guider le style dans leurs limites validée
 6. Scène collective possible à discuter : marmotte et aigle dans un paysage montagnard. Composition, échelle et comportement à valider ; aucune scène ni couverture supplémentaire n’est commandée par ce plan.
 
 Canva : aucun outil de recherche, lecture ou export exposé ici. Délégation par rôles personnalisés dans Codex Web et génération par les sous-agents restent à tester. Aucune modification Canva ni production déclenchée. L’intégration attend des illustrations approuvées et une autorisation explicite portant sur les documents cibles.
+
+## Avancement de la marmotte
+
+Production spécifique autorisée et effectuée : v1 initiale puis trois corrections. V4 approuvée explicitement par l’utilisateur et copiée sans altération dans `assets/validated/en-contexte/marmotte_montagne_contexte_v4.png`. La texture intérieure du terrier est acceptée pour cette image seulement. Les autres mots et toute intégration Canva restent en attente d’autorisation ; la validation ne déclenche aucune publication GitHub.

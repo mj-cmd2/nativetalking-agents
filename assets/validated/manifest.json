@@ -48,6 +48,46 @@
         "PNG 1254 × 1254 pixels, ouvert et examiné visuellement.",
         "Nom versionné marmotte_solo_v1.png ; v1 désigne la première version approuvée enregistrée dans la bibliothèque, sans prétendre à une version de génération Canva. Renommage sans altération des octets."
       ]
+    },
+    {
+      "id": "asset-marmotte-montagne-contexte-v4",
+      "word_fr": "La marmotte",
+      "word_en": "The Marmot",
+      "type": "en-contexte",
+      "path": "assets/validated/en-contexte/marmotte_montagne_contexte_v4.png",
+      "approved_version": "v4",
+      "carnet_ids": [
+        "animaux-montagne"
+      ],
+      "provenance": "new_generation",
+      "validation_status": "approved",
+      "validation_evidence": {
+        "source_type": "user_message",
+        "source": "Conversation NativeTalking, après présentation de la v4 : « c’est validé, tu peux l’enregistrer ».",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Horodatage exact du message non disponible."
+      },
+      "sha256": "00dd19b16da2e327a52fa7de3c42ec3cbaf1b4d48bd952e73f01615c6423071f",
+      "restrictions": [
+        "Validation de cette version exacte uniquement ; ne vaut pas autorisation de modification Canva ni de publication GitHub.",
+        "Quelques traits de texture fonctionnelle dans l’intérieur du terrier sont acceptés pour cette illustration ; ne pas généraliser aux autres décors.",
+        "Aptitude à une taille physique d’impression non certifiée."
+      ],
+      "provenance_details": {
+        "source_asset_id": "asset-marmotte-solo-v1",
+        "base_work_version": "v2",
+        "generation_tool": "image_gen__imagegen",
+        "correction_attempt": 3,
+        "generation_trace": "assets/work/animaux-montagne/marmotte/marmotte_montagne_contexte_v4.trace.json",
+        "qa_agent": "/root/marmotte_reviewer_v4",
+        "qa_status": "APPROVED_QA"
+      },
+      "notes": [
+        "PNG RGB 1448 × 1086, paysage4:3 exact.",
+        "Marmotte debout sur pattes arrière, échelle réduite et composition aérée.",
+        "Fichier copié octet pour octet depuis la v4 présentée et approuvée ; v1 à v3 conservées comme travaux non approuvés."
+      ]
     }
   ]
 }
