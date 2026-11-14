@@ -218,9 +218,37 @@
       "width_px": 1536,
       "height_px": 1024,
       "sha256": "2ca9fcb1a06eef52515562d00de189626dbd4fbe2cbede34cbde98ebf6f1eeb2",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message_attachment",
+        "source": "sediment://file_00000000474082109b5666a13edde5f5",
+        "document_title": "NativeTalking — Validation des références SOLO",
+        "source_sha256": "546a1e9afb3e00e6395a51b02ac9cec08325339e90014490e3e851232394dfa9",
+        "section": "1. Décisions de validation / ref-014 — blaireau_solo.png",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Date exacte de validation non renseignée dans le document source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique SOLO NativeTalking, pour les seules caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Silhouette reconnaissable et posture naturelle sur quatre pattes.",
+          "Détails du pelage permettant de caractériser l’animal.",
+          "Expression souriante.",
+          "Composition isolée et lisibilité du sujet."
+        ],
+        "restrictions": [
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Les nuances grises acceptées sur cette référence ne constituent pas une règle générale."
+        ],
+        "exceptions": [
+          {
+            "feature": "Nuances grises du nez.",
+            "scope": "Uniquement cette référence ref-014 dans sa version identifiée par sha256.",
+            "restriction": "Ne pas reproduire ces nuances dans une nouvelle illustration sans dérogation humaine explicite, documentée et propre à cette illustration."
+          }
+        ]
+      },
       "exif_orientation": null,
       "metadata_dpi": null
     },
@@ -232,9 +260,31 @@
       "width_px": 1101,
       "height_px": 1429,
       "sha256": "445ee5b15675d692434dee3dfa8d117fa21332791f2fa5a3be10fff85c38c219",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message_attachment",
+        "source": "sediment://file_00000000474082109b5666a13edde5f5",
+        "document_title": "NativeTalking — Validation des références SOLO",
+        "source_sha256": "546a1e9afb3e00e6395a51b02ac9cec08325339e90014490e3e851232394dfa9",
+        "section": "1. Décisions de validation / ref-015 — herisson_solo.png",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Date exacte de validation non renseignée dans le document source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique SOLO NativeTalking, pour les seules caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Formes arrondies.",
+          "Expression joyeuse et yeux avec reflets.",
+          "Grandes zones principales à colorier.",
+          "Piquants caractéristiques du hérisson."
+        ],
+        "restrictions": [
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Les piquants répétés participent à l’identification de l’animal et ne sont pas assimilés à une texture décorative interdite ; les détails restent lisibles et adaptés au coloriage."
+        ],
+        "exceptions": []
+      },
       "exif_orientation": null,
       "metadata_dpi": null
     },
@@ -260,9 +310,32 @@
       "width_px": 1151,
       "height_px": 1367,
       "sha256": "4deffdef6ed052080f3a11c8823a579edf91fd7a4236afa70df149e4c7b42793",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message_attachment",
+        "source": "sediment://file_00000000474082109b5666a13edde5f5",
+        "document_title": "NativeTalking — Validation des références SOLO",
+        "source_sha256": "546a1e9afb3e00e6395a51b02ac9cec08325339e90014490e3e851232394dfa9",
+        "section": "1. Décisions de validation / ref-017 — lapin_solo.png",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Date exacte de validation non renseignée dans le document source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique SOLO NativeTalking, pour les seules caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Simplicité des formes.",
+          "Grandes surfaces à colorier.",
+          "Silhouette immédiatement identifiable.",
+          "Détails intérieurs limités.",
+          "Expression accueillante.",
+          "Petites surfaces noires localisées dans les yeux et la bouche acceptées sur cette référence."
+        ],
+        "restrictions": [
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva."
+        ],
+        "exceptions": []
+      },
       "exif_orientation": null,
       "metadata_dpi": null
     }

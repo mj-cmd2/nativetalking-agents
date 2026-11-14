@@ -20,17 +20,22 @@ Chaque illustration doit faciliter l'identification du mot représenté et donne
 
 ### Style et contours
 
-- Dessins exclusivement en noir et blanc, sur fond blanc uniforme.
+- Dessins par défaut en noir et blanc, sans nuances grises ni dégradés, sur fond blanc uniforme ; toute dérogation suit la procédure ci-dessous.
 - Traits noirs nets, réguliers et suffisamment épais pour le coloriage.
 - Contours extérieurs bien définis ; détails intérieurs plus fins si nécessaire.
 - Formes clairement délimitées et zones à colorier principalement fermées.
 - Personnages expressifs : yeux simples avec reflet blanc, sourcils discrets et petites bouches expressives lorsque le sujet s'y prête.
+- Détails nécessaires à l'identification autorisés, y compris les traits répétés (piquants, pelage, plumes, écailles, etc.), à condition de rester lisibles et adaptés au coloriage. Leur fonction et leur impact sur le coloriage doivent être évalués ; les traits répétés et les surfaces noires des yeux ne sont pas des défauts automatiques. Les petites surfaces noires localisées des yeux et de la bouche sont acceptées sur la référence lapin `ref-017`.
 
 **Interdictions :**
-- Gris, couleurs, dégradés, ombrages et aplats noirs importants.
+- Couleurs, nuances grises et dégradés hors dérogation validée ; ombrages purement décoratifs complexifiant inutilement le dessin et aplats noirs importants compromettant le coloriage.
 - Réalisme photographique, style manga ou cartoon excessivement exagéré.
-- Hachures, textures et traits irréguliers.
+- Hachures et textures purement décoratives complexifiant inutilement le dessin ; traits irréguliers. Les détails caractéristiques autorisés ci-dessus ne sont pas assimilés automatiquement à ces textures.
 - Détails miniatures ou éléments rendant le coloriage difficile.
+
+Pour un cas exceptionnel justifié artistiquement, `art_director` peut proposer une dérogation. Elle exige une validation humaine explicite, documentée et limitée à l'illustration concernée. Une exception ne devient jamais une règle générale sans nouvelle validation.
+
+**Exception documentée — `ref-014` (blaireau) :** les nuances grises du nez sont acceptées uniquement sur cette référence, dans la version identifiée par son empreinte dans `references/manifest.json`. Cette acceptation n'autorise pas leur utilisation dans les nouvelles illustrations. Les caractéristiques approuvées et restrictions des références sont consignées dans ce registre.
 
 ### Composition et complexité
 
