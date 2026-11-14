@@ -232,9 +232,33 @@
       "width_px": 677,
       "height_px": 845,
       "sha256": "640b2cc1c60801f7d9a83d7ccb464cd2e7327f0d6a0671e8d01bc52ff76e6ffd",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message",
+        "source": "Conversation NativeTalking — message utilisateur « Validation SCENE et analyse des COUVERTURES », section 1 « Valider les cinq scènes ».",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation disponible dans le message source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique SCENE NativeTalking pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Composition collective.",
+          "Variété des animaux et des postures."
+        ],
+        "restrictions": [
+          "Validation artistique uniquement : ne certifie pas l’aptitude à l’impression.",
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Ne pas généraliser les exceptions propres à cette référence."
+        ],
+        "exceptions": [
+          {
+            "feature": "Détails de la grange et du décor acceptés uniquement pour cette référence, sans constituer une norme générale.",
+            "scope": "Uniquement cette référence ref-009 dans sa version identifiée par sha256.",
+            "restriction": "Ne constitue pas une règle générale pour les nouvelles illustrations."
+          }
+        ]
+      },
       "exif_orientation": 1,
       "metadata_dpi": [
         96.012,
@@ -249,9 +273,32 @@
       "width_px": 380,
       "height_px": 507,
       "sha256": "b674ea8ca0d562daf342912454cc18497bb4ab2e11b046a08cc7cf1d6daa4d98",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message",
+        "source": "Conversation NativeTalking — message utilisateur « Validation SCENE et analyse des COUVERTURES », section 1 « Valider les cinq scènes ».",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation disponible dans le message source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique SCENE NativeTalking pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Répartition lisible des animaux entre le sol et les branches."
+        ],
+        "restrictions": [
+          "Validation artistique uniquement : ne certifie pas l’aptitude à l’impression.",
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Ne pas généraliser les exceptions propres à cette référence."
+        ],
+        "exceptions": [
+          {
+            "feature": "Densité de végétation acceptée uniquement pour cette scène.",
+            "scope": "Uniquement cette référence ref-010 dans sa version identifiée par sha256.",
+            "restriction": "Ne constitue pas une règle générale pour les nouvelles illustrations."
+          }
+        ]
+      },
       "exif_orientation": 1,
       "metadata_dpi": [
         96.012,
@@ -266,9 +313,28 @@
       "width_px": 380,
       "height_px": 507,
       "sha256": "c7d361a9f1bb694be7bcef1ac932d6d46e7e8f4c894e82ec817ba1e0f9e79cc8",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message",
+        "source": "Conversation NativeTalking — message utilisateur « Validation SCENE et analyse des COUVERTURES », section 1 « Valider les cinq scènes ».",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation disponible dans le message source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique SCENE NativeTalking pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Diversité des espèces.",
+          "Proportions relatives.",
+          "Profondeur et superpositions acceptées dans une composition collective."
+        ],
+        "restrictions": [
+          "Validation artistique uniquement : ne certifie pas l’aptitude à l’impression.",
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Ne pas généraliser les exceptions propres à cette référence."
+        ],
+        "exceptions": []
+      },
       "exif_orientation": 1,
       "metadata_dpi": [
         96.012,
@@ -283,9 +349,29 @@
       "width_px": 380,
       "height_px": 507,
       "sha256": "a6d312eaba65a158e495e5b3ffa109331eaf46109b78be16c6849a1ba0d269d7",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message",
+        "source": "Conversation NativeTalking — message utilisateur « Validation SCENE et analyse des COUVERTURES », section 1 « Valider les cinq scènes ».",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation disponible dans le message source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique SCENE NativeTalking pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Narration environnementale.",
+          "Relation animal–habitat–activité.",
+          "Répartition autour du point d’eau."
+        ],
+        "restrictions": [
+          "Validation artistique uniquement : ne certifie pas l’aptitude à l’impression.",
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Ne pas généraliser les exceptions propres à cette référence.",
+          "Identité du petit animal perché à préciser ; ne pas en déduire une espèce."
+        ],
+        "exceptions": []
+      },
       "exif_orientation": 1,
       "metadata_dpi": [
         96.012,
@@ -300,9 +386,34 @@
       "width_px": 657,
       "height_px": 876,
       "sha256": "e2b9e553c8508070daf2e666274c371cbcd98057035c5461eacb2017c0518cad",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message",
+        "source": "Conversation NativeTalking — message utilisateur « Validation SCENE et analyse des COUVERTURES », section 1 « Valider les cinq scènes ».",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation disponible dans le message source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique SCENE NativeTalking pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Ambiance festive.",
+          "Expressions accueillantes.",
+          "Composition collective plus détaillée."
+        ],
+        "restrictions": [
+          "Validation artistique uniquement : ne certifie pas l’aptitude à l’impression.",
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Ne pas généraliser les exceptions propres à cette référence."
+        ],
+        "exceptions": [
+          {
+            "feature": "Petits éléments décoratifs acceptés uniquement pour cette référence.",
+            "scope": "Uniquement cette référence ref-013 dans sa version identifiée par sha256.",
+            "restriction": "Ne constitue pas une règle générale pour les nouvelles illustrations."
+          }
+        ]
+      },
       "exif_orientation": 1,
       "metadata_dpi": [
         96.012,
