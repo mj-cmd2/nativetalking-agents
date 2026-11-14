@@ -1,6 +1,6 @@
 # Les animaux de la montagne / Mountain Animals — préparation
 
-La liste exacte des 12 associations et leur ordre sont conservés dans `production.json` ; elle remplace les listes de 11 mots. Le vocabulaire et les deux assets de marmotte sont approuvés. Le nouveau lot SOLO attend un accord explicite ; aucune nouvelle génération n’est autorisée.
+La liste exacte des 12 associations et leur ordre sont conservés dans `production.json` ; elle remplace les listes de 11 mots. Le vocabulaire et les deux assets de marmotte sont approuvés. Le lot SOLO a reçu un go ; la répartition des 11 mots absents entre génération immédiate et uploads attendus reste à préciser. Les phases suivantes ne sont pas autorisées.
 
 ## Inventaire
 
@@ -25,7 +25,7 @@ Les références collectives peuvent guider le style dans leurs limites validée
 
 ## Plan par phases et lots
 
-- **SOLO — montagne-solo-lot-01** : 12 mots, marmotte v1 réutilisée, 11 autres sans solo final local. Avant création : rechercher dans Canva ou demander un inventaire manuel vérifiable, puis récupérer manuellement les fichiers approuvés trouvés. Accès bloqué ne signifie pas absence. Le lot et ses orientations attendent l’accord humain. Dédupliquer les futurs mots communs à plusieurs carnets.
+- **SOLO — montagne-solo-lot-01** : 12 mots, marmotte v1 réutilisée, 11 autres sans solo final local. Avant chaque création : revérifier les assets locaux et réutiliser les solos approuvés. L’utilisateur gère les uploads ; réserver les mots qu’il annonce fournir. Canva n’est plus un préalable obligatoire pour les autres mots explicitement autorisés, sans conclure pour autant à leur absence externe. Le lancement SOLO est autorisé, sous réserve de préciser les mots à générer et ceux réservés aux uploads. Dédupliquer les futurs mots communs à plusieurs carnets.
 - **EN-CONTEXTE — montagne-en-contexte-lot-01** : uniquement après approbation de tous les solos requis. Marmotte v4 déjà approuvée à réutiliser si le brief correspond ; les 11 autres attendent le passage du lot SOLO.
 - **SCÈNE — montagne-scene-lot-01** : uniquement après approbation de tous les contextes requis. Nombre et briefs des scènes à faire valider ; aucun lot vide considéré terminé.
 - **CANVA — montagne-canva-lot-01** : uniquement après validation de tous les visuels requis, y compris couverture/fiche produit si prévues, et autorisation explicite des documents et opérations. Les outils Canva ne sont pas exposés dans cette session.
@@ -51,10 +51,10 @@ Critères communs proposés : sujet entier et immédiatement identifiable, expre
 | L'ours | Masse corporelle, oreilles arrondies et pattes larges ; ref-012 possible comme référence artistique. |
 | La panthère des neiges | Queue longue épaisse et rosettes simplifiées, sans densifier excessivement le coloriage. |
 
-Ces orientations sont proposées, pas de nouvelles validations. Les sources de production des 11 mots restent indéterminées tant que Canva n’a pas été inventorié.
+Ces orientations sont proposées, pas de nouvelles validations. Les sources des mots manquants dépendent des uploads annoncés et du périmètre de génération autorisé. La marmotte est réutilisée ; aucune absence dans Canva n’est déduite du manque d’accès.
 
 Parallélisme proposé après accord et résolution des sources : deux illustrateurs au départ, chacun dans un dossier de travail distinct par mot, puis reviewers distincts de leurs producteurs. Ajuster au nombre réel de créneaux et aux limites du générateur. Délégation, génération et inspection ont été vérifiées séparément sur le pilote ; plusieurs générations simultanées n’ont pas encore été testées. Les agents génériques lisent les instructions TOML explicitement ; le chargement automatique des rôles personnalisés reste non confirmé. L’orchestrateur seul centralise les modifications du registre et du suivi pour éviter les conflits.
 
 ## Avancement de la marmotte
 
-Production spécifique autorisée et effectuée : v1 initiale puis trois corrections. V4 approuvée explicitement par l’utilisateur et copiée sans altération dans `assets/validated/en-contexte/marmotte_montagne_contexte_v4.png`. La texture intérieure du terrier est acceptée pour cette image seulement. Les autres mots et toute intégration Canva restent en attente d’autorisation ; la validation ne déclenche aucune publication GitHub.
+Production spécifique autorisée et effectuée : v1 initiale puis trois corrections. V4 approuvée explicitement par l’utilisateur et copiée sans altération dans `assets/validated/en-contexte/marmotte_montagne_contexte_v4.png`. La texture intérieure du terrier est acceptée pour cette image seulement. Toute intégration Canva reste en attente d’autorisation ; le lot SOLO a reçu un go, dont la répartition entre uploads et créations est à préciser ; la validation ne déclenche aucune publication GitHub.

@@ -8,7 +8,7 @@
 
 ## Recherche et archivage
 
-Suivre la procédure d’AGENTS.md : bibliothèque du projet, puis Canva si aucun solo approuvé n’est disponible, puis création seulement après absence confirmée. Une recherche Canva bloquée ne vaut pas absence. Les imports Canva passent par un téléchargement et un upload manuels de l’utilisateur ; aucune récupération automatique n’est supposée.
+Suivre la procédure d’AGENTS.md : vérifier les assets du projet et réutiliser le solo approuvé présent. L’utilisateur gère la recherche externe et les uploads. Un mot réservé à un upload reste bloqué ; les autres absents peuvent être générés dans le périmètre explicitement autorisé, sans recherche Canva obligatoire. Revérifier le registre avant chaque lancement. L’absence d’accès Canva ne prouve pas l’absence d’existant externe ; aucune récupération automatique n’est supposée.
 
 Avant archivage : ouvrir le fichier, vérifier son identité et son approbation humaine pour cette version exacte, calculer SHA-256, conserver ses octets, puis renseigner tous les champs définis dans le manifeste. Date exacte inconnue : null. Une version ne découle pas du seul nom du fichier ; v1 désigne la première version effectivement approuvée enregistrée pour cet asset, pas une génération Canva supposée.
 
