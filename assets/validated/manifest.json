@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "path_base": "repository_root",
+  "asset_fields": {
+    "id": "Identifiant unique et stable.",
+    "word_fr": "Mot ou sujet en français.",
+    "word_en": "Traduction anglaise approuvée.",
+    "type": "solo | en-contexte | scene | couverture | fiche-produit",
+    "path": "Chemin réel depuis la racine du dépôt.",
+    "approved_version": "Version effectivement approuvée.",
+    "carnet_ids": "Liste des carnets associés, sans copie du fichier.",
+    "provenance": "project | canva_uploaded | new_generation",
+    "validation_status": "approved",
+    "validation_evidence": "Référence humaine documentée ; date exacte ou null si inconnue.",
+    "sha256": "Empreinte des octets du fichier approuvé.",
+    "restrictions": "Liste des limites de réutilisation."
+  },
+  "assets": []
+}

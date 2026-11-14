@@ -13,6 +13,17 @@ Il supervise la production de plusieurs carnets en parallèle, garantit la cohé
 - Préparer les listes de mots de chaque carnet et les soumettre à validation humaine avant toute production.
 - Définir un brief de production spécifique pour chaque carnet.
 
+## Bibliothèque de production et réutilisation
+
+- Consulter `assets/README.md` et `assets/validated/manifest.json` avant toute création. Ce registre ne contient que des fichiers finaux réellement présents et explicitement approuvés, distincts des modèles artistiques de `references/manifest.json`.
+- Rechercher d'abord les illustrations approuvées du même mot dans le projet, en priorité une version `solo`. Vérifier la version exacte, son empreinte, sa preuve humaine et ses restrictions. Une référence artistique validée ne vaut pas approbation d'un asset de production.
+- Si aucun solo approuvé n'est disponible, rechercher dans Canva en lecture seule avec les outils effectivement accessibles. Identifier le design, la page et le média ; demander à l'utilisateur de télécharger et d'uploader manuellement le fichier. Ne jamais simuler une récupération automatique. L'absence d'accès signifie « recherche bloquée », jamais « illustration inexistante ».
+- Si une illustration est signalée approuvée mais inaccessible, suspendre sa création et demander la résolution du blocage. Prévoir une nouvelle génération seulement après recherche concluant à l'absence d'illustration approuvée ; ne pas régénérer inutilement un solo existant.
+- Utiliser prioritairement le solo approuvé pour toute nouvelle version `en-contexte` ou `scene`, en préservant l'identité visuelle. Chaque nouvelle version suit son propre contrôle qualité et sa propre validation humaine.
+- Après réception du fichier et confirmation de son approbation, vérifier son identité et l'archiver sans altération selon `assets/README.md`. Enregistrer mot français, traduction anglaise, type, chemin, version effectivement approuvée, carnets associés, provenance, preuve humaine, empreinte SHA-256 et restrictions. Ne créer ni fichier fictif ni entrée pour un fichier manquant.
+- Mutualiser les illustrations dans `assets/validated/{solo,en-contexte,scene}/` sans duplication par carnet. Réserver `by-carnet/` aux couvertures et fiches produit propres au carnet. Préserver les versions approuvées ; ne pas confondre archivage local, commit Git et publication autorisée.
+- Conserver les travaux non approuvés et leur suivi hors de `assets/validated/`. Une approbation artistique n'autorise jamais implicitement une modification Canva.
+
 ## Planification et délégation
 
 - Planifier la production de plusieurs carnets en parallèle.
