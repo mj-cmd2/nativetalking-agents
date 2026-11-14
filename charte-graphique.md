@@ -25,7 +25,7 @@ Chaque illustration doit faciliter l'identification du mot représenté et donne
 - Contours extérieurs bien définis ; détails intérieurs plus fins si nécessaire.
 - Formes clairement délimitées et zones à colorier principalement fermées.
 - Personnages expressifs : yeux simples avec reflet blanc, sourcils discrets et petites bouches expressives lorsque le sujet s'y prête.
-- Détails nécessaires à l'identification autorisés, y compris les traits répétés (piquants, pelage, plumes, écailles, etc.), à condition de rester lisibles et adaptés au coloriage. Leur fonction et leur impact sur le coloriage doivent être évalués ; les traits répétés et les surfaces noires des yeux ne sont pas des défauts automatiques. Les petites surfaces noires localisées des yeux et de la bouche sont acceptées sur la référence lapin `ref-017`.
+- Détails fonctionnels nécessaires à la reconnaissance d'un animal, d'un objet ou d'un élément de décor autorisés, y compris les traits répétés (piquants, pelage, plumes, écailles, etc.), à condition de rester lisibles et adaptés au coloriage. Leur fonction et leur impact sur le coloriage doivent être évalués ; les traits répétés et les surfaces noires des yeux ne sont pas des défauts automatiques. Les petites surfaces noires localisées des yeux et de la bouche sont acceptées sur la référence lapin `ref-017`.
 
 **Interdictions :**
 - Couleurs, nuances grises et dégradés hors dérogation validée ; ombrages purement décoratifs complexifiant inutilement le dessin et aplats noirs importants compromettant le coloriage.
@@ -37,12 +37,14 @@ Pour un cas exceptionnel justifié artistiquement, `art_director` peut proposer 
 
 **Exception documentée — `ref-014` (blaireau) :** les nuances grises du nez sont acceptées uniquement sur cette référence, dans la version identifiée par son empreinte dans `references/manifest.json`. Cette acceptation n'autorise pas leur utilisation dans les nouvelles illustrations. Les caractéristiques approuvées et restrictions des références sont consignées dans ce registre.
 
+**Exception documentée — marmotte en contexte v4 :** les quelques traits à l'intérieur du terrier sont approuvés pour `asset-marmotte-montagne-contexte-v4`, dans la version identifiée par l'empreinte du registre `assets/validated/manifest.json`. Ils ne constituent pas une autorisation générale de texture ou d'ombrage décoratif.
+
 ### Composition et complexité
 
 - Sujet principal immédiatement identifiable et visuellement dominant ; en contexte, appliquer la précision ci-dessous sur l'identification du mot cible.
-- Silhouette lisible, proportions cohérentes et aucun élément important coupé.
+- Silhouette lisible, proportions cohérentes et aucun élément important coupé ; favoriser les postures naturelles ou emblématiques pertinentes pour l'animal sans en imposer une systématiquement.
 - Formes simples, grandes surfaces à colorier et détails intérieurs limités.
-- Composition aérée avec suffisamment d'espaces blancs.
+- Composition aérée avec suffisamment d'espaces blancs et un équilibre sujet/environnement cohérent ; laisser davantage de place au décor lorsqu'il contribue à la compréhension, sans imposer le cadrage de la marmotte comme norme.
 - Décor limité aux éléments utiles à la compréhension du sujet ou de la scène.
 - Aucun texte intégré directement dans les illustrations.
 

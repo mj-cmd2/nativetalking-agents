@@ -1,6 +1,6 @@
 # Les animaux de la montagne / Mountain Animals — préparation
 
-La liste exacte des 12 associations et leur ordre sont conservés dans `production.json` ; elle remplace les listes de 11 mots. Seul le vocabulaire est validé. Aucun lancement de production n’est autorisé.
+La liste exacte des 12 associations et leur ordre sont conservés dans `production.json` ; elle remplace les listes de 11 mots. Le vocabulaire et les deux assets de marmotte sont approuvés. Le nouveau lot SOLO attend un accord explicite ; aucune nouvelle génération n’est autorisée.
 
 ## Inventaire
 
@@ -13,7 +13,7 @@ La bibliothèque contient le solo approuvé v1 et la marmotte en contexte approu
 | Le yak / The Yak | Aucun correspondant identifié | Recherche bloquée, existence inconnue |
 | L’élan / The Moose | Cervidés : ref-002, ref-011 ; ne prouvent pas une identité élan | Recherche bloquée, existence inconnue |
 | Le serpent / The Snake | Aucun correspondant identifié | Recherche bloquée, existence inconnue |
-| La chouette / The Owl | Hibou ref-016 en attente ; pas une chouette approuvée | Recherche bloquée, existence inconnue |
+| La chouette / The Owl | Hibou ref-016 validé artistiquement ; pas un solo final de chouette approuvé | Recherche bloquée, existence inconnue |
 | L’aigle / The Eagle | Aucun correspondant identifié | Recherche bloquée, existence inconnue |
 | Le lynx / The Lynx | Aucun correspondant identifié | Recherche bloquée, existence inconnue |
 | Le puma / The Mountain Lion | Aucun correspondant identifié | Recherche bloquée, existence inconnue |
@@ -23,16 +23,37 @@ La bibliothèque contient le solo approuvé v1 et la marmotte en contexte approu
 
 Les références collectives peuvent guider le style dans leurs limites validées ; elles ne confirment pas l’approbation d’un personnage isolé ni son fichier de production. Le petit animal perché de ref-012 reste d’espèce non déterminée. Aucun export, découpage ni récupération d’image n’a été effectué.
 
-## Plan proposé
+## Plan par phases et lots
 
-1. Réception du solo de marmotte effectuée : fichier ouvert, identité visuelle vérifiée, approbation et empreinte consignées. Attendre la validation du brief et l’accord de production avant toute nouvelle version.
-2. Résoudre l’accès Canva et inventorier les 11 autres mots avant de conclure à une nouvelle création. Pour chaque existant trouvé : design/page/média, preuve humaine et upload manuel du fichier. Le rapport de recherche d’une autre conversation doit rester distingué d’une vérification directe.
-3. Faire valider le brief technique et artistique : type, composition montagnarde, formats, résolution, marges et sources retenues. Ne pas assimiler les caractéristiques alpines des différents animaux ni inventer une espèce à partir du mot générique.
-4. Après autorisation de production, commencer par une marmotte en contexte pour tester la continuité avec le solo. Prévoir de nouveaux solos seulement pour les mots sans existant approuvé après inventaire, puis une version en contexte par mot selon le brief validé.
-5. Contrôle indépendant, corrections (au plus trois après la version initiale), validation humaine de chaque version, puis archivage central sans duplication et mise à jour du suivi. Les sources restent null tant qu’elles ne sont pas vérifiées.
-6. Scène collective possible à discuter : marmotte et aigle dans un paysage montagnard. Composition, échelle et comportement à valider ; aucune scène ni couverture supplémentaire n’est commandée par ce plan.
+- **SOLO — montagne-solo-lot-01** : 12 mots, marmotte v1 réutilisée, 11 autres sans solo final local. Avant création : rechercher dans Canva ou demander un inventaire manuel vérifiable, puis récupérer manuellement les fichiers approuvés trouvés. Accès bloqué ne signifie pas absence. Le lot et ses orientations attendent l’accord humain. Dédupliquer les futurs mots communs à plusieurs carnets.
+- **EN-CONTEXTE — montagne-en-contexte-lot-01** : uniquement après approbation de tous les solos requis. Marmotte v4 déjà approuvée à réutiliser si le brief correspond ; les 11 autres attendent le passage du lot SOLO.
+- **SCÈNE — montagne-scene-lot-01** : uniquement après approbation de tous les contextes requis. Nombre et briefs des scènes à faire valider ; aucun lot vide considéré terminé.
+- **CANVA — montagne-canva-lot-01** : uniquement après validation de tous les visuels requis, y compris couverture/fiche produit si prévues, et autorisation explicite des documents et opérations. Les outils Canva ne sont pas exposés dans cette session.
 
-Canva : aucun outil de recherche, lecture ou export exposé ici. Délégation par rôles personnalisés dans Codex Web et génération par les sous-agents restent à tester. Aucune modification Canva ni production déclenchée. L’intégration attend des illustrations approuvées et une autorisation explicite portant sur les documents cibles.
+Chaque nouvelle image reçoit un contrôle indépendant, au plus trois tentatives de correction après l’initiale, puis une validation humaine explicite. Les approbations individuelles alimentent immédiatement la bibliothèque commune mais ne franchissent pas seules le passage collectif de phase. Le suivi `phase_tracking` distingue décisions humaines, QA et versions ; `batches` décrit périmètre, dépendances et blocages.
+
+## Proposition du lot SOLO — non lancée
+
+Critères communs proposés : sujet entier et immédiatement identifiable, expression accueillante, silhouette caractéristique, contour net, fond blanc sans texte, grandes zones à colorier ; aucun décor inutile ni texture décorative. Carré 1:1 proposé, définition et placement d’impression à préciser avant production. Privilégier une posture naturelle propre à chaque animal, sans imposer la marmotte debout comme modèle universel.
+
+| Mot | Particularité à préciser dans le brief |
+| --- | --- |
+| La marmotte | Réutiliser le solo v1 approuvé, sans génération. |
+| Le chien de berger | Type de chien, silhouette et pelage distinctifs à confirmer ; ne pas réutiliser un chien générique comme identité approuvée. |
+| Le yak | Cornes, pelage long et silhouette massive, détails simples. |
+| L'élan | Distinguer de ceux des cerfs les bois palmés si mâle retenu ; choix de représentation à confirmer. |
+| Le serpent | Corps sinueux et tête lisible ; éviter les écailles minuscules répétitives. |
+| La chouette | Choisir l’apparence attendue ; ne pas transformer automatiquement le hibou ref-016 en chouette. |
+| L'aigle | Bec crochu, ailes et serres reconnaissables ; posture à confirmer. |
+| Le lynx | Oreilles à pinceaux, queue courte et proportions félines. |
+| Le puma | Pelage sans rosettes, longue queue ; différencier du lynx et de la panthère des neiges. |
+| Le loup | Silhouette canine distincte du chien de berger ; ref-012 peut guider le style dans son périmètre. |
+| L'ours | Masse corporelle, oreilles arrondies et pattes larges ; ref-012 possible comme référence artistique. |
+| La panthère des neiges | Queue longue épaisse et rosettes simplifiées, sans densifier excessivement le coloriage. |
+
+Ces orientations sont proposées, pas de nouvelles validations. Les sources de production des 11 mots restent indéterminées tant que Canva n’a pas été inventorié.
+
+Parallélisme proposé après accord et résolution des sources : deux illustrateurs au départ, chacun dans un dossier de travail distinct par mot, puis reviewers distincts de leurs producteurs. Ajuster au nombre réel de créneaux et aux limites du générateur. Délégation, génération et inspection ont été vérifiées séparément sur le pilote ; plusieurs générations simultanées n’ont pas encore été testées. Les agents génériques lisent les instructions TOML explicitement ; le chargement automatique des rôles personnalisés reste non confirmé. L’orchestrateur seul centralise les modifications du registre et du suivi pour éviter les conflits.
 
 ## Avancement de la marmotte
 
