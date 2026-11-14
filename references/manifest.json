@@ -12,9 +12,35 @@
       "width_px": 1055,
       "height_px": 1491,
       "sha256": "f9fd4abc4f863c4450aaee8104a09383e0e17f83374378a1da4767a9a85432d4",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message",
+        "source": "Conversation NativeTalking — message utilisateur « Validation des couvertures et audit final », section 1 « Valider les quatre couvertures ».",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation disponible dans le message source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique de couverture NativeTalking pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Aquarelle douce.",
+          "Palette naturelle crème–vert–ocre.",
+          "Ambiance rurale.",
+          "Composition collective."
+        ],
+        "restrictions": [
+          "Validation artistique uniquement : ne valide ni la typographie ni l’aptitude à l’impression.",
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Ne pas généraliser les exceptions aux autres illustrations."
+        ],
+        "exceptions": [
+          {
+            "feature": "Détails du décor acceptés pour cette couverture.",
+            "scope": "Uniquement cette couverture ref-001 dans sa version identifiée par sha256.",
+            "restriction": "Ne constitue pas une règle générale pour les autres illustrations."
+          }
+        ]
+      },
       "exif_orientation": null,
       "metadata_dpi": null
     },
@@ -26,9 +52,36 @@
       "width_px": 1091,
       "height_px": 1442,
       "sha256": "d6f5eb77fc68f9daa9af3e398d07087a36d783b9e8994965fcdb6e9061b2f396",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message",
+        "source": "Conversation NativeTalking — message utilisateur « Validation des couvertures et audit final », section 1 « Valider les quatre couvertures ».",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation disponible dans le message source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique de couverture NativeTalking pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Aquarelle lumineuse.",
+          "Profondeur.",
+          "Végétation encadrante.",
+          "Expressions.",
+          "Harmonie des verts et des roux."
+        ],
+        "restrictions": [
+          "Validation artistique uniquement : ne valide ni la typographie ni l’aptitude à l’impression.",
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Ne pas généraliser les exceptions aux autres illustrations."
+        ],
+        "exceptions": [
+          {
+            "feature": "Textures denses acceptées pour cette couverture.",
+            "scope": "Uniquement cette couverture ref-002 dans sa version identifiée par sha256.",
+            "restriction": "Ne constitue pas une règle générale pour les autres illustrations."
+          }
+        ]
+      },
       "exif_orientation": null,
       "metadata_dpi": null
     },
@@ -40,9 +93,35 @@
       "width_px": 1122,
       "height_px": 1402,
       "sha256": "493ae8b306ab4c12f8613db7ce600e0c1bd2ec7154938cf0c66a293ede40385c",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message",
+        "source": "Conversation NativeTalking — message utilisateur « Validation des couvertures et audit final », section 1 « Valider les quatre couvertures ».",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation disponible dans le message source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique de couverture NativeTalking pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Mouvement.",
+          "Complicité enfant–chien.",
+          "Ambiance chaleureuse.",
+          "Couleurs automnales."
+        ],
+        "restrictions": [
+          "Validation artistique uniquement : ne valide ni la typographie ni l’aptitude à l’impression.",
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Ne pas généraliser les exceptions aux autres illustrations."
+        ],
+        "exceptions": [
+          {
+            "feature": "Richesse des feuilles et des couleurs acceptée pour cette couverture.",
+            "scope": "Uniquement cette couverture ref-003 dans sa version identifiée par sha256.",
+            "restriction": "Ne constitue pas une règle générale pour les autres illustrations."
+          }
+        ]
+      },
       "exif_orientation": null,
       "metadata_dpi": null
     },
@@ -54,9 +133,35 @@
       "width_px": 795,
       "height_px": 1123,
       "sha256": "0a981cb4fe2faf7ee99cf7d43a04c03f108511f511df31e54440776df478b77e",
-      "validation_status": "pending_validation",
-      "validation_evidence": null,
-      "validation_scope": null,
+      "validation_status": "validated",
+      "validation_evidence": {
+        "source_type": "user_message",
+        "source": "Conversation NativeTalking — message utilisateur « Validation des couvertures et audit final », section 1 « Valider les quatre couvertures ».",
+        "validated_by": "user",
+        "validated_at": null,
+        "date_note": "Aucun horodatage exact de validation disponible dans le message source."
+      },
+      "validation_scope": {
+        "usage": "Référence artistique de couverture NativeTalking pour les caractéristiques approuvées de cette version identifiée par son empreinte SHA-256.",
+        "approved_characteristics": [
+          "Ambiance festive.",
+          "Contrastes bleu–violet–orange.",
+          "Effets lumineux.",
+          "Personnages accueillants."
+        ],
+        "restrictions": [
+          "Validation artistique uniquement : ne valide ni la typographie ni l’aptitude à l’impression.",
+          "Ne vaut ni approbation d’une illustration de production ni autorisation d’intégration dans Canva.",
+          "Ne pas généraliser les exceptions aux autres illustrations."
+        ],
+        "exceptions": [
+          {
+            "feature": "Couleurs intenses acceptées comme variation thématique, sans constituer une règle générale.",
+            "scope": "Uniquement cette couverture ref-004 dans sa version identifiée par sha256.",
+            "restriction": "Ne constitue pas une règle générale pour les autres illustrations."
+          }
+        ]
+      },
       "exif_orientation": 1,
       "metadata_dpi": [
         96.012,
