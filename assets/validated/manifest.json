@@ -24,6 +24,14 @@
         "Quelques traits de texture fonctionnelle dans l’intérieur du terrier sont acceptés pour cette illustration ; ne pas généraliser aux autres décors.",
         "Aptitude à une taille physique d’impression non certifiée."
       ]
+    },
+    {
+      "id": "asset-yak-solo-v1",
+      "fr": "Le yak",
+      "en": "The Yak",
+      "type": "solo",
+      "file": "assets/validated/solo/yak_solo_v1.png",
+      "sha256": "6a2a2a4d4041b70c290da22fee7b4b1f0ae6cc54b09abd063c3b1bb18f110900"
     }
   ]
 }
