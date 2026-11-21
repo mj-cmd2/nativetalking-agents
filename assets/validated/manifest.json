@@ -32,6 +32,30 @@
       "type": "solo",
       "file": "assets/validated/solo/yak_solo_v1.png",
       "sha256": "6a2a2a4d4041b70c290da22fee7b4b1f0ae6cc54b09abd063c3b1bb18f110900"
+    },
+    {
+      "id": "asset-chien-de-berger-solo-v1",
+      "fr": "Le chien de berger",
+      "en": "The Sheepdog",
+      "type": "solo",
+      "file": "assets/validated/solo/chien-de-berger_solo_v1.png",
+      "sha256": "16892b77cf580c3525f3293aa4d96b6bad8084f6098d4598528bdad103bca698"
+    },
+    {
+      "id": "asset-aigle-solo-v1",
+      "fr": "L'aigle",
+      "en": "The Eagle",
+      "type": "solo",
+      "file": "assets/validated/solo/aigle_solo_v1.png",
+      "sha256": "e42dc2bef306c76d96929ceee4875eca681c8d36459cd06603866b78417eddf9"
+    },
+    {
+      "id": "asset-lynx-solo-v1",
+      "fr": "Le lynx",
+      "en": "The Lynx",
+      "type": "solo",
+      "file": "assets/validated/solo/lynx_solo_v1.png",
+      "sha256": "bfa6fb3cc0434ad7fed6fa0ba82ec9f8d0714d1a48418f7c6c14540d3c65bb34"
     }
   ]
 }
