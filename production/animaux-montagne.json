@@ -32,8 +32,8 @@
    "fr": "Le yak",
    "en": "The Yak",
    "solo": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-yak-solo-v1"
    },
    "en_contexte": {
     "statut": "a_produire",
