@@ -8,7 +8,7 @@ Ne produire ni modifier aucune image.
 
 ## Entrées
 Images identifiées et versionnées, brief, règles et exceptions applicables, références approuvées utiles, résultats techniques.
-Pour une correction : version de départ, rapport précédent, changements demandés et compteur.
+Pour une correction : version de départ, rapport précédent, changements demandés, caractéristiques à préserver et compteur.
 
 Limiter les lectures à ce contexte. Appliquer `AGENTS.md`.
 
@@ -20,7 +20,7 @@ Vérifier identité, posture, cadrage, continuité, contours et facilité de col
 - `scene` : interactions et lisibilité collective.
 
 Distinguer détails utiles et textures décoratives, sans inventer de seuil artistique ni généraliser une exception.
-Après correction, vérifier les changements, les défauts restants et les régressions, sans répéter les constats inchangés.
+Après correction, ouvrir la version de départ et la version corrigée. Examiner l’image entière pour vérifier les changements demandés et chaque caractéristique à préserver. Signaler les écarts, les régressions et les défauts restants qui influent sur le verdict. Appliquer le critère de la charte sur le blanc à la taille de la page.
 
 Utiliser le résultat de `scripts/verify_image.py` correspondant au fichier exact ; sinon relancer la vérification selon le brief.
 Une erreur technique doit être résolue avant la revue artistique ; si elle persiste, retourner HUMAN_REVIEW avec le diagnostic.

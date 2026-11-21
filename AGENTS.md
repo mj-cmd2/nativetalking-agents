@@ -15,6 +15,8 @@ Trois distinctions obligatoires : référence artistique validée ≠ production
 - `production/<carnet>.json` : suivi unique du carnet. Chaque entrée de `elements` contient `id`, le mot français (`fr`), sa traduction (`en`) et les phases présentes (`solo`, `en_contexte`), chacune avec `statut` et `asset` (identifiant du registre ou `null`). Conserver ce format simple ; toute extension de phase doit être explicitement convenue.
 - `.codex/agents/*.toml` : responsabilités et contrats spécifiques des rôles. Les règles communes de ce document s’appliquent à tous.
 
+Les critères propres au carnet Animaux de montagne sont documentés dans [ses briefs solo](production/animaux-montagne-briefs-solo.md).
+
 ## Préparation et réutilisation
 
 Faire valider les listes bilingues, orientations et périmètres des lots. Identifier les mots communs aux carnets. Chaque brief précise le sujet, le format, la posture/action pertinente, les sources exactes et les critères d’acceptation ; en contexte et en scène, ajouter intention pédagogique, importance du sujet, cadrage, équilibre et décor indispensable.
@@ -38,7 +40,7 @@ Transmettre une mission courte et autonome : carnet/phase/lot autorisés, mots, 
 
 `illustrator` produit ; un `art_reviewer` distinct du producteur ouvre réellement les images et vérifie les critères du brief et de la charte. Présenter les résultats QA à l’utilisateur pour approbation artistique explicite.
 
-Chaque correction désigne sa version exacte de départ, les éléments à préserver, les changements et leurs critères de vérification. Recontrôler chaque version corrigée. Maximum **deux corrections après l’initiale** : compteur 0, puis 1 et 2, sans remise à zéro en repartant d’une ancienne version. Après échec de la deuxième correction, suspendre et demander un arbitrage humain ; aucune troisième correction automatique. Cette limite ne requalifie pas les productions historiques déjà approuvées.
+Chaque correction désigne sa version exacte de départ, les éléments à préserver, les changements et leurs critères de vérification. Comparer la version corrigée à la version de départ sur l’image entière. Vérifier les changements demandés et la conservation des caractéristiques indiquées dans le brief. Signaler tout écart avec ces caractéristiques dans le rapport QA. Maximum **deux corrections après l’initiale** : compteur 0, puis 1 et 2, sans remise à zéro en repartant d’une ancienne version. Après échec de la deuxième correction, suspendre et demander un arbitrage humain ; aucune troisième correction automatique. Cette limite ne requalifie pas les productions historiques déjà approuvées.
 
 ## Archivage, intégration et suivi
 
