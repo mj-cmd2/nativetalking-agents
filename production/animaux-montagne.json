@@ -23,8 +23,8 @@
     "asset": "asset-chien-de-berger-solo-v1"
    },
    "en_contexte": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-chien-de-berger-en-contexte-v2"
    }
   },
   {
@@ -127,8 +127,8 @@
     "asset": "asset-loup-solo-v1"
    },
    "en_contexte": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-loup-en-contexte-v4"
    }
   },
   {
@@ -140,8 +140,8 @@
     "asset": "asset-ours-solo-v1"
    },
    "en_contexte": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-ours-en-contexte-v4"
    }
   },
   {
