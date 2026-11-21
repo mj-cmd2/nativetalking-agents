@@ -1,943 +1,161 @@
 {
-  "schema_version": 2,
-  "carnet_id": "animaux-montagne",
-  "title_fr": "Les animaux de la montagne",
-  "title_en": "Mountain Animals",
-  "vocabulary_status": "validated_by_user",
-  "vocabulary_evidence": "Texte utilisateur « Bibliothèque d’illustrations validées et préparation du carnet », section 1 ; sediment://file_000000000d9c81f4aaaf57da12bc0bc0. Remplace toutes les listes antérieures.",
-  "production_authorized": true,
-  "source_values": [
-    "existing_project",
-    "canva",
-    "new_generation"
-  ],
-  "source_policy": "null tant que la source n’est pas sélectionnée et vérifiée ; ne pas interpréter un accès bloqué comme une absence. source_reference pointe vers un fichier ou identifiant réel, jamais vers un emplacement fictif.",
-  "entries": [
-    {
-      "id": "montagne-01",
-      "word_fr": "La marmotte",
-      "word_en": "The Marmot",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "completed_for_solo_and_en_contexte",
-      "status": "approved",
-      "source": "existing_project",
-      "source_reference": "assets/validated/solo/marmotte_solo_v1.png",
-      "approved_version": "v4",
-      "approved_asset_ids": [
-        "asset-marmotte-solo-v1",
-        "asset-marmotte-montagne-contexte-v4"
-      ],
-      "reference_candidates": [],
-      "project_inventory": {
-        "approved_production_asset": true,
-        "asset_id": "asset-marmotte-solo-v1",
-        "sha256": "a88b7e2279ceca7edcdbca5196f18cdf2b6252633bc72fa3f0621f29cdff0345",
-        "artistic_reference_note": "Solo approuvé v1 et version en contexte approuvée v4 archivés."
-      },
-      "canva_inventory": {
-        "search_status": "reported_by_user_not_verified_here",
-        "found_items": [
-          {
-            "design_id": "DAHaLbY9tQ0",
-            "url": "https://www.canva.com/d/xPnAkROUihadlBt",
-            "page": 2,
-            "media_id": "MAHaLny0gFY",
-            "media_name": "L’hiver — Marmotte solo 1:1",
-            "reported_dimensions_px": [
-              1254,
-              1254
-            ],
-            "evidence_source": "Résultat Canva transmis par l’utilisateur depuis une autre conversation."
-          }
-        ],
-        "validation_evidence": "L’utilisateur a explicitement signalé cette marmotte validée dans la conversation ; fichier exact à vérifier après réception.",
-        "manual_action": null
-      },
-      "notes": [
-        "Solo existant réutilisé, pas régénéré.",
-        "Production en contexte réellement déléguée ; QA par sous-agent distinct, trois corrections après initiale.",
-        "V4 explicitement approuvée par l’utilisateur puis archivée avec empreinte vérifiée.",
-        "Aucune intégration Canva ni publication GitHub autorisée par cette validation."
-      ],
-      "approved_versions": {
-        "solo": "v1",
-        "en-contexte": "v4"
-      },
-      "approved_files": {
-        "solo": "assets/validated/solo/marmotte_solo_v1.png",
-        "en-contexte": "assets/validated/en-contexte/marmotte_montagne_contexte_v4.png"
-      },
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "approved_reusable",
-          "qa_status": "not_documented_import",
-          "human_decision": "approved",
-          "human_evidence": "assets/validated/manifest.json#asset-marmotte-solo-v1",
-          "approved_asset_id": "asset-marmotte-solo-v1",
-          "approved_version": "v1",
-          "correction_attempt": null,
-          "dependencies": [],
-          "blockers": []
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "approved_reusable",
-          "qa_status": "APPROVED_QA",
-          "human_decision": "approved",
-          "human_evidence": "assets/validated/manifest.json#asset-marmotte-montagne-contexte-v4",
-          "approved_asset_id": "asset-marmotte-montagne-contexte-v4",
-          "approved_version": "v4",
-          "correction_attempt": 3,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-01:solo"
-          ],
-          "blockers": [],
-          "notes": "Asset approuvé lors du pilote antérieur au nouveau workflow ; conservé sans générer les contextes des autres mots."
-        }
-      }
-    },
-    {
-      "id": "montagne-02",
-      "word_fr": "Le chien de berger",
-      "word_en": "The Sheepdog",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_source_allocation",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
-      "reference_candidates": [
-        "ref-005",
-        "ref-006",
-        "ref-009"
-      ],
-      "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "Chiens visibles dans ref-005, ref-006 et ref-009 ; aucune identité de chien de berger approuvée individuellement."
-      },
-      "canva_inventory": {
-        "search_status": "blocked_no_tool",
-        "found_items": [],
-        "validation_evidence": null,
-        "manual_action": "Rendre disponible un accès Canva en lecture seule ou transmettre les résultats vérifiables d’une recherche manuelle."
-      },
-      "notes": [
-        "Chiens visibles dans ref-005, ref-006 et ref-009 ; aucune identité de chien de berger approuvée individuellement.",
-        "Vérifier les assets avant lancement ; l’utilisateur gère les uploads. Un accès Canva absent n’est plus un préalable bloquant pour les mots autorisés à générer."
-      ],
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "awaiting_source_allocation",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [],
-          "blockers": [
-            "Préciser si le mot est à générer maintenant ou réservé à un upload utilisateur."
-          ]
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "blocked_solo_batch",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-02:solo"
-          ],
-          "blockers": [
-            "Lot SOLO non approuvé."
-          ]
-        }
-      }
-    },
-    {
-      "id": "montagne-03",
-      "word_fr": "Le yak",
-      "word_en": "The Yak",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_source_allocation",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
-      "reference_candidates": [],
-      "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "Aucune illustration correspondante identifiée dans les 17 références ; aucune entrée dans la bibliothèque de production."
-      },
-      "canva_inventory": {
-        "search_status": "blocked_no_tool",
-        "found_items": [],
-        "validation_evidence": null,
-        "manual_action": "Rendre disponible un accès Canva en lecture seule ou transmettre les résultats vérifiables d’une recherche manuelle."
-      },
-      "notes": [
-        "Aucun asset approuvé trouvé localement ; nouvelle création seulement si la recherche Canva conclut à son absence.",
-        "Vérifier les assets avant lancement ; l’utilisateur gère les uploads. Un accès Canva absent n’est plus un préalable bloquant pour les mots autorisés à générer."
-      ],
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "awaiting_source_allocation",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [],
-          "blockers": [
-            "Préciser si le mot est à générer maintenant ou réservé à un upload utilisateur."
-          ]
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "blocked_solo_batch",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-03:solo"
-          ],
-          "blockers": [
-            "Lot SOLO non approuvé."
-          ]
-        }
-      }
-    },
-    {
-      "id": "montagne-04",
-      "word_fr": "L'élan",
-      "word_en": "The Moose",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_source_allocation",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
-      "reference_candidates": [
-        "ref-002",
-        "ref-011"
-      ],
-      "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "Cervidés de ref-002 et ref-011 : aucune preuve d’identité élan. Ne pas assimiler cerf et élan."
-      },
-      "canva_inventory": {
-        "search_status": "blocked_no_tool",
-        "found_items": [],
-        "validation_evidence": null,
-        "manual_action": "Rendre disponible un accès Canva en lecture seule ou transmettre les résultats vérifiables d’une recherche manuelle."
-      },
-      "notes": [
-        "Cervidés de ref-002 et ref-011 : aucune preuve d’identité élan. Ne pas assimiler cerf et élan.",
-        "Vérifier les assets avant lancement ; l’utilisateur gère les uploads. Un accès Canva absent n’est plus un préalable bloquant pour les mots autorisés à générer."
-      ],
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "awaiting_source_allocation",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [],
-          "blockers": [
-            "Préciser si le mot est à générer maintenant ou réservé à un upload utilisateur."
-          ]
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "blocked_solo_batch",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-04:solo"
-          ],
-          "blockers": [
-            "Lot SOLO non approuvé."
-          ]
-        }
-      }
-    },
-    {
-      "id": "montagne-05",
-      "word_fr": "Le serpent",
-      "word_en": "The Snake",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_source_allocation",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
-      "reference_candidates": [],
-      "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "Aucune illustration correspondante identifiée dans les 17 références ; aucune entrée dans la bibliothèque de production."
-      },
-      "canva_inventory": {
-        "search_status": "blocked_no_tool",
-        "found_items": [],
-        "validation_evidence": null,
-        "manual_action": "Rendre disponible un accès Canva en lecture seule ou transmettre les résultats vérifiables d’une recherche manuelle."
-      },
-      "notes": [
-        "Aucun asset approuvé trouvé localement ; nouvelle création seulement si la recherche Canva conclut à son absence.",
-        "Vérifier les assets avant lancement ; l’utilisateur gère les uploads. Un accès Canva absent n’est plus un préalable bloquant pour les mots autorisés à générer."
-      ],
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "awaiting_source_allocation",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [],
-          "blockers": [
-            "Préciser si le mot est à générer maintenant ou réservé à un upload utilisateur."
-          ]
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "blocked_solo_batch",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-05:solo"
-          ],
-          "blockers": [
-            "Lot SOLO non approuvé."
-          ]
-        }
-      }
-    },
-    {
-      "id": "montagne-06",
-      "word_fr": "La chouette",
-      "word_en": "The Owl",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_source_allocation",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
-      "reference_candidates": [
-        "ref-016"
-      ],
-      "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "ref-016 hibou validé comme référence artistique ; pas de solo final approuvé de chouette. Ne pas assimiler ces identités."
-      },
-      "canva_inventory": {
-        "search_status": "blocked_no_tool",
-        "found_items": [],
-        "validation_evidence": null,
-        "manual_action": "Rendre disponible un accès Canva en lecture seule ou transmettre les résultats vérifiables d’une recherche manuelle."
-      },
-      "notes": [
-        "Aucun solo final approuvé de chouette dans la bibliothèque. ref-016 est une référence artistique validée de hibou, pas une production approuvée pour ce mot.",
-        "Vérifier les assets avant lancement ; l’utilisateur gère les uploads. Un accès Canva absent n’est plus un préalable bloquant pour les mots autorisés à générer."
-      ],
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "awaiting_source_allocation",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [],
-          "blockers": [
-            "Préciser si le mot est à générer maintenant ou réservé à un upload utilisateur."
-          ]
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "blocked_solo_batch",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-06:solo"
-          ],
-          "blockers": [
-            "Lot SOLO non approuvé."
-          ]
-        }
-      }
-    },
-    {
-      "id": "montagne-07",
-      "word_fr": "L'aigle",
-      "word_en": "The Eagle",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_source_allocation",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
-      "reference_candidates": [],
-      "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "Aucune illustration correspondante identifiée dans les 17 références ; aucune entrée dans la bibliothèque de production."
-      },
-      "canva_inventory": {
-        "search_status": "blocked_no_tool",
-        "found_items": [],
-        "validation_evidence": null,
-        "manual_action": "Rendre disponible un accès Canva en lecture seule ou transmettre les résultats vérifiables d’une recherche manuelle."
-      },
-      "notes": [
-        "Aucun asset approuvé trouvé localement ; nouvelle création seulement si la recherche Canva conclut à son absence.",
-        "Vérifier les assets avant lancement ; l’utilisateur gère les uploads. Un accès Canva absent n’est plus un préalable bloquant pour les mots autorisés à générer."
-      ],
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "awaiting_source_allocation",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [],
-          "blockers": [
-            "Préciser si le mot est à générer maintenant ou réservé à un upload utilisateur."
-          ]
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "blocked_solo_batch",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-07:solo"
-          ],
-          "blockers": [
-            "Lot SOLO non approuvé."
-          ]
-        }
-      }
-    },
-    {
-      "id": "montagne-08",
-      "word_fr": "Le lynx",
-      "word_en": "The Lynx",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_source_allocation",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
-      "reference_candidates": [],
-      "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "Aucune illustration correspondante identifiée dans les 17 références ; aucune entrée dans la bibliothèque de production."
-      },
-      "canva_inventory": {
-        "search_status": "blocked_no_tool",
-        "found_items": [],
-        "validation_evidence": null,
-        "manual_action": "Rendre disponible un accès Canva en lecture seule ou transmettre les résultats vérifiables d’une recherche manuelle."
-      },
-      "notes": [
-        "Aucun asset approuvé trouvé localement ; nouvelle création seulement si la recherche Canva conclut à son absence.",
-        "Vérifier les assets avant lancement ; l’utilisateur gère les uploads. Un accès Canva absent n’est plus un préalable bloquant pour les mots autorisés à générer."
-      ],
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "awaiting_source_allocation",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [],
-          "blockers": [
-            "Préciser si le mot est à générer maintenant ou réservé à un upload utilisateur."
-          ]
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "blocked_solo_batch",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-08:solo"
-          ],
-          "blockers": [
-            "Lot SOLO non approuvé."
-          ]
-        }
-      }
-    },
-    {
-      "id": "montagne-09",
-      "word_fr": "Le puma",
-      "word_en": "The Mountain Lion",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_source_allocation",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
-      "reference_candidates": [],
-      "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "Aucune illustration correspondante identifiée dans les 17 références ; aucune entrée dans la bibliothèque de production."
-      },
-      "canva_inventory": {
-        "search_status": "blocked_no_tool",
-        "found_items": [],
-        "validation_evidence": null,
-        "manual_action": "Rendre disponible un accès Canva en lecture seule ou transmettre les résultats vérifiables d’une recherche manuelle."
-      },
-      "notes": [
-        "Aucun asset approuvé trouvé localement ; nouvelle création seulement si la recherche Canva conclut à son absence.",
-        "Vérifier les assets avant lancement ; l’utilisateur gère les uploads. Un accès Canva absent n’est plus un préalable bloquant pour les mots autorisés à générer."
-      ],
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "awaiting_source_allocation",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [],
-          "blockers": [
-            "Préciser si le mot est à générer maintenant ou réservé à un upload utilisateur."
-          ]
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "blocked_solo_batch",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-09:solo"
-          ],
-          "blockers": [
-            "Lot SOLO non approuvé."
-          ]
-        }
-      }
-    },
-    {
-      "id": "montagne-10",
-      "word_fr": "Le loup",
-      "word_en": "The Wolf",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_source_allocation",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
-      "reference_candidates": [
-        "ref-012"
-      ],
-      "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "Loup reconnaissable dans ref-012 : scène validée comme référence collective, pas de solo final approuvé."
-      },
-      "canva_inventory": {
-        "search_status": "blocked_no_tool",
-        "found_items": [],
-        "validation_evidence": null,
-        "manual_action": "Rendre disponible un accès Canva en lecture seule ou transmettre les résultats vérifiables d’une recherche manuelle."
-      },
-      "notes": [
-        "Loup reconnaissable dans ref-012 : scène validée comme référence collective, pas de solo final approuvé.",
-        "Vérifier les assets avant lancement ; l’utilisateur gère les uploads. Un accès Canva absent n’est plus un préalable bloquant pour les mots autorisés à générer."
-      ],
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "awaiting_source_allocation",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [],
-          "blockers": [
-            "Préciser si le mot est à générer maintenant ou réservé à un upload utilisateur."
-          ]
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "blocked_solo_batch",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-10:solo"
-          ],
-          "blockers": [
-            "Lot SOLO non approuvé."
-          ]
-        }
-      }
-    },
-    {
-      "id": "montagne-11",
-      "word_fr": "L'ours",
-      "word_en": "The Bear",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_source_allocation",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
-      "reference_candidates": [
-        "ref-012"
-      ],
-      "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "Ours reconnaissable dans ref-012 : scène validée comme référence collective, pas de solo final approuvé."
-      },
-      "canva_inventory": {
-        "search_status": "blocked_no_tool",
-        "found_items": [],
-        "validation_evidence": null,
-        "manual_action": "Rendre disponible un accès Canva en lecture seule ou transmettre les résultats vérifiables d’une recherche manuelle."
-      },
-      "notes": [
-        "Ours reconnaissable dans ref-012 : scène validée comme référence collective, pas de solo final approuvé.",
-        "Vérifier les assets avant lancement ; l’utilisateur gère les uploads. Un accès Canva absent n’est plus un préalable bloquant pour les mots autorisés à générer."
-      ],
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "awaiting_source_allocation",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [],
-          "blockers": [
-            "Préciser si le mot est à générer maintenant ou réservé à un upload utilisateur."
-          ]
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "blocked_solo_batch",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-11:solo"
-          ],
-          "blockers": [
-            "Lot SOLO non approuvé."
-          ]
-        }
-      }
-    },
-    {
-      "id": "montagne-12",
-      "word_fr": "La panthère des neiges",
-      "word_en": "The Snow Leopard",
-      "expected_types": [
-        "solo",
-        "en-contexte"
-      ],
-      "type_plan_status": "proposed_not_started",
-      "status": "awaiting_source_allocation",
-      "source": null,
-      "source_reference": null,
-      "approved_version": null,
-      "approved_asset_ids": [],
-      "reference_candidates": [],
-      "project_inventory": {
-        "approved_production_asset": false,
-        "artistic_reference_note": "Aucune illustration correspondante identifiée dans les 17 références ; aucune entrée dans la bibliothèque de production."
-      },
-      "canva_inventory": {
-        "search_status": "blocked_no_tool",
-        "found_items": [],
-        "validation_evidence": null,
-        "manual_action": "Rendre disponible un accès Canva en lecture seule ou transmettre les résultats vérifiables d’une recherche manuelle."
-      },
-      "notes": [
-        "Aucun asset approuvé trouvé localement ; nouvelle création seulement si la recherche Canva conclut à son absence.",
-        "Vérifier les assets avant lancement ; l’utilisateur gère les uploads. Un accès Canva absent n’est plus un préalable bloquant pour les mots autorisés à générer."
-      ],
-      "phase_tracking": {
-        "solo": {
-          "batch_id": "montagne-solo-lot-01",
-          "status": "awaiting_source_allocation",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [],
-          "blockers": [
-            "Préciser si le mot est à générer maintenant ou réservé à un upload utilisateur."
-          ]
-        },
-        "en-contexte": {
-          "batch_id": "montagne-en-contexte-lot-01",
-          "status": "blocked_solo_batch",
-          "qa_status": "not_run",
-          "human_decision": "pending",
-          "human_evidence": null,
-          "approved_asset_id": null,
-          "approved_version": null,
-          "correction_attempt": 0,
-          "dependencies": [
-            "montagne-solo-lot-01",
-            "montagne-12:solo"
-          ],
-          "blockers": [
-            "Lot SOLO non approuvé."
-          ]
-        }
-      }
-    }
-  ],
-  "authorization_scope_note": "Go utilisateur pour le lot SOLO uniquement. Marmotte à réutiliser. Répartition des 11 absents entre génération immédiate et uploads annoncés en attente de clarification ; aucun EN-CONTEXTE ou SCÈNE autorisé.",
-  "current_phase": "solo",
-  "workflow_status": "solo_authorized_awaiting_source_allocation",
-  "batches": [
-    {
-      "id": "montagne-solo-lot-01",
-      "phase": "solo",
-      "scope_status": "proposed",
-      "required_illustration_ids": [
-        "montagne-01",
-        "montagne-02",
-        "montagne-03",
-        "montagne-04",
-        "montagne-05",
-        "montagne-06",
-        "montagne-07",
-        "montagne-08",
-        "montagne-09",
-        "montagne-10",
-        "montagne-11",
-        "montagne-12"
-      ],
-      "reused_asset_ids": [
-        "asset-marmotte-solo-v1"
-      ],
-      "to_produce_after_inventory": [
-        "montagne-02",
-        "montagne-03",
-        "montagne-04",
-        "montagne-05",
-        "montagne-06",
-        "montagne-07",
-        "montagne-08",
-        "montagne-09",
-        "montagne-10",
-        "montagne-11",
-        "montagne-12"
-      ],
-      "prerequisite_batch_ids": [],
-      "human_gate_status": "not_passed",
-      "launch_authorized": true,
-      "status": "awaiting_source_allocation",
-      "blockers": [
-        "Clarification de la répartition génération / uploads parmi les 11 mots absents."
-      ],
-      "human_launch_evidence": "Message utilisateur : « tu as mon go pour la génération solo ». Le passage collectif vers la phase suivante reste non approuvé."
-    },
-    {
-      "id": "montagne-en-contexte-lot-01",
-      "phase": "en-contexte",
-      "scope_status": "proposed",
-      "required_illustration_ids": [
-        "montagne-01",
-        "montagne-02",
-        "montagne-03",
-        "montagne-04",
-        "montagne-05",
-        "montagne-06",
-        "montagne-07",
-        "montagne-08",
-        "montagne-09",
-        "montagne-10",
-        "montagne-11",
-        "montagne-12"
-      ],
-      "reused_asset_ids": [
-        "asset-marmotte-montagne-contexte-v4"
-      ],
-      "to_produce_after_inventory": [
-        "montagne-02",
-        "montagne-03",
-        "montagne-04",
-        "montagne-05",
-        "montagne-06",
-        "montagne-07",
-        "montagne-08",
-        "montagne-09",
-        "montagne-10",
-        "montagne-11",
-        "montagne-12"
-      ],
-      "prerequisite_batch_ids": [
-        "montagne-solo-lot-01"
-      ],
-      "human_gate_status": "not_passed",
-      "launch_authorized": false,
-      "status": "blocked_prerequisite",
-      "blockers": [
-        "Toutes les illustrations requises de la phase précédente doivent être approuvées."
-      ]
-    },
-    {
-      "id": "montagne-scene-lot-01",
-      "phase": "scene",
-      "scope_status": "awaiting_brief",
-      "required_illustration_ids": [],
-      "reused_asset_ids": [],
-      "to_produce_after_inventory": [],
-      "prerequisite_batch_ids": [
-        "montagne-en-contexte-lot-01"
-      ],
-      "human_gate_status": "not_passed",
-      "launch_authorized": false,
-      "status": "blocked_prerequisite",
-      "blockers": [
-        "Toutes les illustrations requises de la phase précédente doivent être approuvées.",
-        "Nombre et briefs des scènes non validés ; liste vide ne signifie pas phase achevée."
-      ]
-    },
-    {
-      "id": "montagne-canva-lot-01",
-      "phase": "canva",
-      "scope_status": "awaiting_brief",
-      "required_illustration_ids": [],
-      "reused_asset_ids": [],
-      "to_produce_after_inventory": [],
-      "prerequisite_batch_ids": [
-        "montagne-scene-lot-01"
-      ],
-      "human_gate_status": "not_passed",
-      "launch_authorized": false,
-      "status": "blocked_prerequisite",
-      "blockers": [
-        "Toutes les illustrations requises de la phase précédente doivent être approuvées.",
-        "Outils Canva indisponibles ici.",
-        "Définir la liste complète des visuels, modèles et autorisation des modifications."
-      ]
-    }
-  ],
-  "authorized_phases": [
-    "solo"
-  ]
+ "carnet": "animaux-montagne",
+ "elements": [
+  {
+   "id": "01",
+   "fr": "La marmotte",
+   "en": "The Marmot",
+   "solo": {
+    "statut": "valide",
+    "asset": "asset-marmotte-solo-v1"
+   },
+   "en_contexte": {
+    "statut": "valide",
+    "asset": "asset-marmotte-montagne-contexte-v4"
+   }
+  },
+  {
+   "id": "02",
+   "fr": "Le chien de berger",
+   "en": "The Sheepdog",
+   "solo": {
+    "statut": "a_produire",
+    "asset": null
+   },
+   "en_contexte": {
+    "statut": "a_produire",
+    "asset": null
+   }
+  },
+  {
+   "id": "03",
+   "fr": "Le yak",
+   "en": "The Yak",
+   "solo": {
+    "statut": "a_produire",
+    "asset": null
+   },
+   "en_contexte": {
+    "statut": "a_produire",
+    "asset": null
+   }
+  },
+  {
+   "id": "04",
+   "fr": "L'élan",
+   "en": "The Moose",
+   "solo": {
+    "statut": "a_produire",
+    "asset": null
+   },
+   "en_contexte": {
+    "statut": "a_produire",
+    "asset": null
+   }
+  },
+  {
+   "id": "05",
+   "fr": "Le serpent",
+   "en": "The Snake",
+   "solo": {
+    "statut": "a_produire",
+    "asset": null
+   },
+   "en_contexte": {
+    "statut": "a_produire",
+    "asset": null
+   }
+  },
+  {
+   "id": "06",
+   "fr": "La chouette",
+   "en": "The Owl",
+   "solo": {
+    "statut": "a_produire",
+    "asset": null
+   },
+   "en_contexte": {
+    "statut": "a_produire",
+    "asset": null
+   }
+  },
+  {
+   "id": "07",
+   "fr": "L'aigle",
+   "en": "The Eagle",
+   "solo": {
+    "statut": "a_produire",
+    "asset": null
+   },
+   "en_contexte": {
+    "statut": "a_produire",
+    "asset": null
+   }
+  },
+  {
+   "id": "08",
+   "fr": "Le lynx",
+   "en": "The Lynx",
+   "solo": {
+    "statut": "a_produire",
+    "asset": null
+   },
+   "en_contexte": {
+    "statut": "a_produire",
+    "asset": null
+   }
+  },
+  {
+   "id": "09",
+   "fr": "Le puma",
+   "en": "The Mountain Lion",
+   "solo": {
+    "statut": "a_produire",
+    "asset": null
+   },
+   "en_contexte": {
+    "statut": "a_produire",
+    "asset": null
+   }
+  },
+  {
+   "id": "10",
+   "fr": "Le loup",
+   "en": "The Wolf",
+   "solo": {
+    "statut": "a_produire",
+    "asset": null
+   },
+   "en_contexte": {
+    "statut": "a_produire",
+    "asset": null
+   }
+  },
+  {
+   "id": "11",
+   "fr": "L'ours",
+   "en": "The Bear",
+   "solo": {
+    "statut": "a_produire",
+    "asset": null
+   },
+   "en_contexte": {
+    "statut": "a_produire",
+    "asset": null
+   }
+  },
+  {
+   "id": "12",
+   "fr": "La panthère des neiges",
+   "en": "The Snow Leopard",
+   "solo": {
+    "statut": "a_produire",
+    "asset": null
+   },
+   "en_contexte": {
+    "statut": "a_produire",
+    "asset": null
+   }
+  }
+ ]
 }
