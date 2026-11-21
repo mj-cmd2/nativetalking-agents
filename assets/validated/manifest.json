@@ -1,92 +1,28 @@
 {
-  "schema_version": 1,
-  "path_base": "repository_root",
-  "asset_fields": {
-    "id": "Identifiant unique et stable.",
-    "word_fr": "Mot ou sujet en français.",
-    "word_en": "Traduction anglaise approuvée.",
-    "type": "solo | en-contexte | scene | couverture | fiche-produit",
-    "path": "Chemin réel depuis la racine du dépôt.",
-    "approved_version": "Version effectivement approuvée.",
-    "carnet_ids": "Liste des carnets associés, sans copie du fichier.",
-    "provenance": "project | canva_uploaded | new_generation",
-    "validation_status": "approved",
-    "validation_evidence": "Référence humaine documentée ; date exacte ou null si inconnue.",
-    "sha256": "Empreinte des octets du fichier approuvé.",
-    "restrictions": "Liste des limites de réutilisation."
-  },
   "assets": [
     {
       "id": "asset-marmotte-solo-v1",
-      "word_fr": "La marmotte",
-      "word_en": "The Marmot",
+      "fr": "La marmotte",
+      "en": "The Marmot",
       "type": "solo",
-      "path": "assets/validated/solo/marmotte_solo_v1.png",
-      "approved_version": "v1",
-      "carnet_ids": [
-        "animaux-montagne"
-      ],
-      "provenance": "canva_uploaded",
-      "validation_status": "approved",
-      "validation_evidence": {
-        "source": "Conversation NativeTalking : marmotte explicitement signalée validée par l’utilisateur ; visuel fourni puis fichier ajouté par l’utilisateur dans Git au commit b3c14a7. Correspondance visuelle vérifiée après réception.",
-        "validated_at": null
-      },
+      "file": "assets/validated/solo/marmotte_solo_v1.png",
       "sha256": "a88b7e2279ceca7edcdbca5196f18cdf2b6252633bc72fa3f0621f29cdff0345",
       "restrictions": [
         "Approbation du solo uniquement ; une nouvelle version en contexte nécessite son propre contrôle qualité et sa validation humaine.",
         "Ne vaut pas autorisation de modification Canva."
-      ],
-      "provenance_details": {
-        "design_id": "DAHaLbY9tQ0",
-        "page": 2,
-        "media_id": "MAHaLny0gFY",
-        "source_report": "Informations Canva transmises par l’utilisateur depuis une autre conversation, non vérifiées directement ici.",
-        "import_commit": "b3c14a7"
-      },
-      "notes": [
-        "PNG 1254 × 1254 pixels, ouvert et examiné visuellement.",
-        "Nom versionné marmotte_solo_v1.png ; v1 désigne la première version approuvée enregistrée dans la bibliothèque, sans prétendre à une version de génération Canva. Renommage sans altération des octets."
       ]
     },
     {
       "id": "asset-marmotte-montagne-contexte-v4",
-      "word_fr": "La marmotte",
-      "word_en": "The Marmot",
+      "fr": "La marmotte",
+      "en": "The Marmot",
       "type": "en-contexte",
-      "path": "assets/validated/en-contexte/marmotte_montagne_contexte_v4.png",
-      "approved_version": "v4",
-      "carnet_ids": [
-        "animaux-montagne"
-      ],
-      "provenance": "new_generation",
-      "validation_status": "approved",
-      "validation_evidence": {
-        "source_type": "user_message",
-        "source": "Conversation NativeTalking, après présentation de la v4 : « c’est validé, tu peux l’enregistrer ».",
-        "validated_by": "user",
-        "validated_at": null,
-        "date_note": "Horodatage exact du message non disponible."
-      },
+      "file": "assets/validated/en-contexte/marmotte_montagne_contexte_v4.png",
       "sha256": "00dd19b16da2e327a52fa7de3c42ec3cbaf1b4d48bd952e73f01615c6423071f",
       "restrictions": [
         "Validation de cette version exacte uniquement ; ne vaut pas autorisation de modification Canva ni de publication GitHub.",
         "Quelques traits de texture fonctionnelle dans l’intérieur du terrier sont acceptés pour cette illustration ; ne pas généraliser aux autres décors.",
         "Aptitude à une taille physique d’impression non certifiée."
-      ],
-      "provenance_details": {
-        "source_asset_id": "asset-marmotte-solo-v1",
-        "base_work_version": "v2",
-        "generation_tool": "image_gen__imagegen",
-        "correction_attempt": 3,
-        "generation_trace": "assets/work/animaux-montagne/marmotte/marmotte_montagne_contexte_v4.trace.json",
-        "qa_agent": "/root/marmotte_reviewer_v4",
-        "qa_status": "APPROVED_QA"
-      },
-      "notes": [
-        "PNG RGB 1448 × 1086, paysage4:3 exact.",
-        "Marmotte debout sur pattes arrière, échelle réduite et composition aérée.",
-        "Fichier copié octet pour octet depuis la v4 présentée et approuvée ; v1 à v3 conservées comme travaux non approuvés."
       ]
     }
   ]

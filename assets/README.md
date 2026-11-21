@@ -1,23 +1,30 @@
 # Bibliothèque de production NativeTalking
 
-`validated/manifest.json` indexe uniquement les fichiers finaux explicitement approuvés et réellement présents. `asset_fields` décrit le contrat de chaque entrée ; `assets` est vide à l’initialisation. Aucun modèle fictif n’est enregistré comme illustration. Les `.gitkeep` sont uniquement des marqueurs de dossiers.
+## Organisation
 
-- `validated/solo/`, `validated/en-contexte/`, `validated/scene/` : fichiers communs réutilisables entre carnets.
-- `validated/by-carnet/animaux-montagne/couverture/` et `fiche-produit/` : ressources finales propres à ce carnet.
-- `animaux-montagne/production.json` et `PLAN.md` : préparation et suivi hors bibliothèque approuvée. Les futurs essais seront conservés dans un répertoire de travail extérieur à `validated/`.
+- `validated/solo/`, `validated/en-contexte/`, `validated/scene/` : images approuvées, mutualisées entre carnets, sans sous-dossier par sujet.
+- `validated/by-carnet/<carnet>/` : couvertures et fiches produit propres au carnet.
+- `work/` : essais, traces et rapports QA ; voir `work/README.md`.
+- `../production/<carnet>.json` : suivi du carnet et identifiants des assets utilisés.
 
-## Recherche et archivage
+## Registre minimal
 
-Suivre la procédure d’AGENTS.md : vérifier les assets du projet et réutiliser le solo approuvé présent. L’utilisateur gère la recherche externe et les uploads. Un mot réservé à un upload reste bloqué ; les autres absents peuvent être générés dans le périmètre explicitement autorisé, sans recherche Canva obligatoire. Revérifier le registre avant chaque lancement. L’absence d’accès Canva ne prouve pas l’absence d’existant externe ; aucune récupération automatique n’est supposée.
+`validated/manifest.json` contient uniquement une liste `assets` de fichiers réellement présents et humainement approuvés. Seul l’orchestrateur ajoute une entrée après validation explicite de la version exacte. Aucun champ de preuve ou de statut de validation n’est nécessaire ; la présence dans le registre indique cette approbation.
 
-Avant archivage : ouvrir le fichier, vérifier son identité et son approbation humaine pour cette version exacte, calculer SHA-256, conserver ses octets, puis renseigner tous les champs définis dans le manifeste. Date exacte inconnue : null. Une version ne découle pas du seul nom du fichier ; v1 désigne la première version effectivement approuvée enregistrée pour cet asset, pas une génération Canva supposée.
+Chaque entrée contient :
+- `id` : identifiant unique et stable, utilisé dans le suivi ;
+- `fr`, `en` : mot français et traduction anglaise ;
+- `type` : `solo`, `en-contexte`, `scene`, `couverture` ou `fiche-produit` ;
+- `file` : chemin depuis la racine du dépôt, avec nom versionné ;
+- `sha256` : empreinte des octets approuvés ;
+- `restrictions` : liste facultative de limites ou exceptions propres à l’asset.
 
-Nommer sans espaces ni accents : `marmotte_solo_v1.png`, `marmotte_montagne_contexte_v1.png`, `animaux_montagne_scene_v1.png`. Préserver chaque version approuvée et référencer le même fichier central dans les carnets concernés ; aucune duplication par carnet. Une empreinte ou preuve absente interdit l’inscription dans `assets`.
+Les carnets associés sont déterminés par le suivi de production. Lire uniquement les entrées utiles à la mission.
 
-Les modèles de `references/` restent séparés : validation comme référence artistique, approbation d’une illustration finale et autorisation d’intégration Canva sont trois décisions distinctes. L’archivage n’autorise ni publication GitHub ni modification Canva.
+## Archivage et réutilisation
 
-## Marmotte enregistrée
+Appliquer `AGENTS.md`. Avant archivage, vérifier l’identité du fichier et sa validation humaine explicite, calculer SHA-256, puis conserver ses octets et inscrire l’entrée. Une simple présence dans un dossier ne suffit pas. Ne jamais écraser une version approuvée.
 
-`validated/solo/marmotte_solo_v1.png` est présent dans Git (ajout utilisateur au commit `b3c14a7`), ouvert et vérifié visuellement. Son entrée `asset-marmotte-solo-v1` documente la validation humaine, l’empreinte et la provenance rapportée : design Canva DAHaLbY9tQ0, page 2, média MAHaLny0gFY. Aucun téléchargement automatique n’a été effectué.
+Nommer sans espaces ni accents : `marmotte_solo_v1.png`, `marmotte_montagne_contexte_v4.png`. La version identifie le fichier exact approuvé, sans supposer un historique de génération externe. Réutiliser le fichier central sans doublon par carnet ; vérifier son empreinte et ses restrictions.
 
-Le fichier porte le nom versionné marmotte_solo_v1.png ; ses octets et son empreinte restent inchangés. La version approuvée v1 est enregistrée dans le manifeste. Le solo est disponible comme source prioritaire pour une future illustration en contexte, sans autorisation de génération ni validation implicite de cette future image.
+Les références artistiques restent distinctes des productions approuvées. L’archivage n’autorise ni publication GitHub ni modification Canva.
