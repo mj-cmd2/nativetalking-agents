@@ -45,8 +45,8 @@
    "fr": "L'élan",
    "en": "The Moose",
    "solo": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-elan-solo-v1"
    },
    "en_contexte": {
     "statut": "a_produire",
@@ -58,8 +58,8 @@
    "fr": "Le serpent",
    "en": "The Snake",
    "solo": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-serpent-solo-v1"
    },
    "en_contexte": {
     "statut": "a_produire",
@@ -71,8 +71,8 @@
    "fr": "La chouette",
    "en": "The Owl",
    "solo": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-chouette-solo-v1"
    },
    "en_contexte": {
     "statut": "a_produire",
@@ -110,8 +110,8 @@
    "fr": "Le puma",
    "en": "The Mountain Lion",
    "solo": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-puma-solo-v1"
    },
    "en_contexte": {
     "statut": "a_produire",
@@ -123,8 +123,8 @@
    "fr": "Le loup",
    "en": "The Wolf",
    "solo": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-loup-solo-v1"
    },
    "en_contexte": {
     "statut": "a_produire",
@@ -136,8 +136,8 @@
    "fr": "L'ours",
    "en": "The Bear",
    "solo": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-ours-solo-v1"
    },
    "en_contexte": {
     "statut": "a_produire",
@@ -149,8 +149,8 @@
    "fr": "La panthère des neiges",
    "en": "The Snow Leopard",
    "solo": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-panthere-des-neiges-solo-v1"
    },
    "en_contexte": {
     "statut": "a_produire",
