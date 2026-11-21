@@ -19,8 +19,8 @@
    "fr": "Le chien de berger",
    "en": "The Sheepdog",
    "solo": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-chien-de-berger-solo-v1"
    },
    "en_contexte": {
     "statut": "a_produire",
@@ -84,8 +84,8 @@
    "fr": "L'aigle",
    "en": "The Eagle",
    "solo": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-aigle-solo-v1"
    },
    "en_contexte": {
     "statut": "a_produire",
@@ -97,8 +97,8 @@
    "fr": "Le lynx",
    "en": "The Lynx",
    "solo": {
-    "statut": "a_produire",
-    "asset": null
+    "statut": "valide",
+    "asset": "asset-lynx-solo-v1"
    },
    "en_contexte": {
     "statut": "a_produire",
