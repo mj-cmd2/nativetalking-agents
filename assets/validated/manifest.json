@@ -112,6 +112,30 @@
       "type": "solo",
       "file": "assets/validated/solo/chouette_solo_v1.png",
       "sha256": "ca5f5ec23ee2575ef75f4ae79ff31d878824bc48d2f56fca1ef6927a594e8437"
+    },
+    {
+      "id": "asset-chien-de-berger-en-contexte-v2",
+      "fr": "Le chien de berger",
+      "en": "The Sheepdog",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/chien-de-berger_en-contexte_v2.png",
+      "sha256": "f4f338820c4444f40341c4314ca3fb64f60b591baa4caf76c6cafcbd27e82992"
+    },
+    {
+      "id": "asset-loup-en-contexte-v4",
+      "fr": "Le loup",
+      "en": "The Wolf",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/loup_en-contexte_v4.png",
+      "sha256": "ab130754e707356cc3c13bdb60b5c96f56b086b678b2ef922b7476afe2cca197"
+    },
+    {
+      "id": "asset-ours-en-contexte-v4",
+      "fr": "L'ours",
+      "en": "The Bear",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/ours_en-contexte_v4.png",
+      "sha256": "1d4e32c8c68f836a217b9a9ac7cbfedf149942a7b1f97156543d0a544c838c5a"
     }
   ]
 }
