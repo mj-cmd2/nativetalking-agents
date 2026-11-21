@@ -11,13 +11,13 @@ Carnets de coloriage éducatifs pour jeunes enfants anglophones découvrant le v
 - Sujets immédiatement reconnaissables et agréables à colorier.
 - Style, épaisseur de trait et complexité cohérents entre images comparables, avec adaptation au thème du carnet.
 
-Les illustrations approuvées du même sujet sont prioritaires pour préserver son identité visuelle. Lors d’une correction, conserver les éléments approuvés et modifier uniquement ce qui est demandé.
+Les illustrations approuvées du même sujet sont prioritaires pour préserver son identité visuelle. Pour une nouvelle composition, consulter le solo approuvé du carnet à partir du chemin versionné indiqué dans le manifeste. Lors d’une correction, conserver les éléments approuvés et modifier uniquement ce qui est demandé.
 
 ## 2. Illustrations intérieures
 
 ### Dessin
 
-- Noir et blanc, fond blanc uniforme.
+- Noir et blanc, fond visuellement blanc et uniforme à la taille de la page. De faibles variations de pixels imperceptibles à cette échelle peuvent être signalées dans la revue sans déclencher seules une révision. Un gris perceptible, une texture ou un dégradé de fond reste un défaut.
 - Contours noirs nets, réguliers et suffisamment épais ; détails intérieurs plus fins si nécessaire.
 - Formes lisibles, grandes surfaces à colorier, zones principalement fermées.
 - Yeux simples avec reflets, sourcils discrets et petites bouches expressives lorsque le sujet s’y prête.
