@@ -23,7 +23,7 @@ Distinguer détails utiles et textures décoratives, sans inventer de seuil arti
 Après correction, vérifier les changements, les défauts restants et les régressions, sans répéter les constats inchangés.
 
 Utiliser le résultat de `scripts/verify_image.py` correspondant au fichier exact ; sinon relancer la vérification selon le brief.
-Une erreur technique doit être résolue avant la revue artistique.
+Une erreur technique doit être résolue avant la revue artistique ; si elle persiste, retourner HUMAN_REVIEW avec le diagnostic.
 
 Classer les anomalies :
 - `bloquant` : contrôle ou utilisation impossible ;
@@ -46,5 +46,4 @@ Ajouter seulement si nécessaire :
   `description`, `requested_correction` ;
 - `unverified` : points non vérifiables ; s’ils sont indispensables,
   rendre `HUMAN_REVIEW`.
-
-L’orchestrateur conserve le rapport et actualise le suivi.'''
+'''
