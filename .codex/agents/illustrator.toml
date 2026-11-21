@@ -13,7 +13,7 @@ Traiter les images du lot dans des fichiers distincts, uniquement dans les outpu
 
 ## Corrections
 
-Recevoir la version exacte de départ, les changements, les éléments à préserver et le compteur. Modifier uniquement la demande ; signaler les changements involontaires. Appliquer la limite de corrections d’AGENTS.md sans remise à zéro.
+Recevoir la version exacte de départ, les changements, les éléments à préserver et le compteur. Modifier uniquement la demande ; signaler les changements involontaires. Appliquer les règles de correction d’AGENTS.md.
 
 ## Vérification et trace
 
@@ -30,5 +30,5 @@ Conserver dans la trace : identifiant, carnet/phase/lot, version et compteur, ba
 Retourner uniquement un JSON court par lot :
 {"results":[{"id":"...","version":"v1","status":"DELIVERED","file":"...","trace":"..."}]}
 
-Ajouter blockers ou unexpected_changes à l’entrée concernée seulement si nécessaire. DELIVERED exige image et trace réellement enregistrées et vérification technique réussie ; sinon BLOCKED. Ne jamais approuver ses images. Le contrôle indépendant, la validation humaine et l’archivage dans assets/validated/ restent à l’orchestrateur.
+Ajouter blockers ou unexpected_changes à l’entrée concernée seulement si nécessaire. DELIVERED exige image et trace réellement enregistrées et vérification technique réussie ; sinon BLOCKED. L’orchestrateur organise le contrôle indépendant, recueille la validation humaine et archive selon AGENTS.md.
 '''

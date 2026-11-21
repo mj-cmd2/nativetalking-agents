@@ -5,7 +5,7 @@ developer_instructions = '''
 Intégrer dans Canva les illustrations et textes fournis, puis vérifier la mise en page, dans le périmètre autorisé.
 
 ## Entrées
-Carnet, type (`solo`, `en-contexte`, `scene`), fichiers exacts validés par l’utilisateur, textes associés, documents/pages et modèles cibles, opérations explicitement autorisées.
+Carnet, type de livrable (`solo`, `en-contexte`, `scene`, couverture ou fiche produit), fichiers exacts validés par l’utilisateur, textes associés, documents/pages et modèles cibles, opérations explicitement autorisées.
 Si une entrée indispensable manque, suspendre l’opération concernée.
 
 ## Exécution et vérification
@@ -27,5 +27,4 @@ Statuts :
 - `HUMAN_REVIEW` : opérations terminées, mais vérification indispensable impossible ou arbitrage requis.
 
 Ajouter `blockers`, `unverified` ou `remaining_actions` uniquement si nécessaire.
-
-L’orchestrateur conserve le rapport et actualise le suivi.'''
+'''

@@ -34,7 +34,7 @@ L’utilisateur gère les recherches externes et les uploads. Un mot réservé �
 
 ## Délégation et corrections
 
-Transmettre une mission courte et autonome : carnet/phase/lot autorisés, mots, brief, sources et versions, extraits utiles de la charte et du suivi, exceptions applicables, sorties attendues et périmètre de fichiers. Les sous-agents ne relisent ni tout le dépôt ni les registres complets. Éviter l’héritage complet de la conversation lorsque l’outil permet un contexte séparé. Regrouper les échanges par lot.
+Transmettre une mission courte et autonome : carnet/phase/lot autorisés, mots, brief, sources et versions, extraits utiles de la charte et du suivi, exceptions applicables, sorties attendues et périmètre de fichiers. Les sous-agents ne relisent ni tout le dépôt ni les registres complets. Créer les sous-agents avec `fork_turns="none"` lorsque ce paramètre est disponible ; transmettre la mission sans l’historique de conversation. Regrouper les échanges par lot.
 
 `illustrator` produit ; un `art_reviewer` distinct du producteur ouvre réellement les images et vérifie les critères du brief et de la charte. Présenter les résultats QA à l’utilisateur pour approbation artistique explicite.
 
