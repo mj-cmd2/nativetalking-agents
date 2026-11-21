@@ -1,30 +1,29 @@
-# Bibliothèque de production NativeTalking
+# Assets NativeTalking
 
 ## Organisation
 
-- `validated/solo/`, `validated/en-contexte/`, `validated/scene/` : images approuvées, mutualisées entre carnets, sans sous-dossier par sujet.
+- `work/<carnet>/<phase>/<sujet>/` : travaux, traces et rapports ; voir [work/README.md](work/README.md).
+- `validated/{solo,en-contexte,scene}/` : images approuvées mutualisées, sans sous-dossier par sujet.
 - `validated/by-carnet/<carnet>/` : couvertures et fiches produit propres au carnet.
-- `work/` : essais, traces et rapports QA ; voir `work/README.md`.
-- `../production/<carnet>.json` : suivi du carnet et identifiants des assets utilisés.
+- [../production/](../production/) : suivi des carnets, avec les identifiants des assets utilisés.
 
-## Registre minimal
+## Registre
 
-`validated/manifest.json` contient uniquement une liste `assets` de fichiers réellement présents et humainement approuvés. Seul l’orchestrateur ajoute une entrée après validation explicite de la version exacte. Aucun champ de preuve ou de statut de validation n’est nécessaire ; la présence dans le registre indique cette approbation.
+[validated/manifest.json](validated/manifest.json) contient une liste `assets` :
 
-Chaque entrée contient :
-- `id` : identifiant unique et stable, utilisé dans le suivi ;
-- `fr`, `en` : mot français et traduction anglaise ;
-- `type` : `solo`, `en-contexte`, `scene`, `couverture` ou `fiche-produit` ;
-- `file` : chemin depuis la racine du dépôt, avec nom versionné ;
-- `sha256` : empreinte des octets approuvés ;
-- `restrictions` : liste facultative de limites ou exceptions propres à l’asset.
+| Champ | Contenu |
+| --- | --- |
+| `id` | Identifiant unique et stable. |
+| `fr`, `en` | Mot français et traduction anglaise. |
+| `type` | `solo`, `en-contexte`, `scene`, `couverture` ou `fiche-produit`. |
+| `file` | Chemin depuis la racine du dépôt, avec nom versionné. |
+| `sha256` | Empreinte du fichier exact approuvé. |
+| `restrictions` | Liste facultative de limites ou exceptions propres à l’asset. |
 
-Les carnets associés sont déterminés par le suivi de production. Lire uniquement les entrées utiles à la mission.
+Seul l’orchestrateur inscrit un fichier présent après validation humaine explicite, selon [AGENTS.md](../AGENTS.md). L’entrée indique cette approbation ; aucun champ de preuve supplémentaire n’est requis. Lire uniquement les entrées utiles.
 
-## Archivage et réutilisation
+## Archivage
 
-Appliquer `AGENTS.md`. Avant archivage, vérifier l’identité du fichier et sa validation humaine explicite, calculer SHA-256, puis conserver ses octets et inscrire l’entrée. Une simple présence dans un dossier ne suffit pas. Ne jamais écraser une version approuvée.
+Vérifier l’identité et l’approbation du fichier, calculer SHA-256, conserver les octets et inscrire l’entrée. Ne jamais écraser une version approuvée ni dupliquer un asset par carnet.
 
-Nommer sans espaces ni accents : `marmotte_solo_v1.png`, `marmotte_montagne_contexte_v4.png`. La version identifie le fichier exact approuvé, sans supposer un historique de génération externe. Réutiliser le fichier central sans doublon par carnet ; vérifier son empreinte et ses restrictions.
-
-Les références artistiques restent distinctes des productions approuvées. L’archivage n’autorise ni publication GitHub ni modification Canva.
+Noms sans espaces ni accents, par exemple `marmotte_solo_v1.png` ou `marmotte_montagne_contexte_v4.png`. La version désigne le fichier approuvé, sans supposer un historique de génération externe.
