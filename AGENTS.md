@@ -11,7 +11,7 @@ Trois distinctions obligatoires : référence artistique validée ≠ production
 ## Documents et lecture ciblée
 
 - `charte-graphique.md` : règles artistiques, références de style, chemins exacts, statuts, restrictions et exceptions. Ne pas recréer de manifeste séparé pour les références artistiques.
-- `assets/README.md` : stockage ; `assets/validated/manifest.json` : fichiers finaux approuvés, versions, empreintes et preuves humaines.
+- `assets/README.md` : stockage ; `assets/validated/manifest.json` : fichiers finaux approuvés, chemins versionnés, empreintes et restrictions. Seul l’orchestrateur y inscrit un fichier après validation humaine explicite de sa version exacte ; aucune preuve par entrée n’est requise.
 - `production/<carnet>.json` : suivi unique du carnet. Chaque entrée de `elements` contient `id`, le mot français (`fr`), sa traduction (`en`) et les phases présentes (`solo`, `en_contexte`), chacune avec `statut` et `asset` (identifiant du registre ou `null`). Conserver ce format simple ; toute extension de phase doit être explicitement convenue.
 - `.codex/agents/*.toml` : responsabilités et contrats spécifiques des rôles. Les règles communes de ce document s’appliquent à tous.
 
@@ -19,7 +19,7 @@ Trois distinctions obligatoires : référence artistique validée ≠ production
 
 Faire valider les listes bilingues, orientations et périmètres des lots. Identifier les mots communs aux carnets. Chaque brief précise le sujet, le format, la posture/action pertinente, les sources exactes et les critères d’acceptation ; en contexte et en scène, ajouter intention pédagogique, importance du sujet, cadrage, équilibre et décor indispensable.
 
-Avant chaque lancement, vérifier les assets pour intégrer les uploads récents. Réutiliser le solo approuvé du même mot, avec sa version, son empreinte, sa preuve humaine et ses restrictions. Préserver son identité dans les nouvelles compositions ; vérifier aussi l’adéquation des autres assets réutilisés au brief.
+Avant chaque lancement, vérifier les assets pour intégrer les uploads récents. Réutiliser le solo approuvé du même mot, inscrit au registre, avec sa version, son empreinte et ses restrictions. Préserver son identité dans les nouvelles compositions ; vérifier aussi l’adéquation des autres assets réutilisés au brief.
 
 L’utilisateur gère les recherches externes et les uploads. Un mot réservé à un upload ou une illustration approuvée inaccessible reste bloqué, sauf instruction contraire. Les autres absents peuvent être générés dans le lot autorisé, sans recherche Canva obligatoire. L’inaccessibilité de Canva ne prouve aucune absence externe.
 
@@ -63,4 +63,4 @@ Présenter un bilan concis par carnet, phase et lot : produit, approuvé, restan
 | `integre` | Version approuvée intégrée dans Canva et résultat vérifié, dans le périmètre autorisé. |
 | `bloque` | Action impossible ou arbitrage requis ; consigner le motif et la condition de reprise. |
 
-Distinguer le résultat QA (`not_run`, `APPROVED_QA`, `REVISION_REQUIRED`, `HUMAN_REVIEW`) de la décision humaine (en attente, approuvée ou refusée), sans imposer de champs supplémentaires dans le suivi simplifié. Conserver les rapports QA dans les fichiers de travail, les preuves humaines dans le registre des assets et l’autorisation de phase dans le brief ou la décision du lot, sans les dupliquer par animal. `HUMAN_REVIEW` demande un arbitrage. Un refus humain conduit à une correction ou un blocage selon la demande, jamais à un archivage approuvé.
+Distinguer le résultat QA (`not_run`, `APPROVED_QA`, `REVISION_REQUIRED`, `HUMAN_REVIEW`) de la décision humaine (en attente, approuvée ou refusée), sans imposer de champs supplémentaires dans le suivi simplifié. Conserver les rapports QA dans les fichiers de travail, les fichiers approuvés dans le registre des assets et l’autorisation de phase dans le brief ou la décision du lot, sans les dupliquer par animal. `HUMAN_REVIEW` demande un arbitrage. Un refus humain conduit à une correction ou un blocage selon la demande, jamais à un archivage approuvé.
