@@ -56,6 +56,62 @@
       "type": "solo",
       "file": "assets/validated/solo/lynx_solo_v1.png",
       "sha256": "bfa6fb3cc0434ad7fed6fa0ba82ec9f8d0714d1a48418f7c6c14540d3c65bb34"
+    },
+    {
+      "id": "asset-puma-solo-v1",
+      "fr": "Le puma",
+      "en": "The Mountain Lion",
+      "type": "solo",
+      "file": "assets/validated/solo/puma_solo_v1.png",
+      "sha256": "7ca6cd37a9a7a412cd1dad80607801b169befbc0e89baf2f69e7b704a9a7fc13"
+    },
+    {
+      "id": "asset-loup-solo-v1",
+      "fr": "Le loup",
+      "en": "The Wolf",
+      "type": "solo",
+      "file": "assets/validated/solo/loup_solo_v1.png",
+      "sha256": "b51cffe504c8c3c418b63b87e5818193e2205122f130f264cf42aa71fdbc7e1b"
+    },
+    {
+      "id": "asset-ours-solo-v1",
+      "fr": "L'ours",
+      "en": "The Bear",
+      "type": "solo",
+      "file": "assets/validated/solo/ours_solo_v1.png",
+      "sha256": "218b19de9ed825678997592f8bcaf1b2ce3c22f987a82874a344e5f0e8087901"
+    },
+    {
+      "id": "asset-panthere-des-neiges-solo-v1",
+      "fr": "La panthère des neiges",
+      "en": "The Snow Leopard",
+      "type": "solo",
+      "file": "assets/validated/solo/panthere-des-neiges_solo_v1.png",
+      "sha256": "8441666a655b0c8d758fef3a7d5a9e781784cb1a7461d40895a5a390a556ca03"
+    },
+    {
+      "id": "asset-elan-solo-v1",
+      "fr": "L'élan",
+      "en": "The Moose",
+      "type": "solo",
+      "file": "assets/validated/solo/elan_solo_v1.png",
+      "sha256": "ea3485d7e8c03125e79307bfeaf730e600e935502811626cfc28fe124bcaa64c"
+    },
+    {
+      "id": "asset-serpent-solo-v1",
+      "fr": "Le serpent",
+      "en": "The Snake",
+      "type": "solo",
+      "file": "assets/validated/solo/serpent_solo_v1.png",
+      "sha256": "5ce7065041f3fbe5f5124e9fded304a38d53bf35d2c3593879cb2b54411a3901"
+    },
+    {
+      "id": "asset-chouette-solo-v1",
+      "fr": "La chouette",
+      "en": "The Owl",
+      "type": "solo",
+      "file": "assets/validated/solo/chouette_solo_v1.png",
+      "sha256": "ca5f5ec23ee2575ef75f4ae79ff31d878824bc48d2f56fca1ef6927a594e8437"
     }
   ]
 }
