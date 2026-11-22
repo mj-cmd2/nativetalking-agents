@@ -17,7 +17,7 @@ Trois distinctions obligatoires : référence artistique validée ≠ production
 
 ## Préparation et réutilisation
 
-Faire valider les listes bilingues, orientations et périmètres des lots. Identifier les mots communs aux carnets. Chaque brief précise le sujet, le format, la posture/action pertinente, les sources exactes et les critères d’acceptation ; en contexte et en scène, ajouter intention pédagogique, importance du sujet, cadrage, équilibre et décor indispensable.
+Faire valider les listes bilingues, orientations et périmètres des lots. Identifier les mots communs aux carnets. Chaque brief précise le sujet, le format, la posture/action pertinente, les sources exactes et les critères d’acceptation ; en contexte et en scène, ajouter intention pédagogique, importance du sujet, cadrage, équilibre et décor indispensable. Pour une illustration en contexte, relever avant production le cadre du modèle Canva cible et transmettre ses dimensions, sa position et la zone visible au brief. Voir la [fiche du modèle Canva](references/modele-canva-en-contexte.md).
 
 Avant chaque lancement, vérifier les assets pour intégrer les uploads récents. Réutiliser le solo approuvé du même mot, inscrit au registre, avec sa version, son empreinte et ses restrictions. Préserver son identité dans les nouvelles compositions en transmettant au brief ses `preserver` et `restrictions` ; vérifier aussi l’adéquation des autres assets réutilisés au brief.
 
