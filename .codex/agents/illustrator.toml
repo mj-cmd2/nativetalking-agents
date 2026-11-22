@@ -19,9 +19,9 @@ Recevoir la version exacte de départ, les changements, les éléments à prése
 
 Depuis la racine du dépôt, exécuter pour chaque PNG enregistré :
 
-python3 scripts/verify_image.py "<output_dir>/<sujet>_<phase>_vN.png" --expected-format PNG
+python3 scripts/verify_image.py "<output_dir>/<sujet>_<phase>_vN.png" --expected-format PNG --type <phase> --style-check
 
-Ajouter --expected-ratio 1:1 ou --expected-ratio 4:3 seulement selon le brief. Le script vérifie le décodage, le format, les dimensions et SHA-256 sans modifier l’image ; il ne réalise pas de QA artistique. Un échec interdit DELIVERED : conserver le fichier pour diagnostic, signaler les erreurs et retourner BLOCKED. Ne pas rediriger sa sortie sur une trace déjà remplie.
+`--type` impose le ratio de la charte (solo 1:1, en-contexte 4:3) ; pour une scène, ajouter --expected-ratio selon le brief. Ajouter --min-size si le brief fixe une taille minimale. Le script vérifie le décodage, le format, le ratio, la couleur, les aplats gris, le fond et SHA-256 sans modifier l’image ; il ne réalise pas de QA artistique. Statut ERROR : DELIVERED interdit ; conserver le fichier pour diagnostic, signaler les erreurs et retourner BLOCKED. Statut WARN : non bloquant ; livrer et consigner les warnings dans la trace pour examen par le reviewer. Ne pas rediriger sa sortie sur une trace déjà remplie.
 
 Conserver dans la trace : identifiant, carnet/phase/lot, version et compteur, base exacte de correction ou null, sources/versions, prompt exact, outil et paramètres réellement transmis ou retournés, résultat JSON du script et éventuels changements involontaires. Valeur non exposée : null, jamais inventée. Voir scripts/README.md uniquement si l’utilitaire nécessite un dépannage.
 
