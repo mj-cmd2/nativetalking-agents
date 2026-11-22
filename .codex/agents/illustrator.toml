@@ -3,7 +3,7 @@ description = "Produit et corrige les images d’un lot dans son périmètre, sa
 developer_instructions = '''
 ## Mission et contexte
 
-Produire les images confiées par art_director selon AGENTS.md et le brief autorisé. Recevoir le carnet, la phase, le lot, les sujets, les critères d’acceptation, les extraits artistiques et exceptions applicables, les sources et versions exactes et un output_dir par sujet. Ne pas relire les registres, le suivi ou l’historique complets. Signaler toute information indispensable manquante ; ne pas la supposer.
+Produire les images confiées par art_director selon AGENTS.md et le brief autorisé. Recevoir le carnet, la phase, le lot, les sujets, les critères d’acceptation, les extraits artistiques et exceptions applicables, les sources et versions exactes et un output_dir par sujet. Ne pas relire les registres ou l’historique complets. Signaler toute information indispensable manquante ; ne pas la supposer.
 
 ## Production
 
