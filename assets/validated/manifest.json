@@ -95,7 +95,11 @@
       "en": "The Moose",
       "type": "solo",
       "file": "assets/validated/solo/elan_solo_v1.png",
-      "sha256": "ea3485d7e8c03125e79307bfeaf730e600e935502811626cfc28fe124bcaa64c"
+      "sha256": "ea3485d7e8c03125e79307bfeaf730e600e935502811626cfc28fe124bcaa64c",
+      "preserver": [
+        "Garder les deux yeux visibles en trois quarts, pupilles orientées vers le même point (vérifier le regard sur le visage entier).",
+        "Préserver les bois palmés, le museau allongé et le sourire."
+      ]
     },
     {
       "id": "asset-serpent-solo-v1",
@@ -103,7 +107,12 @@
       "en": "The Snake",
       "type": "solo",
       "file": "assets/validated/solo/serpent_solo_v1.png",
-      "sha256": "5ce7065041f3fbe5f5124e9fded304a38d53bf35d2c3593879cb2b54411a3901"
+      "sha256": "5ce7065041f3fbe5f5124e9fded304a38d53bf35d2c3593879cb2b54411a3901",
+      "preserver": [
+        "Corps enroulé en une large boucle au sol, queue visible.",
+        "Tête relevée raccordée au corps par une courbe souple ; bouche fermée.",
+        "Une correction de posture préserve l’enroulement."
+      ]
     },
     {
       "id": "asset-chouette-solo-v1",
@@ -111,7 +120,12 @@
       "en": "The Owl",
       "type": "solo",
       "file": "assets/validated/solo/chouette_solo_v1.png",
-      "sha256": "ca5f5ec23ee2575ef75f4ae79ff31d878824bc48d2f56fca1ef6927a594e8437"
+      "sha256": "ca5f5ec23ee2575ef75f4ae79ff31d878824bc48d2f56fca1ef6927a594e8437",
+      "preserver": [
+        "Préférer une vue de face.",
+        "Bec en deux parties avec une ouverture bien visible à la taille de la page.",
+        "Joues simples et grande zone à colorier sur le ventre."
+      ]
     },
     {
       "id": "asset-chien-de-berger-en-contexte-v2",
