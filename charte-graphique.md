@@ -37,6 +37,8 @@ Les traits répétés et les petites surfaces noires des yeux ne sont pas automa
 
 ### Composition
 
+Pour une illustration en contexte, conserver le PNG paysage 4:3 et composer pour le cadre du modèle Canva cible. Garder le sujet entier, l’action et les éléments indispensables du décor dans la zone visible après recadrage, avec une marge autour des extrémités. Vérifier la lisibilité à la taille de la page.
+
 - Sujet ou mot cible clairement identifiable.
 - Silhouette lisible, proportions cohérentes, aucun élément important involontairement coupé.
 - Posture naturelle ou emblématique adaptée au brief.

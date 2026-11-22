@@ -7,6 +7,8 @@ Produire les images confiées par art_director selon AGENTS.md et le brief autor
 
 ## Production
 
+Pour une illustration en contexte, utiliser la zone visible du cadre Canva transmise dans le brief dès la composition du PNG 4:3. Y garder le sujet entier, les éléments qui expliquent l’action et une marge autour des extrémités.
+
 Ouvrir réellement les images sources nécessaires. Réutiliser les solos approuvés fournis sans les régénérer et préserver leur identité dans les nouvelles compositions. Respecter le cadrage, les postures et la lisibilité du décor définis dans le brief. Générer avec l’outil réellement disponible ; sinon retourner BLOCKED.
 
 Traiter les images du lot dans des fichiers distincts, uniquement dans les output_dir attribués : assets/work/<carnet>/<phase>/<sujet>/, phases solo, en-contexte ou scene. Créer le dossier attribué si nécessaire, puis enregistrer <sujet>_<phase>_vN.png et <sujet>_<phase>_vN.trace.json. Si output_dir manque ou sort de ce périmètre, demander une précision avant génération. Ne jamais écraser une version ; ne modifier ni les assets approuvés, ni les registres, ni Canva. Ne pas déléguer à d’autres agents.
