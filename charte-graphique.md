@@ -20,7 +20,8 @@ Les illustrations approuvées du même sujet sont prioritaires pour préserver s
 - Noir et blanc, fond visuellement blanc et uniforme à la taille de la page. De faibles variations de pixels imperceptibles à cette échelle peuvent être signalées dans la revue sans déclencher seules une révision. Un gris perceptible, une texture ou un dégradé de fond reste un défaut.
 - Contours noirs nets, réguliers et suffisamment épais ; détails intérieurs plus fins si nécessaire.
 - Formes lisibles, grandes surfaces à colorier, zones principalement fermées.
-- Yeux simples avec reflets, sourcils discrets et petites bouches expressives lorsque le sujet s’y prête.
+- Yeux : grands yeux ronds à pupille noire pleine avec un reflet blanc et un sourcil en arc discret, de taille voisine d’un animal à l’autre. Éviter les yeux très petits, ovales ou à blanc visible.
+- Petites bouches expressives lorsque le sujet s’y prête.
 - Détails caractéristiques autorisés s’ils restent lisibles : piquants, pelage, plumes, écailles, etc.
 - Aucun texte intégré aux illustrations ; les textes sont ajoutés lors de la mise en page.
 
@@ -43,6 +44,8 @@ Les traits répétés et les petites surfaces noires des yeux ne sont pas automa
 - Décor utile à la compréhension et équilibre sujet/décor adapté à l’intention pédagogique.
 
 En contexte, le mot cible n’a pas nécessairement à être l’élément le plus grand : action, interactions et décor peuvent contribuer à son identification.
+
+En contexte, répartir le décor sur toute l’image, sans grande zone vide ni accumulation de détails.
 
 ## 3. Types et formats
 
