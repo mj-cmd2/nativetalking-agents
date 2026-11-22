@@ -5,7 +5,6 @@
 - `work/<carnet>/<phase>/<sujet>/` : travaux, traces et rapports ; voir [work/README.md](work/README.md).
 - `validated/{solo,en-contexte,scene}/` : images approuvées mutualisées, sans sous-dossier par sujet.
 - `validated/by-carnet/<carnet>/` : couvertures et fiches produit propres au carnet.
-- [../production/](../production/) : suivi des carnets, avec les identifiants des assets utilisés.
 
 ## Registre
 
@@ -19,6 +18,7 @@
 | `file` | Chemin depuis la racine du dépôt, avec nom versionné. |
 | `sha256` | Empreinte du fichier exact approuvé. |
 | `restrictions` | Liste facultative de limites ou exceptions propres à l’asset. |
+| `preserver` | Liste facultative de caractéristiques à conserver dans les nouvelles compositions du sujet. |
 
 Seul l’orchestrateur inscrit un fichier présent après validation humaine explicite, selon [AGENTS.md](../AGENTS.md). L’entrée indique cette approbation ; aucun champ de preuve supplémentaire n’est requis. Lire uniquement les entrées utiles.
 
