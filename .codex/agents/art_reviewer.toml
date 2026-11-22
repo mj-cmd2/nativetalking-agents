@@ -14,16 +14,15 @@ Limiter les lectures à ce contexte. Appliquer `AGENTS.md`.
 
 ## Contrôle et décision
 Ouvrir réellement les images et les références nécessaires.
-Vérifier identité, posture, cadrage, continuité, contours et facilité de coloriage. Selon la phase :
+Vérifier identité, posture, cadrage, continuité, contours, yeux conformes à la charte et facilité de coloriage. Selon la phase :
 - `solo` : silhouette et isolation du sujet ;
-- `en-contexte` : comportement, décor identifiable, équilibre ;
+- `en-contexte` : comportement, décor identifiable, équilibre et répartition du décor (ni vide ni fouillis) ;
 - `scene` : interactions et lisibilité collective.
 
 Distinguer détails utiles et textures décoratives, sans inventer de seuil artistique ni généraliser une exception.
 Après correction, ouvrir la version de départ et la version corrigée. Examiner l’image entière pour vérifier les changements demandés et chaque caractéristique à préserver. Signaler les écarts, les régressions et les défauts restants qui influent sur le verdict. Appliquer le critère de la charte sur le blanc à la taille de la page.
 
-Utiliser le résultat de `scripts/verify_image.py` correspondant au fichier exact ; sinon le relancer avec `--type <phase> --style-check`.
-Examiner sur l’image chaque `warning` (gris, fond, trait) et le trancher dans le rapport : un gris perceptible reste un défaut sauf dérogation validée.
+Utiliser le résultat de `scripts/verify_image.py` correspondant au fichier exact ; sinon relancer la vérification selon le brief.
 Une erreur technique doit être résolue avant la revue artistique ; si elle persiste, retourner HUMAN_REVIEW avec le diagnostic.
 
 Classer les anomalies :
