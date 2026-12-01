@@ -17,7 +17,7 @@ Trois distinctions obligatoires : référence artistique validée ≠ production
 
 ## Préparation et réutilisation
 
-Faire valider les listes bilingues, orientations et périmètres des lots. Identifier les mots communs aux carnets. Chaque brief précise le sujet, le format, la posture/action pertinente, les sources exactes et les critères d’acceptation ; en contexte et en scène, ajouter intention pédagogique, importance du sujet, cadrage, équilibre et décor indispensable. Pour une illustration en contexte, relever avant production le cadre du modèle Canva cible et transmettre ses dimensions, sa position et la zone visible au brief. Voir la [fiche du modèle Canva](references/modele-canva-en-contexte.md).
+Faire valider les listes bilingues, orientations et périmètres des lots. Identifier les mots communs aux carnets. Chaque brief précise le sujet, le format, la posture/action pertinente, les sources exactes et les critères d’acceptation ; en contexte et en scène, ajouter intention pédagogique, importance du sujet, cadrage, équilibre et décor indispensable. Pour une illustration en contexte, relever avant production le cadre du modèle Canva cible et transmettre ses dimensions, sa position et la zone visible au brief. Réutiliser le cadre du carnet dans [les cadres Canva](references/cadres-canva.json) lorsqu’il est connu.
 
 Avant chaque lancement, vérifier les assets pour intégrer les uploads récents. Réutiliser le solo approuvé du même mot, inscrit au registre, avec sa version, son empreinte et ses restrictions. Préserver son identité dans les nouvelles compositions en transmettant au brief ses `preserver` et `restrictions` ; vérifier aussi l’adéquation des autres assets réutilisés au brief.
 
@@ -34,11 +34,11 @@ L’utilisateur gère les recherches externes et les uploads. Un mot réservé �
 
 ## Délégation et corrections
 
-Transmettre une mission courte et autonome : carnet/phase/lot autorisés, mots, brief, sources et versions, extraits utiles de la charte et du registre, exceptions applicables, sorties attendues et périmètre de fichiers. Les sous-agents ne relisent ni tout le dépôt ni les registres complets. Créer les sous-agents avec `fork_turns="none"` lorsque ce paramètre est disponible ; transmettre la mission sans l’historique de conversation. Regrouper les échanges par lot.
+Confier chaque illustration à un même `illustrator` jusqu’à validation, sauf indisponibilité. Paralléliser les sujets indépendants. Envoyer une mission autonome et courte, issue du seul brief en vigueur : périmètre, critères, sources exactes et sortie. Pour une reprise, envoyer la base exacte, les changements, les éléments à préserver et le compteur. Garder une référence de style par défaut et ajouter les sources indispensables. Utiliser `fork_turns="none"` si disponible.
 
-`illustrator` produit ; un `art_reviewer` distinct du producteur ouvre réellement les images et vérifie les critères du brief et de la charte. Présenter les résultats QA à l’utilisateur pour approbation artistique explicite.
+Pour le contexte, l’illustrateur exécute `scripts/verify_image.py` avec le cadre du brief et produit l’aperçu recadré. Corriger les erreurs techniques avant de solliciter le relecteur. Un `art_reviewer` indépendant ouvre l’aperçu et, en reprise, compare l’image entière à sa base. Il renvoie le verdict et les seuls écarts utiles. Présenter les images conformes à l’utilisateur pour validation explicite.
 
-Chaque correction désigne sa version exacte de départ, les éléments à préserver, les changements et leurs critères de vérification. Comparer la version corrigée à la version de départ sur l’image entière. Vérifier les changements demandés et la conservation des caractéristiques indiquées dans le brief. Signaler tout écart avec ces caractéristiques dans le rapport QA. Maximum **deux corrections après l’initiale** : compteur 0, puis 1 et 2, sans remise à zéro en repartant d’une ancienne version. Après échec de la deuxième correction, suspendre et demander un arbitrage humain ; aucune troisième correction automatique. Cette limite ne requalifie pas les productions historiques déjà approuvées.
+Retoucher la zone concernée dès que la composition convient. Si un défaut revient deux fois, changer de méthode ou de référence avant tout nouvel essai. Maximum deux corrections automatiques après l’initiale (0, 1, 2), sans remise à zéro ; si un défaut persiste, demander un arbitrage humain avant de relancer.
 
 ## Archivage et intégration
 
@@ -52,4 +52,4 @@ Aucun fichier de suivi séparé : l’état d’un carnet se déduit de `assets/
 
 Les travaux en cours (images, traces, rapports QA) restent dans `assets/work/`. Distinguer le résultat QA (`APPROVED_QA`, `REVISION_REQUIRED`, `HUMAN_REVIEW`) de la décision humaine (en attente, approuvée ou refusée). `HUMAN_REVIEW` demande un arbitrage. Un refus humain conduit à une correction ou à un blocage selon la demande, jamais à un archivage approuvé.
 
-Présenter un bilan concis par carnet, phase et lot : produit, approuvé, restant et décisions attendues. Pour un blocage, indiquer le motif et la condition de reprise.
+Pour chaque version relue, inscrire le verdict et les écarts dans sa trace, avec le chemin et le SHA-256 du PNG vérifié. Pour les trois prochains contextes, marquer les versions présentées et noter les défauts récurrents dans les traces. Résumer les deux comptes à la fin du lot.

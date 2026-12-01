@@ -51,13 +51,38 @@ def parse_size(value):
     return size
 
 
-def style_metrics(image):
-    """Mesure couleur, aplats gris, fond et épaisseur de trait ; ne modifie pas l'image."""
-    from PIL import Image, ImageChops, ImageFilter
+def flatten_on_white(image):
+    from PIL import Image
 
     rgba = image.convert("RGBA")
-    alpha_min = rgba.getchannel("A").getextrema()[0]
-    flat = Image.alpha_composite(Image.new("RGBA", rgba.size, (255, 255, 255, 255)), rgba).convert("RGB")
+    white = Image.new("RGBA", rgba.size, "white")
+    return Image.alpha_composite(white, rgba).convert("RGB")
+
+
+def inspect_frame(image, frame_size):
+    width, height = image.size
+    frame_width, frame_height = frame_size
+    crop_width = min(width, max(1, round(height * frame_width / frame_height)))
+    crop_height = min(height, max(1, round(width * frame_height / frame_width)))
+    left = (width - crop_width) // 2
+    top = (height - crop_height) // 2
+    bounds = (left, top, left + crop_width, top + crop_height)
+
+    flat = flatten_on_white(image)
+    ink = flat.convert("L").point(lambda value: 255 if value < 128 else 0)
+    visible_ink = ink.crop(bounds)
+    return {
+        "crop_bbox": bounds,
+        "ink_pixels_outside": ink.histogram()[255] - visible_ink.histogram()[255],
+    }, flat.crop(bounds)
+
+
+def style_metrics(image):
+    """Mesure couleur, aplats gris, fond et épaisseur de trait ; ne modifie pas l'image."""
+    from PIL import ImageChops, ImageFilter
+
+    alpha_min = image.convert("RGBA").getchannel("A").getextrema()[0]
+    flat = flatten_on_white(image)
     gray = flat.convert("L")
     width, height = gray.size
     total = width * height
@@ -89,7 +114,7 @@ def style_metrics(image):
     }
 
 
-def verify_image(path, expected_format=None, expected_ratio=None, *, style_check=False, min_size=None, stroke_range=None):
+def verify_image(path, expected_format=None, expected_ratio=None, *, style_check=False, min_size=None, stroke_range=None, frame_size=None, preview_path=None):
     """Verify decoding, report actual metadata and hash the original file bytes."""
     result = {"status": "ERROR", "file": str(path)}
     try:
@@ -105,6 +130,7 @@ def verify_image(path, expected_format=None, expected_ratio=None, *, style_check
                 image_format = image.format
                 width, height = image.size
                 metrics = style_metrics(image) if style_check else None
+                frame, preview = inspect_frame(image, frame_size) if frame_size else (None, None)
         result.update(
             format=image_format,
             width_px=width,
@@ -123,6 +149,14 @@ def verify_image(path, expected_format=None, expected_ratio=None, *, style_check
             errors.append(f"Plus petit côté {min(width, height)} px, minimum demandé {min_size} px.")
         if image_format == "PNG" and Path(path).suffix.lower() != ".png":
             alerts.append("Fichier PNG sans extension .png.")
+        if frame is not None:
+            result["frame"] = frame
+            if frame["ink_pixels_outside"]:
+                errors.append(f"{frame['ink_pixels_outside']} pixels de trait hors du cadre Canva.")
+            if preview_path is not None:
+                with Path(preview_path).open("xb") as preview_file:
+                    preview.save(preview_file, format="PNG")
+                frame["preview"] = str(preview_path)
         if metrics:
             result["metrics"] = metrics
             if metrics["colored_pct"] > COLOR_MAX_PCT:
@@ -157,7 +191,18 @@ def main():
     parser.add_argument("--style-check", action="store_true", help="Contrôle couleur, aplats gris, fond et épaisseur de trait (illustrations intérieures).")
     parser.add_argument("--min-size", type=parse_size, help="Plus petit côté minimal, en pixels.")
     parser.add_argument("--stroke-range", type=parse_range, help="Plage d'épaisseur de trait MIN:MAX en pixels (avec --style-check).")
+    frame = parser.add_mutually_exclusive_group()
+    frame.add_argument("--canva-frame", type=parse_ratio, help="Dimensions du cadre Canva, LARGEUR:HAUTEUR.")
+    models_path = Path(__file__).resolve().parents[1] / "references" / "cadres-canva.json"
+    models = json.loads(models_path.read_text(encoding="utf-8"))
+    frame.add_argument("--canva-model", choices=models, help="Cadre Canva du carnet.")
+    parser.add_argument("--crop-preview", type=Path, help="Enregistre le recadrage dans un nouveau PNG.")
     args = parser.parse_args()
+    frame_size = args.canva_frame
+    if args.canva_model:
+        frame_size = models[args.canva_model]["frame_px"]
+    if args.crop_preview and not frame_size:
+        parser.error("--crop-preview exige un cadre Canva.")
     ratio = args.expected_ratio or TYPE_RATIOS.get(args.type)
     result = verify_image(
         args.image,
@@ -166,6 +211,8 @@ def main():
         style_check=args.style_check,
         min_size=args.min_size,
         stroke_range=args.stroke_range,
+        frame_size=frame_size,
+        preview_path=args.crop_preview,
     )
     print(json.dumps(result, ensure_ascii=False))
     return 0 if result["status"] in ("OK", "WARN") else 1

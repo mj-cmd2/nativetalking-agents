@@ -66,6 +66,31 @@ class VerifyImageTests(unittest.TestCase):
                 self.assertEqual(result.returncode, 2)
 
 
+    def test_noel_frame_reports_cut_ink_and_writes_preview(self):
+        from PIL import Image
+
+        for x, expected_exit in [(135, 1), (136, 0), (1311, 0), (1312, 1)]:
+            with self.subTest(x=x):
+                image = Image.new("L", (1448, 1086), 255)
+                image.putpixel((x, 0), 0)
+                source = self.path.with_name(f"source-{x}.png")
+                preview = self.path.with_name(f"preview-{x}.png")
+                image.save(source)
+                original = source.read_bytes()
+                result = subprocess.run(
+                    [sys.executable, str(SCRIPT), str(source),
+                     "--canva-model", "noel", "--crop-preview", str(preview)],
+                    capture_output=True, text=True,
+                )
+                self.assertEqual(result.returncode, expected_exit, result.stderr)
+                frame = json.loads(result.stdout)["frame"]
+                self.assertEqual(frame["crop_bbox"], [136, 0, 1312, 1086])
+                self.assertEqual(frame["ink_pixels_outside"], expected_exit)
+                with Image.open(preview) as cropped:
+                    self.assertEqual(cropped.size, (1176, 1086))
+                self.assertEqual(source.read_bytes(), original)
+
+
 
 class StyleCheckTests(unittest.TestCase):
     """Contrôles de la charte : couleur, gris, fond, ratio par type, taille, extension."""

@@ -49,3 +49,13 @@ Seuils calibrés sur les illustrations validées du dépôt ; ils sont définis 
 ```sh
 python3 -m unittest discover -s scripts/tests -v
 ```
+
+## Recadrage Canva
+
+Pour une illustration en contexte du carnet Noël :
+
+```sh
+python3 scripts/verify_image.py image.png --expected-format PNG --type en-contexte --canva-model noel --crop-preview image-cadre.png
+```
+
+Le cadre de Noël est défini dans `references/cadres-canva.json`. Pour un autre cadre, utiliser `--canva-frame LARGEUR:HAUTEUR`. Le script reproduit le remplissage centré sans étirement. Il indique le rectangle visible en pixels source et compte les pixels sombres (luminance inférieure à 128, sur fond blanc) hors du cadre. Un trait coupé renvoie `ERROR`. L’aperçu facultatif est écrit dans un nouveau fichier PNG, y compris si des traits sont coupés.
