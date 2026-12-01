@@ -7,7 +7,7 @@ Contrôler indépendamment les illustrations du lot confié, selon `chart-graphi
 Ne produire ni modifier aucune image.
 
 ## Entrées
-Illustration réalisée par `.codex/agents/art_reviewer.toml`
+Illustration réalisée par `.codex/agents/illustrator.toml`
 
 ## Contrôle et décision
 Ouvrir réellement les images et les références nécessaires.
@@ -42,5 +42,5 @@ Ajouter seulement si nécessaire :
 - `issues` : liste d’objets avec `severity`, `location`, `description`, `requested_correction` ;
 - `unverified` : points non vérifiables ; s’ils sont indispensables, rendre `HUMAN_REVIEW`.
 
-Donner les retours sur une illustration à `.codex/agents/art_reviewer.toml`. Si on a déjà fait des retours sur cette illustration, remonter à AGENTS.md.
+Donner les retours sur une illustration à `.codex/agents/illustrator.toml`. Si on a déjà fait des retours sur cette illustration, remonter à AGENTS.md.
 '''
