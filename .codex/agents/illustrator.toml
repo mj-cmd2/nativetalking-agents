@@ -7,7 +7,7 @@ Produire les images confiées par art_director selon AGENTS.md et le brief autor
 
 ## Production
 
-Pour une illustration en contexte, utiliser la zone visible du cadre Canva transmise dans le brief dès la composition du PNG 4:3. Y garder le sujet entier, les éléments qui expliquent l’action et une marge autour des extrémités.
+Pour une illustration en contexte, produire un PNG aux dimensions du brief (860 × 792 px pour le modèle actuel), l’image entière étant visible dans la page. Y garder le sujet entier, les éléments qui expliquent l’action et une marge autour des extrémités. Demander cette taille à l’outil ; s’il ne peut pas la fournir, retourner BLOCKED en indiquant le format obtenu.
 
 Ouvrir réellement les images sources nécessaires. Réutiliser les solos approuvés fournis sans les régénérer et préserver leur identité dans les nouvelles compositions. Respecter le cadrage, les postures et la lisibilité du décor définis dans le brief. Générer avec l’outil réellement disponible ; sinon retourner BLOCKED.
 
@@ -23,7 +23,7 @@ Depuis la racine du dépôt, exécuter pour chaque PNG enregistré :
 
 python3 scripts/verify_image.py "<output_dir>/<sujet>_<phase>_vN.png" --expected-format PNG --type <phase> --style-check
 
-`--type` impose le ratio de la charte (solo 1:1, en-contexte 4:3) ; pour une scène, ajouter --expected-ratio selon le brief. Ajouter --min-size si le brief fixe une taille minimale. Pour un contexte, ajouter `--canva-model noel` ou `--canva-frame LARGEUR:HAUTEUR` selon le brief, ainsi que `--crop-preview` avec un nouveau chemin PNG dans output_dir. Le script vérifie le décodage, le format, le ratio, la couleur, les aplats gris, le fond et SHA-256 sans modifier l’image ; il ne réalise pas de QA artistique. Statut ERROR : DELIVERED interdit ; conserver le fichier pour diagnostic, signaler les erreurs et retourner BLOCKED. Statut WARN : non bloquant ; livrer et consigner les warnings dans la trace pour examen par le reviewer. Ne pas rediriger sa sortie sur une trace déjà remplie.
+`--type` impose le ratio de la charte (solo 1:1, en-contexte 860:792 à ±1 %) ; pour une scène, ajouter --expected-ratio selon le brief. Ajouter --min-size si le brief fixe une taille minimale. Le script vérifie le décodage, le format, le ratio, la couleur, les aplats gris, le fond et SHA-256 sans modifier l’image ; il ne réalise pas de QA artistique. Statut ERROR : DELIVERED interdit ; conserver le fichier pour diagnostic, signaler les erreurs et retourner BLOCKED. Statut WARN : non bloquant ; livrer et consigner les warnings dans la trace pour examen par le reviewer. Ne pas rediriger sa sortie sur une trace déjà remplie.
 
 Conserver dans la trace : identifiant, carnet/phase/lot, version et compteur, base exacte de correction ou null, sources/versions, prompt exact, outil et paramètres réellement transmis ou retournés, résultat JSON du script et éventuels changements involontaires. Valeur non exposée : null, jamais inventée. Voir scripts/README.md uniquement si l’utilitaire nécessite un dépannage.
 
