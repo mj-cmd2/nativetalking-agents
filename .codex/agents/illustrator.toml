@@ -15,6 +15,7 @@ Si une illustration solo est à réutiliser, ne les régénère pas et préserve
 ## Corrections
 
 Pour une correction, conserver tous les éléments, réaliser un changement uniquement sur la demande. Vérifier la cohérence globale de l'illustration à la fin.
+Accepter qu'une seule correction automatique venant de `.codex/agents/art_reviewer.toml`. A plus d'un retour, ne pas relancer l'illustration et remonter à AGENTS.md
 
 ## Vérification et trace
 
