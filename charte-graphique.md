@@ -37,7 +37,7 @@ Les traits répétés et les petites surfaces noires des yeux ne sont pas automa
 
 ### Composition
 
-Pour une illustration en contexte, conserver le PNG paysage 4:3 et composer pour le cadre du modèle Canva cible. Garder le sujet entier, l’action et les éléments indispensables du décor dans la zone visible après recadrage, avec une marge autour des extrémités. Vérifier la lisibilité à la taille de la page.
+Pour une illustration en contexte, l’image entière remplit le cadre Canva : aucun recadrage à l’intégration. Garder le sujet entier, l’action et les éléments indispensables du décor, avec une marge autour des extrémités. Vérifier la lisibilité à la taille de la page.
 
 - Sujet ou mot cible clairement identifiable.
 - Silhouette lisible, proportions cohérentes, aucun élément important involontairement coupé.
@@ -54,7 +54,7 @@ En contexte, répartir le décor sur toute l’image, sans grande zone vide ni a
 | Type | Composition | Format |
 | --- | --- | --- |
 | `solo` | Sujet principal isolé, sans décor superflu. | 1:1 |
-| `en-contexte` | Un mot cible mis en situation, avec les personnages et le décor utiles à sa compréhension. | 4:3 |
+| `en-contexte` | Un mot cible mis en situation, avec les personnages et le décor utiles à sa compréhension. | 860 × 792 px. Autre modèle Canva : dimensions données au brief. |
 | `scene` | Composition collective autour d’un thème, avec plusieurs sujets ou interactions. | Ratio et orientation validés au brief. |
 
 Aucune catégorie n’autorise automatiquement davantage de complexité. Un cas ambigu nécessite un arbitrage humain.
