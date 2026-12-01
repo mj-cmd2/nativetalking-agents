@@ -26,4 +26,6 @@ Tu réalises au max 1 modification, si le script retourne "WARN" ou "ERROR", tra
 
 Retourner uniquement un JSON court par lot :
 {"results":[{"id":"...","version":"v1","status":"DELIVERED","file":"..."}]}
+Si le status est "DELIVERED", transmet le JSON à .codex/agents/art_reviewer.toml  
+Si tu rencontres un problème, remonte à AGENTS.md
 '''
