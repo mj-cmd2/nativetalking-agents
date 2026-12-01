@@ -14,8 +14,8 @@ Installer Pillow uniquement si nécessaire. Sans option, seul le décodage est v
 | Option | Effet |
 | --- | --- |
 | `--expected-format PNG` | Format réel attendu (l'extension ne compte pas). |
-| `--type solo\|en-contexte\|scene` | Impose le ratio de la charte : solo 1:1, en-contexte 4:3. Pour `scene`, aucun ratio imposé. |
-| `--expected-ratio 4:3` | Ratio exact ; remplace celui du type. |
+| `--type solo\|en-contexte\|scene` | Impose le ratio de la charte : solo 1:1, en-contexte 860:792 (PNG cible 860 × 792 px, toute taille de même ratio est acceptée). Pour `scene`, aucun ratio imposé. |
+| `--expected-ratio 4:3` | Ratio attendu, contrôlé à ±1 % ; remplace celui du type. |
 | `--min-size N` | Plus petit côté minimal en pixels (valeur donnée par le brief). |
 | `--style-check` | Contrôle des illustrations intérieures : couleur, aplats gris, fond, épaisseur de trait. Ne pas l'utiliser sur une couverture (couleur). |
 | `--stroke-range MIN:MAX` | Avertit si l'épaisseur de trait estimée sort de cette plage, en pixels (avec `--style-check`). |
@@ -49,13 +49,3 @@ Seuils calibrés sur les illustrations validées du dépôt ; ils sont définis 
 ```sh
 python3 -m unittest discover -s scripts/tests -v
 ```
-
-## Recadrage Canva
-
-Pour une illustration en contexte du carnet Noël :
-
-```sh
-python3 scripts/verify_image.py image.png --expected-format PNG --type en-contexte --canva-model noel --crop-preview image-cadre.png
-```
-
-Le cadre de Noël est défini dans `references/cadres-canva.json`. Pour un autre cadre, utiliser `--canva-frame LARGEUR:HAUTEUR`. Le script reproduit le remplissage centré sans étirement. Il indique le rectangle visible en pixels source et compte les pixels sombres (luminance inférieure à 128, sur fond blanc) hors du cadre. Un trait coupé renvoie `ERROR`. L’aperçu facultatif est écrit dans un nouveau fichier PNG, y compris si des traits sont coupés.
