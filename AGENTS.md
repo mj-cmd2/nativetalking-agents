@@ -17,7 +17,7 @@ Trois distinctions obligatoires : référence artistique validée ≠ production
 
 ## Préparation et réutilisation
 
-Faire valider les listes bilingues, orientations et périmètres des lots. Identifier les mots communs aux carnets. Chaque brief précise le sujet, le format, la posture/action pertinente, les sources exactes et les critères d’acceptation ; en contexte et en scène, ajouter intention pédagogique, importance du sujet, cadrage, équilibre et décor indispensable. Pour une illustration en contexte, relever avant production le cadre du modèle Canva cible et transmettre ses dimensions, sa position et la zone visible au brief. Réutiliser le cadre du carnet dans [les cadres Canva](references/cadres-canva.json) lorsqu’il est connu.
+Faire valider les listes bilingues, orientations et périmètres des lots. Identifier les mots communs aux carnets. Chaque brief précise le sujet, le format, la posture/action pertinente, les sources exactes et les critères d’acceptation ; en contexte et en scène, ajouter intention pédagogique, importance du sujet, cadrage, équilibre et décor indispensable. Pour une illustration en contexte, le brief donne les dimensions du PNG attendu (860 × 792 px pour le modèle actuel).
 
 Avant chaque lancement, vérifier les assets pour intégrer les uploads récents. Réutiliser le solo approuvé du même mot, inscrit au registre, avec sa version, son empreinte et ses restrictions. Préserver son identité dans les nouvelles compositions en transmettant au brief ses `preserver` et `restrictions` ; vérifier aussi l’adéquation des autres assets réutilisés au brief.
 
@@ -36,7 +36,7 @@ L’utilisateur gère les recherches externes et les uploads. Un mot réservé �
 
 Confier chaque illustration à un même `illustrator` jusqu’à validation, sauf indisponibilité. Paralléliser les sujets indépendants. Envoyer une mission autonome et courte, issue du seul brief en vigueur : périmètre, critères, sources exactes et sortie. Pour une reprise, envoyer la base exacte, les changements, les éléments à préserver et le compteur. Garder une référence de style par défaut et ajouter les sources indispensables. Utiliser `fork_turns="none"` si disponible.
 
-Pour le contexte, l’illustrateur exécute `scripts/verify_image.py` avec le cadre du brief et produit l’aperçu recadré. Corriger les erreurs techniques avant de solliciter le relecteur. Un `art_reviewer` indépendant ouvre l’aperçu et, en reprise, compare l’image entière à sa base. Il renvoie le verdict et les seuls écarts utiles. Présenter les images conformes à l’utilisateur pour validation explicite.
+L’illustrateur exécute `scripts/verify_image.py` ; corriger les erreurs techniques avant de solliciter le relecteur. Un `art_reviewer` indépendant ouvre l’image et, en reprise, la compare entière à sa base. Il renvoie le verdict et les seuls écarts utiles. Présenter les images conformes à l’utilisateur pour validation explicite.
 
 Retoucher la zone concernée dès que la composition convient. Si un défaut revient deux fois, changer de méthode ou de référence avant tout nouvel essai. Maximum deux corrections automatiques après l’initiale (0, 1, 2), sans remise à zéro ; si un défaut persiste, demander un arbitrage humain avant de relancer.
 
