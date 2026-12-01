@@ -49,6 +49,10 @@ En contexte, le mot cible n’a pas nécessairement à être l’élément le pl
 
 En contexte, répartir le décor sur toute l’image, sans grande zone vide ni accumulation de détails.
 
+### Scènes
+
+Pour les scènes on peut avoir soit une image qui illustre une scène avec tous les mots d'un carnet, ou plusieurs scènes (max 4) qui répartissent les mots du carnet pour avoir des scènes réalistes et cohérentes.
+
 ## 3. Types et formats
 
 | Type | Composition | Format |
