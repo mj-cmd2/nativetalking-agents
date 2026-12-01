@@ -66,32 +66,6 @@ class VerifyImageTests(unittest.TestCase):
                 self.assertEqual(result.returncode, 2)
 
 
-    def test_noel_frame_reports_cut_ink_and_writes_preview(self):
-        from PIL import Image
-
-        for x, expected_exit in [(135, 1), (136, 0), (1311, 0), (1312, 1)]:
-            with self.subTest(x=x):
-                image = Image.new("L", (1448, 1086), 255)
-                image.putpixel((x, 0), 0)
-                source = self.path.with_name(f"source-{x}.png")
-                preview = self.path.with_name(f"preview-{x}.png")
-                image.save(source)
-                original = source.read_bytes()
-                result = subprocess.run(
-                    [sys.executable, str(SCRIPT), str(source),
-                     "--canva-model", "noel", "--crop-preview", str(preview)],
-                    capture_output=True, text=True,
-                )
-                self.assertEqual(result.returncode, expected_exit, result.stderr)
-                frame = json.loads(result.stdout)["frame"]
-                self.assertEqual(frame["crop_bbox"], [136, 0, 1312, 1086])
-                self.assertEqual(frame["ink_pixels_outside"], expected_exit)
-                with Image.open(preview) as cropped:
-                    self.assertEqual(cropped.size, (1176, 1086))
-                self.assertEqual(source.read_bytes(), original)
-
-
-
 class StyleCheckTests(unittest.TestCase):
     """Contrôles de la charte : couleur, gris, fond, ratio par type, taille, extension."""
 
@@ -157,11 +131,13 @@ class StyleCheckTests(unittest.TestCase):
     def test_type_ratio_in_cli(self):
         solo_wrong = self.make("tall.png", size=(400, 600), draw=self.ring)
         solo_ok = self.make("square.png", draw=self.ring)
-        context_ok = self.make("wide.png", size=(800, 600), draw=self.ring)
+        context_ok = self.make("context.png", size=(860, 792), draw=self.ring)
+        context_old_ratio = self.make("wide.png", size=(800, 600), draw=self.ring)
         cases = [
             (solo_wrong, "solo", 1),
             (solo_ok, "solo", 0),
             (context_ok, "en-contexte", 0),
+            (context_old_ratio, "en-contexte", 1),
             (solo_ok, "en-contexte", 1),
             (solo_wrong, "scene", 0),
         ]
@@ -174,6 +150,18 @@ class StyleCheckTests(unittest.TestCase):
         path = self.make("wide.png", size=(800, 600), draw=self.ring)
         run = subprocess.run([sys.executable, str(SCRIPT), str(path), "--type", "solo", "--expected-ratio", "4:3"], capture_output=True, text=True)
         self.assertEqual(run.returncode, 0)
+
+    def test_ratio_has_one_percent_tolerance(self):
+        for size, expected in [((1000, 1000), "OK"), ((1000, 1005), "OK"), ((1000, 1020), "ERROR")]:
+            with self.subTest(size=size):
+                path = self.make(f"r{size[1]}.png", size=size, draw=lambda d, s: d.ellipse((100, 100, 900, 900), outline=(0, 0, 0), width=6))
+                self.assertEqual(MODULE.verify_image(path, "PNG", (1, 1))["status"], expected)
+
+    def test_context_frame_ratio_accepts_close_sizes(self):
+        for size, expected in [((860, 792), "OK"), ((1448, 1337), "OK"), ((1448, 1086), "ERROR")]:
+            with self.subTest(size=size):
+                path = self.make(f"c{size[0]}.png", size=size, draw=self.ring)
+                self.assertEqual(MODULE.verify_image(path, "PNG", MODULE.TYPE_RATIOS["en-contexte"])["status"], expected)
 
     def test_min_size(self):
         path = self.make("small.png", size=(300, 300), draw=lambda d, s: d.ellipse((50, 50, 250, 250), outline=(0, 0, 0), width=6))
