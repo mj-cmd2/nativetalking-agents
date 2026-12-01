@@ -20,7 +20,7 @@ Pour une correction, conserver tous les éléments, réaliser un changement uniq
 
 Depuis la racine du dépôt, exécuter `scripts/verify_image.py` pour chaque illustration réalisée, avant livraison.
 Si le script retourne "WARN" ou "ERROR", réalise la modification nécessaire.
-Tu réalises au max 1 modification, si le script retourne "WARN" ou "ERROR", transmet à AGENTS.md.
+Tu réalises au max 1 modification, si plus d'une modification est nécessaire, remonte à AGENTS.md
 
 ## Livraison
 
