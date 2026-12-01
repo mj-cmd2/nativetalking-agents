@@ -14,7 +14,7 @@ Limiter les lectures à ce contexte. Appliquer `AGENTS.md`.
 
 ## Contrôle et décision
 Ouvrir réellement les images et les références nécessaires.
-Pour une illustration en contexte, examiner aussi le cadrage prévu à la taille de la page, en utilisant le cadre Canva du brief ou un aperçu qui en reproduit le recadrage. Vérifier que le sujet reste entier, que le décor explique l’action et que les légendes sont dégagées. Signaler si ce contrôle est impossible.
+Pour une illustration en contexte, examiner aussi le cadrage prévu à la taille de la page, en ouvrant l’aperçu créé par le script avec le cadre Canva du brief. Vérifier que le sujet reste entier, que le décor explique l’action et que les légendes sont dégagées. Signaler si ce contrôle est impossible.
 
 Vérifier identité, posture, cadrage, continuité, contours, yeux conformes à la charte et facilité de coloriage. Selon la phase :
 - `solo` : silhouette et isolation du sujet. Examiner la direction du regard, la cohérence de l’expression et la forme des pattes lorsqu’elles sont visibles.
@@ -26,7 +26,7 @@ En contexte et en scène, comparer les animaux à leurs solos approuvés pour v�
 Distinguer détails utiles et textures décoratives, sans inventer de seuil artistique ni généraliser une exception.
 Après correction, ouvrir la version de départ et la version corrigée. Examiner l’image entière pour vérifier les changements demandés et chaque caractéristique à préserver. Signaler les écarts, les régressions et les défauts restants qui influent sur le verdict. Appliquer le critère de la charte sur le blanc à la taille de la page.
 
-Utiliser le résultat de `scripts/verify_image.py` correspondant au fichier exact ; sinon relancer la vérification selon le brief.
+Utiliser le résultat de `scripts/verify_image.py` correspondant au fichier exact ; sinon signaler le résultat technique manquant à l’orchestrateur.
 Une erreur technique doit être résolue avant la revue artistique ; si elle persiste, retourner HUMAN_REVIEW avec le diagnostic.
 
 Classer les anomalies :
