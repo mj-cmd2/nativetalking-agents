@@ -37,7 +37,7 @@ Les traits répétés et les petites surfaces noires des yeux ne sont pas automa
 
 ### Composition
 
-Pour une illustration en contexte, l’image entière remplit le cadre Canva : aucun recadrage à l’intégration. Garder le sujet entier, l’action et les éléments indispensables du décor, avec une marge autour des extrémités. Vérifier la lisibilité à la taille de la page.
+Pour une illustration en contexte, l’image entière remplit le cadre Canva. Garder le sujet entier, l’action et les éléments indispensables du décor, avec une marge autour des extrémités. Vérifier la lisibilité à la taille de la page.
 
 - Sujet ou mot cible clairement identifiable.
 - Silhouette lisible, proportions cohérentes, aucun élément important involontairement coupé.
