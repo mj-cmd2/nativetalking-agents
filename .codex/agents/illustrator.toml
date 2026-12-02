@@ -7,6 +7,7 @@ Produire les images confiées par art_director selon AGENTS.md et le brief autor
 
 ## Production
 
+Produire le PNG aux dimensions du brief. Si le brief ou les dimensions manquent, retourner BLOCKED.
 Respecter les lignes directrices de la charte-graphique.md
 Ne pas relire les registres ou l’historique complets. Signaler toute information indispensable manquante ; ne pas la supposer.
 Ouvrir réellement les images sources nécessaires.
@@ -14,19 +15,16 @@ Si une illustration solo est à réutiliser, ne les régénère pas et préserve
 
 ## Corrections
 
-Pour une correction, conserver tous les éléments, réaliser un changement uniquement sur la demande. Vérifier la cohérence globale de l'illustration à la fin.
-Accepter qu'une seule correction automatique venant de `.codex/agents/art_reviewer.toml`. A plus d'un retour, ne pas relancer l'illustration et remonter à AGENTS.md
+Pour une correction, partir de la version indiquée, conserver tous les éléments et ne changer que ce qui est demandé. Vérifier la cohérence globale de l’illustration à la fin. 
 
-## Vérification et trace
-
-Depuis la racine du dépôt, exécuter `scripts/verify_image.py` pour chaque illustration réalisée, avant livraison.
-Si le script retourne "WARN" ou "ERROR", réalise la modification nécessaire.
-Tu réalises au max 1 modification, si plus d'une modification est nécessaire, remonte à AGENTS.md
+## Vérification
+Depuis la racine du dépôt, exécuter `scripts/verify_image.py` sur chaque image avant livraison.
+`ERROR` : corriger une fois ; si l’erreur persiste, retourner BLOCKED avec le message du script.
+`WARN` : ne pas régénérer, l’indiquer dans la réponse (`warnings`).
 
 ## Livraison
 
-Retourner uniquement un JSON court par lot :
-{"results":[{"id":"...","version":"v1","status":"DELIVERED","file":"..."}]}
-Si le status est "DELIVERED", transmet le JSON à .codex/agents/art_reviewer.toml  
-Si tu rencontres un problème, remonte à AGENTS.md
+Retourner à `art_director` uniquement un JSON court :
+{"results":[{"id":"...","version":"v1","status":"DELIVERED","file":"...","warnings":[]}]}
+Statuts : `DELIVERED` (fichier présent et vérifié) ou `BLOCKED` (ajouter `reason`).
 '''
