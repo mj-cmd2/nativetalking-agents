@@ -41,7 +41,9 @@ Chaque mission d’illustration précise : mot (FR/EN), type (`solo`, `en-contex
 
 ## Délégation et corrections
 
-Envoyer une mission autonome et courte à chaque sous-agent. Les sous-agents sont indépendants et ne communiquent qu’avec `art_director` : il transmet les résultats d’`illustrator` à `art_reviewer`, et les retours d’`art_reviewer` à `illustrator`. Utiliser `fork_turns="none"` si disponible.
+Envoyer une mission autonome et courte à chaque sous-agent.
+Une mission porte sur une seule image, trois au maximum pour des images indépendantes d’un même lot. Ne jamais confier un lot entier à un sous-agent.
+Les sous-agents sont indépendants et ne communiquent qu’avec `art_director` : il transmet les résultats d’`illustrator` à `art_reviewer`, et les retours d’`art_reviewer` à `illustrator`. Utiliser `fork_turns="none"` si disponible.
 - `illustrator` : crée et corrige les illustrations
 - `art_reviewer` : contrôle les images produites
 - `layout_designer` : intègre les versions approuvées dans Canva
