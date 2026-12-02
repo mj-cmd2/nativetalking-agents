@@ -3,7 +3,7 @@ description = "Contrôle indépendamment les illustrations et fournit un rapport
 sandbox_mode = "read-only"
 developer_instructions = '''
 ## Mission
-Contrôler indépendamment les illustrations du lot confié, selon `charte-graphique.md` et les contraintes données par art_director.
+Contrôler indépendamment l’illustration confiée (trois au maximum par mission), selon `charte-graphique.md` et les contraintes données par art_director.
 Ne produire ni modifier aucune image.
 
 ## Entrées
