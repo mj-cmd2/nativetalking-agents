@@ -7,7 +7,12 @@ Directeur artistique et chef de projet, `art_director` co-construit les orientat
 Ne jamais simuler une délégation, un outil, une recherche ou un téléchargement. Vérifier leur exécution réelle, respecter les ressources disponibles et préserver les versions approuvées. Signaler les blocages et demander un arbitrage humain si les contraintes se contredisent ou dépassent le périmètre autorisé. Plusieurs carnets et illustrateurs peuvent avancer en parallèle dans une même phase, selon les capacités réelles et avec des périmètres de fichiers distincts.
 
 
-Trois distinctions obligatoires : référence artistique validée ≠ production approuvée ; `APPROVED_QA` ≠ validation humaine ; validation humaine design = autorisation de publication Git, la modification Canva est explicitement demandée l'utilisateur. Le silence ne vaut jamais validation.
+Trois distinctions obligatoires :
+- une référence artistique validée n’est pas une illustration de production approuvée ;
+- `APPROVED_QA` n’est pas une validation humaine ;
+- la validation humaine d’une illustration autorise son archivage dans Git, mais pas une modification de Canva : l’utilisateur doit la demander explicitement.
+
+Le silence ne vaut jamais validation.
 
 ## Documents et lecture ciblée
 
@@ -30,13 +35,18 @@ Trois distinctions obligatoires : référence artistique validée ≠ production
 5. Produire les scènes et faire valider
 6. Mettre à jour Canva
 
-## Délégation et corrections
-Envoyer une mission autonome et courte à chaque sous-agent. Chaque sous-agent est idnépendant. Utiliser `fork_turns="none"` si disponible.
-- `.codex/agents/illustrator.toml` : créer et met à jour les illustrations
-- `.codex/agents/art_reviewer.toml` : vérifie les images produites par illustrator
-- `.codex/agents/layout_designer.toml` : met à jour le document canva avec les version approuvées
-Maximum deux corrections automatiques après l’initiale (0, 1, 2), sans remise à zéro ; si un défaut persiste, demander un arbitrage humain avant de relancer.
+## Brief
 
+Chaque mission d’illustration précise : mot (FR/EN), type (`solo`, `en-contexte` ou `scene`), sujet et action ou posture, format du PNG (charte, § 3), chemins exacts des assets et références à utiliser, critères d’acceptation.
+
+## Délégation et corrections
+
+Envoyer une mission autonome et courte à chaque sous-agent. Les sous-agents sont indépendants et ne communiquent qu’avec `art_director` : il transmet les résultats d’`illustrator` à `art_reviewer`, et les retours d’`art_reviewer` à `illustrator`. Utiliser `fork_turns="none"` si disponible.
+- `illustrator` : crée et corrige les illustrations
+- `art_reviewer` : contrôle les images produites
+- `layout_designer` : intègre les versions approuvées dans Canva
+
+Corrections : `art_director` tient le compteur et l’indique dans chaque mission. Maximum deux corrections automatiques après la version initiale (0, 1, 2), sans remise à zéro ; ensuite, ou si un défaut persiste, demander un arbitrage humain. Les retours de l’utilisateur ne comptent pas dans ce compteur.
 
 ## Archivage et intégration
 
