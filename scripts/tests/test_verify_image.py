@@ -199,5 +199,83 @@ class StyleCheckTests(unittest.TestCase):
                 self.assertEqual(bad.returncode, 2)
 
 
+
+class DefaultsTests(unittest.TestCase):
+    """Usage sans option : type déduit du nom, contrôle de style actif, PNG attendu."""
+
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.dir = Path(self.temp.name)
+
+    def make(self, name, size=(600, 600), draw=None, save_format="PNG"):
+        from PIL import Image, ImageDraw
+
+        image = Image.new("RGB", size, (255, 255, 255))
+        if draw:
+            draw(ImageDraw.Draw(image), size)
+        path = self.dir / name
+        image.save(path, save_format)
+        return path
+
+    @staticmethod
+    def ring(d, size):
+        d.ellipse((150, 150, 450, 450), outline=(0, 0, 0), width=8)
+
+    def run_cli(self, path, *extra):
+        run = subprocess.run([sys.executable, str(SCRIPT), str(path), *extra], capture_output=True, text=True)
+        return run.returncode, json.loads(run.stdout) if run.stdout else None
+
+    def test_infer_type_from_file_name(self):
+        cases = {
+            "marmotte_solo_v1.png": "solo",
+            "marmotte_montagne_contexte_v4.png": "en-contexte",
+            "loup_en-contexte_v4.png": "en-contexte",
+            "noel_scene_v2.png": "scene",
+            "random.png": None,
+            "solo.png": None,
+        }
+        for name, expected in cases.items():
+            with self.subTest(name=name):
+                self.assertEqual(MODULE.infer_type(name), expected)
+
+    def test_solo_without_options_is_checked(self):
+        code, result = self.run_cli(self.make("x_solo_v1.png", draw=self.ring))
+        self.assertEqual((code, result["status"]), (0, "OK"))
+        self.assertIn("metrics", result)
+
+    def test_solo_with_wrong_ratio_fails_without_options(self):
+        code, result = self.run_cli(self.make("x_solo_v1.png", size=(800, 600), draw=self.ring))
+        self.assertEqual((code, result["status"]), (1, "ERROR"))
+
+    def test_context_must_match_frame_ratio_without_options(self):
+        good = self.make("x_contexte_v1.png", size=(860, 792), draw=self.ring)
+        bad = self.make("y_contexte_v1.png", size=(1448, 1086), draw=self.ring)
+        self.assertEqual(self.run_cli(good)[1]["status"], "OK")
+        self.assertEqual(self.run_cli(bad)[1]["status"], "ERROR")
+
+    def test_color_is_detected_without_options(self):
+        path = self.make("x_solo_v1.png", draw=lambda d, s: d.rectangle((100, 100, 500, 500), fill=(255, 0, 0)))
+        self.assertEqual(self.run_cli(path)[1]["status"], "ERROR")
+        self.assertEqual(self.run_cli(path, "--no-style-check")[1]["status"], "OK")
+
+    def test_unknown_type_is_a_warning(self):
+        code, result = self.run_cli(self.make("image.png", draw=self.ring))
+        self.assertEqual((code, result["status"]), (0, "WARN"))
+        self.assertTrue(any("Type non déduit" in w for w in result["warnings"]))
+
+    def test_explicit_type_replaces_inference(self):
+        code, result = self.run_cli(self.make("image.png", draw=self.ring), "--type", "solo")
+        self.assertEqual((code, result["status"]), (0, "OK"))
+
+    def test_png_name_with_jpeg_content_is_an_error(self):
+        path = self.make("x_solo_v1.png", draw=self.ring, save_format="JPEG")
+        self.assertEqual(self.run_cli(path)[1]["status"], "ERROR")
+
+    def test_legacy_style_check_flag_is_still_accepted(self):
+        code, result = self.run_cli(self.make("x_solo_v1.png", draw=self.ring), "--style-check")
+        self.assertEqual((code, result["status"]), (0, "OK"))
+
+
 if __name__ == "__main__":
     unittest.main()
