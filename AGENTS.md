@@ -46,7 +46,9 @@ Envoyer une mission autonome et courte à chaque sous-agent. Les sous-agents son
 - `art_reviewer` : contrôle les images produites
 - `layout_designer` : intègre les versions approuvées dans Canva
 
-Corrections : `art_director` tient le compteur et l’indique dans chaque mission. Maximum deux corrections automatiques après la version initiale (0, 1, 2), sans remise à zéro ; ensuite, ou si un défaut persiste, demander un arbitrage humain. Les retours de l’utilisateur ne comptent pas dans ce compteur.
+Corrections : `art_director` tient le compteur et l’indique dans chaque mission. Maximum deux corrections automatiques après la version initiale (0, 1, 2), sans remise à zéro ; ensuite, ou si un défaut persiste, demander un arbitrage humain.
+
+Retours de l’utilisateur : ne pas les compter dans les corrections automatiques ni les soumettre à `art_reviewer`. Transmettre la demande à `illustrator`, puis présenter la nouvelle version à l’utilisateur en rappelant ce qui a changé. Si la demande refait toute la composition, la traiter comme une nouvelle version initiale (compteur à 0, contrôle complet). L’utilisateur peut aussi demander explicitement un contrôle par `art_reviewer`.
 
 ## Archivage et intégration
 
