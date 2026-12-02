@@ -98,6 +98,15 @@ def style_metrics(image):
     }
 
 
+def infer_type(path):
+    """Déduit le type du nom de fichier : <sujet>_solo_vN, <sujet>_contexte_vN ou <sujet>_scene_vN."""
+    stem = Path(path).stem.lower()
+    for kind, markers in (("solo", ("_solo_v",)), ("en-contexte", ("_contexte_v", "_en-contexte_v")), ("scene", ("_scene_v",))):
+        if any(marker in stem for marker in markers):
+            return kind
+    return None
+
+
 def verify_image(path, expected_format=None, expected_ratio=None, *, style_check=False, min_size=None, stroke_range=None):
     """Verify decoding, report actual metadata and hash the original file bytes."""
     result = {"status": "ERROR", "file": str(path)}
@@ -160,22 +169,28 @@ def verify_image(path, expected_format=None, expected_ratio=None, *, style_check
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("image", type=Path)
-    parser.add_argument("--expected-format", help="Format réel attendu, par exemple PNG.")
-    parser.add_argument("--expected-ratio", type=parse_ratio, help="Ratio exact, par exemple 1:1 ou 4:3.")
-    parser.add_argument("--type", choices=["solo", "en-contexte", "scene"], help="Type d'illustration : impose le ratio de la charte (solo 1:1, en-contexte 4:3) sauf --expected-ratio.")
-    parser.add_argument("--style-check", action="store_true", help="Contrôle couleur, aplats gris, fond et épaisseur de trait (illustrations intérieures).")
+    parser.add_argument("--expected-format", help="Format réel attendu, par exemple PNG (déduit pour un fichier .png).")
+    parser.add_argument("--expected-ratio", type=parse_ratio, help="Ratio attendu (±1 %), par exemple 1:1 ou 4:3.")
+    parser.add_argument("--type", choices=["solo", "en-contexte", "scene"], help="Type d'illustration, déduit du nom du fichier par défaut : impose le ratio de la charte (solo 1:1, en-contexte 860:792) sauf --expected-ratio.")
+    parser.add_argument("--no-style-check", action="store_true", help="Désactive le contrôle de couleur, d'aplats gris, de fond et de trait (couvertures, fiches produit).")
+    parser.add_argument("--style-check", action="store_true", help=argparse.SUPPRESS)
     parser.add_argument("--min-size", type=parse_size, help="Plus petit côté minimal, en pixels.")
-    parser.add_argument("--stroke-range", type=parse_range, help="Plage d'épaisseur de trait MIN:MAX en pixels (avec --style-check).")
+    parser.add_argument("--stroke-range", type=parse_range, help="Plage d'épaisseur de trait MIN:MAX en pixels.")
     args = parser.parse_args()
-    ratio = args.expected_ratio or TYPE_RATIOS.get(args.type)
+    kind = args.type or infer_type(args.image)
+    ratio = args.expected_ratio or TYPE_RATIOS.get(kind)
+    expected_format = args.expected_format or ("PNG" if args.image.suffix.lower() == ".png" else None)
     result = verify_image(
         args.image,
-        args.expected_format,
+        expected_format,
         ratio,
-        style_check=args.style_check,
+        style_check=not args.no_style_check,
         min_size=args.min_size,
         stroke_range=args.stroke_range,
     )
+    if kind is None and args.expected_ratio is None and args.image.suffix.lower() == ".png" and result["status"] != "ERROR":
+        result["status"] = "WARN"
+        result.setdefault("warnings", []).append("Type non déduit du nom du fichier (_solo_, _contexte_, _scene_) : ratio non contrôlé. Ajouter --type.")
     print(json.dumps(result, ensure_ascii=False))
     return 0 if result["status"] in ("OK", "WARN") else 1
 
