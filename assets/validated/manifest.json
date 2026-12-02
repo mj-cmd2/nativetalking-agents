@@ -5,288 +5,252 @@
       "fr": "La marmotte",
       "en": "The Marmot",
       "type": "solo",
-      "file": "assets/validated/solo/marmotte_solo_v1.png",
-      "sha256": "a88b7e2279ceca7edcdbca5196f18cdf2b6252633bc72fa3f0621f29cdff0345"
+      "file": "assets/validated/solo/marmotte_solo_v1.png"
     },
     {
       "id": "asset-marmotte-montagne-contexte-v4",
       "fr": "La marmotte",
       "en": "The Marmot",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/marmotte_montagne_contexte_v4.png",
-      "sha256": "00dd19b16da2e327a52fa7de3c42ec3cbaf1b4d48bd952e73f01615c6423071f"
+      "file": "assets/validated/en-contexte/marmotte_montagne_contexte_v4.png"
     },
     {
       "id": "asset-yak-solo-v1",
       "fr": "Le yak",
       "en": "The Yak",
       "type": "solo",
-      "file": "assets/validated/solo/yak_solo_v1.png",
-      "sha256": "6a2a2a4d4041b70c290da22fee7b4b1f0ae6cc54b09abd063c3b1bb18f110900"
+      "file": "assets/validated/solo/yak_solo_v1.png"
     },
     {
       "id": "asset-chien-de-berger-solo-v1",
       "fr": "Le chien de berger",
       "en": "The Sheepdog",
       "type": "solo",
-      "file": "assets/validated/solo/chien-de-berger_solo_v1.png",
-      "sha256": "16892b77cf580c3525f3293aa4d96b6bad8084f6098d4598528bdad103bca698"
+      "file": "assets/validated/solo/chien-de-berger_solo_v1.png"
     },
     {
       "id": "asset-aigle-solo-v1",
       "fr": "L'aigle",
       "en": "The Eagle",
       "type": "solo",
-      "file": "assets/validated/solo/aigle_solo_v1.png",
-      "sha256": "e42dc2bef306c76d96929ceee4875eca681c8d36459cd06603866b78417eddf9"
+      "file": "assets/validated/solo/aigle_solo_v1.png"
     },
     {
       "id": "asset-lynx-solo-v1",
       "fr": "Le lynx",
       "en": "The Lynx",
       "type": "solo",
-      "file": "assets/validated/solo/lynx_solo_v1.png",
-      "sha256": "bfa6fb3cc0434ad7fed6fa0ba82ec9f8d0714d1a48418f7c6c14540d3c65bb34"
+      "file": "assets/validated/solo/lynx_solo_v1.png"
     },
     {
       "id": "asset-puma-solo-v1",
       "fr": "Le puma",
       "en": "The Mountain Lion",
       "type": "solo",
-      "file": "assets/validated/solo/puma_solo_v1.png",
-      "sha256": "7ca6cd37a9a7a412cd1dad80607801b169befbc0e89baf2f69e7b704a9a7fc13"
+      "file": "assets/validated/solo/puma_solo_v1.png"
     },
     {
       "id": "asset-loup-solo-v1",
       "fr": "Le loup",
       "en": "The Wolf",
       "type": "solo",
-      "file": "assets/validated/solo/loup_solo_v1.png",
-      "sha256": "b51cffe504c8c3c418b63b87e5818193e2205122f130f264cf42aa71fdbc7e1b"
+      "file": "assets/validated/solo/loup_solo_v1.png"
     },
     {
       "id": "asset-ours-solo-v1",
       "fr": "L'ours",
       "en": "The Bear",
       "type": "solo",
-      "file": "assets/validated/solo/ours_solo_v1.png",
-      "sha256": "218b19de9ed825678997592f8bcaf1b2ce3c22f987a82874a344e5f0e8087901"
+      "file": "assets/validated/solo/ours_solo_v1.png"
     },
     {
       "id": "asset-panthere-des-neiges-solo-v1",
       "fr": "La panthère des neiges",
       "en": "The Snow Leopard",
       "type": "solo",
-      "file": "assets/validated/solo/panthere-des-neiges_solo_v1.png",
-      "sha256": "8441666a655b0c8d758fef3a7d5a9e781784cb1a7461d40895a5a390a556ca03"
+      "file": "assets/validated/solo/panthere-des-neiges_solo_v1.png"
     },
     {
       "id": "asset-elan-solo-v1",
       "fr": "L'élan",
       "en": "The Moose",
       "type": "solo",
-      "file": "assets/validated/solo/elan_solo_v1.png",
-      "sha256": "ea3485d7e8c03125e79307bfeaf730e600e935502811626cfc28fe124bcaa64c"
+      "file": "assets/validated/solo/elan_solo_v1.png"
     },
     {
       "id": "asset-serpent-solo-v1",
       "fr": "Le serpent",
       "en": "The Snake",
       "type": "solo",
-      "file": "assets/validated/solo/serpent_solo_v1.png",
-      "sha256": "5ce7065041f3fbe5f5124e9fded304a38d53bf35d2c3593879cb2b54411a3901"
+      "file": "assets/validated/solo/serpent_solo_v1.png"
     },
     {
       "id": "asset-chouette-solo-v1",
       "fr": "La chouette",
       "en": "The Owl",
       "type": "solo",
-      "file": "assets/validated/solo/chouette_solo_v1.png",
-      "sha256": "ca5f5ec23ee2575ef75f4ae79ff31d878824bc48d2f56fca1ef6927a594e8437"
+      "file": "assets/validated/solo/chouette_solo_v1.png"
     },
     {
       "id": "asset-chien-de-berger-en-contexte-v2",
       "fr": "Le chien de berger",
       "en": "The Sheepdog",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/chien-de-berger_en-contexte_v2.png",
-      "sha256": "f4f338820c4444f40341c4314ca3fb64f60b591baa4caf76c6cafcbd27e82992"
+      "file": "assets/validated/en-contexte/chien-de-berger_en-contexte_v2.png"
     },
     {
       "id": "asset-loup-en-contexte-v4",
       "fr": "Le loup",
       "en": "The Wolf",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/loup_en-contexte_v4.png",
-      "sha256": "ab130754e707356cc3c13bdb60b5c96f56b086b678b2ef922b7476afe2cca197"
+      "file": "assets/validated/en-contexte/loup_en-contexte_v4.png"
     },
     {
       "id": "asset-ours-en-contexte-v4",
       "fr": "L'ours",
       "en": "The Bear",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/ours_en-contexte_v4.png",
-      "sha256": "1d4e32c8c68f836a217b9a9ac7cbfedf149942a7b1f97156543d0a544c838c5a"
+      "file": "assets/validated/en-contexte/ours_en-contexte_v4.png"
     },
     {
       "id": "asset-sapin-solo-v1",
       "fr": "Le sapin",
       "en": "The Christmas tree",
       "type": "solo",
-      "file": "assets/validated/solo/sapin_solo_v1.png",
-      "sha256": "49e2eb6dbaa914032f242fb687c7190dfd7738c78dfa6c124eb6647cc322d13d"
+      "file": "assets/validated/solo/sapin_solo_v1.png"
     },
     {
       "id": "asset-boule-de-noel-solo-v1",
       "fr": "La boule de Noël",
       "en": "The Christmas ornament",
       "type": "solo",
-      "file": "assets/validated/solo/boule-de-noel_solo_v1.png",
-      "sha256": "92f346ee1277d56125df730ac1d09d902d380dcef6265d599063a04a2a43aa3a"
+      "file": "assets/validated/solo/boule-de-noel_solo_v1.png"
     },
     {
       "id": "asset-etoile-solo-v1",
       "fr": "L’étoile",
       "en": "The star",
       "type": "solo",
-      "file": "assets/validated/solo/etoile_solo_v1.png",
-      "sha256": "dab668aaef6129b19d350734811b9de96cff52c2606e3b4a88e26f48a6c73292"
+      "file": "assets/validated/solo/etoile_solo_v1.png"
     },
     {
       "id": "asset-cloche-solo-v1",
       "fr": "La cloche",
       "en": "The bell",
       "type": "solo",
-      "file": "assets/validated/solo/cloche_solo_v1.png",
-      "sha256": "7c9b689d53f2b1ff1d629a05e2e9584f96892c6182961bc005045ccf08a75c13"
+      "file": "assets/validated/solo/cloche_solo_v1.png"
     },
     {
       "id": "asset-lutin-solo-v1",
       "fr": "Le lutin",
       "en": "The elf",
       "type": "solo",
-      "file": "assets/validated/solo/lutin_solo_v1.png",
-      "sha256": "32293d0afdd41850275ef906c4f798441a1285a5fa3525fee2a5188f64c5ef1e"
+      "file": "assets/validated/solo/lutin_solo_v1.png"
     },
     {
       "id": "asset-pere-noel-solo-v2",
       "fr": "Le Père Noël",
       "en": "Santa Claus",
       "type": "solo",
-      "file": "assets/validated/solo/pere_noel_solo_v2.png",
-      "sha256": "86fefefc15856bcf124df2d3ab3985a9db0cb87ee8e17996554903c6c6fc4ac5"
+      "file": "assets/validated/solo/pere_noel_solo_v2.png"
     },
     {
       "id": "asset-cadeau-solo-v1",
       "fr": "Le cadeau",
       "en": "The present",
       "type": "solo",
-      "file": "assets/validated/solo/cadeau_solo_v1.png",
-      "sha256": "b6ba618226da0e4860f7124c3d17e48ff68e54242a8cc190eb1abe0faafdc161"
+      "file": "assets/validated/solo/cadeau_solo_v1.png"
     },
     {
       "id": "asset-bonhomme-de-neige-solo-v1",
       "fr": "Le bonhomme de neige",
       "en": "The snowman",
       "type": "solo",
-      "file": "assets/validated/solo/bonhomme-de-neige_solo_v1.png",
-      "sha256": "a6b7aca22ba1611d71028219121a225938fa6e232cc3269bd1344e140f20146f"
+      "file": "assets/validated/solo/bonhomme-de-neige_solo_v1.png"
     },
     {
       "id": "asset-traineau-solo-v4",
       "fr": "Le traîneau",
       "en": "The sleigh",
       "type": "solo",
-      "file": "assets/validated/solo/traineau_solo_v4.png",
-      "sha256": "552dfad8d7d7ad11a95b812b188c7428f126cfdc25537a871e24bcea8e2aa721"
+      "file": "assets/validated/solo/traineau_solo_v4.png"
     },
     {
       "id": "asset-guirlande-solo-v2",
       "fr": "La guirlande",
       "en": "The garland",
       "type": "solo",
-      "file": "assets/validated/solo/guirlande_solo_v2.png",
-      "sha256": "73dce4cc3cc36891739a246d13132868766933cef27d8a3f132e3edcce438691"
+      "file": "assets/validated/solo/guirlande_solo_v2.png"
     },
     {
       "id": "asset-hotte-solo-v3",
       "fr": "La hotte",
       "en": "Santa’s sack",
       "type": "solo",
-      "file": "assets/validated/solo/hotte_solo_v3.png",
-      "sha256": "b871ae1cc0c3c45b227e34aa1f37445c1f55c5dbe8693c371f4550d89b1b9758"
+      "file": "assets/validated/solo/hotte_solo_v3.png"
     },
     {
       "id": "asset-sapin-contexte-v4",
       "fr": "Le sapin",
       "en": "The Christmas tree",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/sapin_contexte_v4.png",
-      "sha256": "c92436122d7aca9d16cf9b64b8d929b5f097e0d99ce9ab5e3307163ee003ed39"
+      "file": "assets/validated/en-contexte/sapin_contexte_v4.png"
     },
     {
       "id": "asset-boule-de-noel-contexte-v7",
       "fr": "La boule de Noël",
       "en": "The Christmas ornament",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/boule-de-noel_contexte_v7.png",
-      "sha256": "8542e5751d314edaccf7fb648da342e18ab047150ea644ec7661742ba5171011"
+      "file": "assets/validated/en-contexte/boule-de-noel_contexte_v7.png"
     },
     {
       "id": "asset-guirlande-contexte-v11",
       "fr": "La guirlande",
       "en": "The garland",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/guirlande_contexte_v11.png",
-      "sha256": "e5700e9b919171f9d5af1d20ebe5f0a9e5a9db809e41e9c0165fc621cb3e9e44"
+      "file": "assets/validated/en-contexte/guirlande_contexte_v11.png"
     },
     {
       "id": "asset-etoile-contexte-v5",
       "fr": "L’étoile",
       "en": "The star",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/etoile_contexte_v5.png",
-      "sha256": "479bd0cb9ef714741a4423fb6a39c3a4071b96df1d1466549b10dd3ab4d71eab"
+      "file": "assets/validated/en-contexte/etoile_contexte_v5.png"
     },
     {
       "id": "asset-cloche-contexte-v3",
       "fr": "La cloche",
       "en": "The bell",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/cloche_contexte_v3.png",
-      "sha256": "e8bf889d0ab39a90d95c63a8b578a6ea2bdc5ae3fcfe2f38a15592cb4fc1ff29"
+      "file": "assets/validated/en-contexte/cloche_contexte_v3.png"
     },
     {
       "id": "asset-lutin-contexte-v5",
       "fr": "Le lutin",
       "en": "The elf",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/lutin_contexte_v5.png",
-      "sha256": "dcda9828e86f26a68574307720c7ec16dddbdc3b3f8eb6aa6915d8383d5fabe4"
+      "file": "assets/validated/en-contexte/lutin_contexte_v5.png"
     },
     {
       "id": "asset-cadeau-contexte-v3",
       "fr": "Le cadeau",
       "en": "The present",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/cadeau_contexte_v3.png",
-      "sha256": "40b97c5ede3fd1e158afbe85f242144687f50da4bd56de0472602f8fa1de987e"
+      "file": "assets/validated/en-contexte/cadeau_contexte_v3.png"
     },
     {
       "id": "asset-pere-noel-contexte-v6",
       "fr": "Le Père Noël",
       "en": "Santa Claus",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/pere-noel_contexte_v6.png",
-      "sha256": "c70c3d3be885309add197daede8635bfb8743f69c311f0bc93db94313c138235"
+      "file": "assets/validated/en-contexte/pere-noel_contexte_v6.png"
     },
     {
       "id": "asset-hotte-contexte-v9",
       "fr": "La hotte",
       "en": "Santa’s sack",
       "type": "en-contexte",
-      "file": "assets/validated/en-contexte/hotte_contexte_v9.png",
-      "sha256": "e80d610288fc390a979fe33d6fe6f8795ec9f90cf658ac419140e87812a4bcb4"
+      "file": "assets/validated/en-contexte/hotte_contexte_v9.png"
     }
   ]
 }
