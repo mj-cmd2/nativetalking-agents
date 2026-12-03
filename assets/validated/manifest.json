@@ -293,6 +293,41 @@
       "en": "The workshop, the last present",
       "type": "scene",
       "file": "assets/validated/scene/noel_atelier_scene_v1.png"
+    },
+    {
+      "id": "asset-cerf-solo-v1",
+      "fr": "Le cerf",
+      "en": "The deer",
+      "type": "solo",
+      "file": "assets/validated/solo/cerf_solo_v1.png"
+    },
+    {
+      "id": "asset-cheminee-en-contexte-v1",
+      "fr": "La cheminée",
+      "en": "The fireplace",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/cheminee_en-contexte_v1.png"
+    },
+    {
+      "id": "asset-montagne-contexte-v1",
+      "fr": "La montagne",
+      "en": "The mountain",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/montagne_contexte_v1.png"
+    },
+    {
+      "id": "asset-neige-contexte-v1",
+      "fr": "La neige",
+      "en": "The snow",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/neige_contexte_v1.png"
+    },
+    {
+      "id": "asset-sapin-hiver-contexte-v1",
+      "fr": "Le sapin",
+      "en": "The fir tree",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/sapin_hiver_contexte_v1.png"
     }
   ]
 }
