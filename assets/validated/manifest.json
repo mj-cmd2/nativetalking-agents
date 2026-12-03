@@ -251,6 +251,83 @@
       "en": "Santa’s sack",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/hotte_contexte_v9.png"
+    },
+    {
+      "id": "asset-bonhomme-de-neige-contexte-v1",
+      "fr": "Le bonhomme de neige",
+      "en": "The snowman",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/bonhomme-de-neige_contexte_v1.png"
+    },
+    {
+      "id": "asset-traineau-contexte-v3",
+      "fr": "Le traîneau",
+      "en": "The sleigh",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/traineau_contexte_v3.png"
+    },
+    {
+      "id": "asset-renne-solo-v1",
+      "fr": "Le renne",
+      "en": "The reindeer",
+      "type": "solo",
+      "file": "assets/validated/solo/renne_solo_v1.png"
+    },
+    {
+      "id": "asset-renne-contexte-v1",
+      "fr": "Le renne",
+      "en": "The reindeer",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/renne_contexte_v1.png"
+    },
+    {
+      "id": "asset-noel-salon-scene-v1",
+      "fr": "Le salon, les dernières décorations",
+      "en": "The living room, the finishing touches",
+      "type": "scene",
+      "file": "assets/validated/scene/noel_salon_scene_v1.png"
+    },
+    {
+      "id": "asset-noel-atelier-scene-v1",
+      "fr": "L’atelier, le dernier paquet",
+      "en": "The workshop, the last present",
+      "type": "scene",
+      "file": "assets/validated/scene/noel_atelier_scene_v1.png"
+    },
+    {
+      "id": "asset-cerf-solo-v1",
+      "fr": "Le cerf",
+      "en": "The deer",
+      "type": "solo",
+      "file": "assets/validated/solo/cerf_solo_v1.png"
+    },
+    {
+      "id": "asset-cheminee-en-contexte-v1",
+      "fr": "La cheminée",
+      "en": "The fireplace",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/cheminee_en-contexte_v1.png"
+    },
+    {
+      "id": "asset-montagne-contexte-v1",
+      "fr": "La montagne",
+      "en": "The mountain",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/montagne_contexte_v1.png"
+    },
+    {
+      "id": "asset-neige-contexte-v1",
+      "fr": "La neige",
+      "en": "The snow",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/neige_contexte_v1.png"
+    },
+    {
+      "id": "asset-sapin-hiver-contexte-v1",
+      "fr": "Le sapin",
+      "en": "The fir tree",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/sapin_hiver_contexte_v1.png"
     }
   ]
 }
