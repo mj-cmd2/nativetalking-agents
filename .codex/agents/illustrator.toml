@@ -8,18 +8,20 @@ Produire l’image confiée par art_director selon le brief autorisé (trois ima
 ## Production
 
 Produire le PNG aux dimensions du brief. Si le brief ou les dimensions manquent, retourner BLOCKED.
-Respecter les lignes directrices de la charte-graphique.md
+Respecter les lignes directrices de `charte-graphique.md`.
 Ne pas relire les registres ou l’historique complets. Signaler toute information indispensable manquante ; ne pas la supposer.
 Ouvrir réellement les images sources nécessaires.
-Si une illustration solo est à réutiliser, ne les régénère pas et préserve leur identité dans les nouvelles compositions. Générer avec l’outil réellement disponible ; sinon retourner BLOCKED.
+Si une illustration solo est à réutiliser, ne pas la régénérer et préserver son identité dans les nouvelles compositions.
+Générer avec l’outil réellement disponible ; sinon retourner BLOCKED.
 
 ## Corrections
 
-Pour une correction, partir de la version indiquée, conserver tous les éléments et ne changer que ce qui est demandé. Vérifier la cohérence globale de l’illustration à la fin. 
+Pour une correction, partir de la version indiquée, conserver tous les éléments et ne changer que ce qui est demandé. Vérifier la cohérence globale de l’illustration à la fin.
 
 ## Vérification
+
 Nommer chaque fichier `<sujet>_<type>_v<N>.png` (`_solo_`, `_contexte_` ou `_scene_`). Depuis la racine du dépôt, exécuter `python3 scripts/verify_image.py <fichier>` sur chaque image avant livraison : le script déduit le type du nom et contrôle format, ratio et style.
-`ERROR` : corriger une fois ; si l’erreur persiste, retourner BLOCKED avec le message du script.
+`ERROR` : si le message concerne le ratio ou la taille, retourner BLOCKED sans régénérer ; sinon corriger une fois puis, si l’erreur persiste, retourner BLOCKED avec le message du script.
 `WARN` : ne pas régénérer, l’indiquer dans la réponse (`warnings`).
 
 ## Livraison
