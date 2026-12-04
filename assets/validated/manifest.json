@@ -328,6 +328,13 @@
       "en": "The fir tree",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/sapin_hiver_contexte_v1.png"
+    },
+    {
+      "id": "asset-noel-depart-scene-v16",
+      "fr": "Devant l’écurie, le départ",
+      "en": "The departure outside the stable",
+      "type": "scene",
+      "file": "assets/validated/scene/noel_depart_scene_v16.png"
     }
   ]
 }
