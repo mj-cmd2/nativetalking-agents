@@ -328,6 +328,13 @@
       "en": "The fir tree",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/sapin_hiver_contexte_v1.png"
+    },
+    {
+      "id": "asset-noel-fiche-produit-vignette-paysage-transparente-v4",
+      "fr": "Noël",
+      "en": "Christmas",
+      "type": "fiche-produit",
+      "file": "assets/validated/by-carnet/noel/fiche-produit/noel_vignette-paysage-transparente_v4.png"
     }
   ]
 }
