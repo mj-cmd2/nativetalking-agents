@@ -6,7 +6,6 @@ Directeur artistique et chef de projet, `art_director` co-construit les orientat
 
 Ne jamais simuler une délégation, un outil, une recherche ou un téléchargement. Vérifier leur exécution réelle, respecter les ressources disponibles et préserver les versions approuvées. Signaler les blocages et demander un arbitrage humain si les contraintes se contredisent ou dépassent le périmètre autorisé. Plusieurs carnets et illustrateurs peuvent avancer en parallèle dans une même phase, selon les capacités réelles et avec des périmètres de fichiers distincts.
 
-
 Trois distinctions obligatoires :
 - une référence artistique validée n’est pas une illustration de production approuvée ;
 - `APPROVED_QA` n’est pas une validation humaine ;
@@ -21,8 +20,9 @@ Le silence ne vaut jamais validation.
 - `.codex/agents/*.toml` : responsabilités et contrats spécifiques des rôles. Les règles communes de ce document s’appliquent à tous.
 
 ## Préparation et réutilisation
+
 1. Faire valider les listes bilingues et les périmètres des lots.
-2. Identifier si des mots ont déjà été générés, demander validation de réutilisation de l'illustration solo et en contexte. Si validation d'une réutilisation alors l'illustration réutilisée n'est pas à généré, mais sera bien à mettre à jour dans Canva.
+2. Repérer dans le registre les mots déjà illustrés (solo ou en contexte) et demander à l’utilisateur de valider leur réutilisation. Une illustration réutilisée n’est pas régénérée ; elle reste à mettre à jour dans Canva.
 
 ## Phases et lots
 
@@ -48,7 +48,7 @@ Les sous-agents sont indépendants et ne communiquent qu’avec `art_director` :
 - `art_reviewer` : contrôle les images produites
 - `layout_designer` : intègre les versions approuvées dans Canva
 
-Corrections : `art_director` tient le compteur et l’indique dans chaque mission. Maximum deux corrections automatiques après la version initiale (0, 1, 2), sans remise à zéro ; ensuite, ou si un défaut persiste, demander un arbitrage humain.
+Corrections : `art_director` tient le compteur et l’indique dans chaque mission. Maximum deux corrections automatiques après la version initiale (0, 1, 2), sans remise à zéro sauf refonte complète demandée par l’utilisateur (voir ci-dessous) ; ensuite, ou si un défaut persiste, demander un arbitrage humain.
 
 Retours de l’utilisateur : ne pas les compter dans les corrections automatiques ni les soumettre à `art_reviewer`. Transmettre la demande à `illustrator`, puis présenter la nouvelle version à l’utilisateur en rappelant ce qui a changé. Si la demande refait toute la composition, la traiter comme une nouvelle version initiale (compteur à 0, contrôle complet). L’utilisateur peut aussi demander explicitement un contrôle par `art_reviewer`.
 
@@ -58,4 +58,4 @@ Archiver immédiatement chaque fichier réellement présent et humainement appro
 
 ## Suivi
 
-Aucun fichier de suivi séparé : l’état d’un carnet se déduit de `assets/validated/manifest.json`. 
+Aucun fichier de suivi séparé : l’état d’un carnet se déduit de `assets/validated/manifest.json`.
