@@ -447,6 +447,27 @@
       "en": "The Dog",
       "type": "solo",
       "file": "assets/validated/solo/chien_solo_v1.png"
+    },
+    {
+      "id": "asset-chien-contexte-v1",
+      "fr": "Le chien",
+      "en": "The Dog",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/chien_contexte_v1.png"
+    },
+    {
+      "id": "asset-chat-contexte-v1",
+      "fr": "Le chat",
+      "en": "The Cat",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/chat_contexte_v1.png"
+    },
+    {
+      "id": "asset-lapin-contexte-v1",
+      "fr": "Le lapin",
+      "en": "The Rabbit",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/lapin_contexte_v1.png"
     }
   ]
 }
