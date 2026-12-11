@@ -356,6 +356,90 @@
       "en": "The Cat",
       "type": "solo",
       "file": "assets/validated/solo/chat_solo_v1.png"
+    },
+    {
+      "id": "asset-fete-solo-v3",
+      "fr": "Fête",
+      "en": "Party",
+      "type": "solo",
+      "file": "assets/validated/solo/fete_solo_v3.png"
+    },
+    {
+      "id": "asset-minuit-solo-v2",
+      "fr": "Minuit",
+      "en": "Midnight",
+      "type": "solo",
+      "file": "assets/validated/solo/minuit_solo_v2.png"
+    },
+    {
+      "id": "asset-horloge-solo-v3",
+      "fr": "Horloge",
+      "en": "Clock",
+      "type": "solo",
+      "file": "assets/validated/solo/horloge_solo_v3.png"
+    },
+    {
+      "id": "asset-calendrier-solo-v2",
+      "fr": "Calendrier",
+      "en": "Calendar",
+      "type": "solo",
+      "file": "assets/validated/solo/calendrier_solo_v2.png"
+    },
+    {
+      "id": "asset-janvier-solo-v2",
+      "fr": "Janvier",
+      "en": "January",
+      "type": "solo",
+      "file": "assets/validated/solo/janvier_solo_v2.png"
+    },
+    {
+      "id": "asset-voeux-solo-v2",
+      "fr": "Vœux",
+      "en": "Wishes",
+      "type": "solo",
+      "file": "assets/validated/solo/voeux_solo_v2.png"
+    },
+    {
+      "id": "asset-chapeau-solo-v1",
+      "fr": "Chapeau",
+      "en": "Hat",
+      "type": "solo",
+      "file": "assets/validated/solo/chapeau_solo_v1.png"
+    },
+    {
+      "id": "asset-ballon-solo-v1",
+      "fr": "Ballon",
+      "en": "Balloon",
+      "type": "solo",
+      "file": "assets/validated/solo/ballon_solo_v1.png"
+    },
+    {
+      "id": "asset-confettis-solo-v3",
+      "fr": "Confettis",
+      "en": "Confetti",
+      "type": "solo",
+      "file": "assets/validated/solo/confettis_solo_v3.png"
+    },
+    {
+      "id": "asset-danse-solo-v1",
+      "fr": "Danse",
+      "en": "Dancing",
+      "type": "solo",
+      "file": "assets/validated/solo/danse_solo_v1.png"
+    },
+    {
+      "id": "asset-feux-d-artifice-solo-v1",
+      "fr": "Feux d’artifice",
+      "en": "Fireworks",
+      "type": "solo",
+      "file": "assets/validated/solo/feux-d-artifice_solo_v1.png"
+    },
+    {
+      "id": "asset-musique-solo-v2",
+      "fr": "Musique",
+      "en": "Music",
+      "type": "solo",
+      "file": "assets/validated/solo/musique_solo_v2.png"
     }
   ]
 }
