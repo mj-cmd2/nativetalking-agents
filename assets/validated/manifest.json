@@ -342,6 +342,20 @@
       "en": "The Ferret",
       "type": "solo",
       "file": "assets/validated/solo/furet_solo_v1.png"
+    },
+    {
+      "id": "asset-lapin-solo-v1",
+      "fr": "Le lapin",
+      "en": "The Rabbit",
+      "type": "solo",
+      "file": "assets/validated/solo/lapin_solo_v1.png"
+    },
+    {
+      "id": "asset-chat-solo-v1",
+      "fr": "Le chat",
+      "en": "The Cat",
+      "type": "solo",
+      "file": "assets/validated/solo/chat_solo_v1.png"
     }
   ]
 }
