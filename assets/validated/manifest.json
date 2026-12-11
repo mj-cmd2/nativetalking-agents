@@ -440,6 +440,13 @@
       "en": "Music",
       "type": "solo",
       "file": "assets/validated/solo/musique_solo_v2.png"
+    },
+    {
+      "id": "asset-chien-solo-v1",
+      "fr": "Le chien",
+      "en": "The Dog",
+      "type": "solo",
+      "file": "assets/validated/solo/chien_solo_v1.png"
     }
   ]
 }
