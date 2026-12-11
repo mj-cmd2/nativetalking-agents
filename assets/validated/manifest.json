@@ -335,6 +335,13 @@
       "en": "Christmas",
       "type": "fiche-produit",
       "file": "assets/validated/by-carnet/noel/fiche-produit/noel_vignette-paysage-transparente_v4.png"
+    },
+    {
+      "id": "asset-furet-solo-v1",
+      "fr": "Le furet",
+      "en": "The Ferret",
+      "type": "solo",
+      "file": "assets/validated/solo/furet_solo_v1.png"
     }
   ]
 }
