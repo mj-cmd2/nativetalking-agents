@@ -657,6 +657,13 @@
       "en": "Christmas",
       "type": "couverture",
       "file": "assets/validated/by-carnet/noel/couverture/noel_couverture_v2.png"
+    },
+    {
+      "id": "asset-noel-depart-scene-v16",
+      "fr": "Devant l’écurie, le départ",
+      "en": "The departure outside the stable",
+      "type": "scene",
+      "file": "assets/validated/scene/noel_depart_scene_v16.png"
     }
   ]
 }
