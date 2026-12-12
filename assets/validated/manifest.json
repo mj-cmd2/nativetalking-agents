@@ -664,6 +664,20 @@
       "en": "The departure outside the stable",
       "type": "scene",
       "file": "assets/validated/scene/noel_depart_scene_v16.png"
+    },
+    {
+      "id": "asset-furet-contexte-v1",
+      "fr": "Le furet",
+      "en": "The Ferret",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/furet_contexte_v1.png"
+    },
+    {
+      "id": "asset-iguane-contexte-v1",
+      "fr": "L’iguane",
+      "en": "The Iguana",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/iguane_contexte_v1.png"
     }
   ]
 }
