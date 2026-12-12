@@ -489,6 +489,20 @@
       "en": "The Hamster",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/hamster_contexte_v1.png"
+    },
+    {
+      "id": "asset-calendrier-contexte-v4",
+      "fr": "Calendrier",
+      "en": "Calendar",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/calendrier_contexte_v4.png"
+    },
+    {
+      "id": "asset-voeux-contexte-v6",
+      "fr": "Vœux",
+      "en": "Wishes",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/voeux_contexte_v6.png"
     }
   ]
 }
