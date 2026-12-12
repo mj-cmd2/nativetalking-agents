@@ -685,6 +685,13 @@
       "en": "The Frog",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/grenouille_contexte_v2.png"
+    },
+    {
+      "id": "asset-nouvel-an-reveillon-scene-v3",
+      "fr": "Le réveillon, pile à minuit",
+      "en": "New Year’s Eve at Midnight",
+      "type": "scene",
+      "file": "assets/validated/scene/nouvel-an_reveillon_scene_v3.png"
     }
   ]
 }
