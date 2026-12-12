@@ -503,6 +503,34 @@
       "en": "Wishes",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/voeux_contexte_v6.png"
+    },
+    {
+      "id": "asset-fete-contexte-v2",
+      "fr": "Fête",
+      "en": "Party",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/fete_contexte_v2.png"
+    },
+    {
+      "id": "asset-horloge-contexte-v2",
+      "fr": "Horloge",
+      "en": "Clock",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/horloge_contexte_v2.png"
+    },
+    {
+      "id": "asset-minuit-contexte-v2",
+      "fr": "Minuit",
+      "en": "Midnight",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/minuit_contexte_v2.png"
+    },
+    {
+      "id": "asset-janvier-contexte-v1",
+      "fr": "Janvier",
+      "en": "January",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/janvier_contexte_v1.png"
     }
   ]
 }
