@@ -538,6 +538,13 @@
       "en": "Wishes",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/voeux_contexte_v7.png"
+    },
+    {
+      "id": "asset-chapeau-contexte-v2",
+      "fr": "Chapeau",
+      "en": "Hat",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/chapeau_contexte_v2.png"
     }
   ]
 }
