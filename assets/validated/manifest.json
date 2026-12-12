@@ -678,6 +678,13 @@
       "en": "The Iguana",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/iguane_contexte_v1.png"
+    },
+    {
+      "id": "asset-grenouille-contexte-v2",
+      "fr": "La grenouille",
+      "en": "The Frog",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/grenouille_contexte_v2.png"
     }
   ]
 }
