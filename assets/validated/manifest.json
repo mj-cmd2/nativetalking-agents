@@ -692,6 +692,13 @@
       "en": "New Year’s Eve at Midnight",
       "type": "scene",
       "file": "assets/validated/scene/nouvel-an_reveillon_scene_v3.png"
+    },
+    {
+      "id": "asset-nouvel-an-couverture-v1",
+      "fr": "Nouvel An",
+      "en": "New Year",
+      "type": "couverture",
+      "file": "assets/validated/by-carnet/nouvel-an/couverture/nouvel-an_couverture_v1.png"
     }
   ]
 }
