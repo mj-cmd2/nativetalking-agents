@@ -636,6 +636,20 @@
       "en": "The Snake",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/serpent_contexte_v1.png"
+    },
+    {
+      "id": "asset-musique-contexte-v3",
+      "fr": "Musique",
+      "en": "Music",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/musique_contexte_v3.png"
+    },
+    {
+      "id": "asset-danse-contexte-v3",
+      "fr": "Danse",
+      "en": "Dancing",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/danse_contexte_v3.png"
     }
   ]
 }
