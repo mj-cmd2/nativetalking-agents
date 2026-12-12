@@ -573,6 +573,13 @@
       "en": "The Parrot",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/perroquet_contexte_v3.png"
+    },
+    {
+      "id": "asset-feux-d-artifice-contexte-v2",
+      "fr": "Feux d’artifice",
+      "en": "Fireworks",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/feux-d-artifice_contexte_v2.png"
     }
   ]
 }
