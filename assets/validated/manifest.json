@@ -531,6 +531,13 @@
       "en": "January",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/janvier_contexte_v1.png"
+    },
+    {
+      "id": "asset-voeux-contexte-v7",
+      "fr": "Vœux",
+      "en": "Wishes",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/voeux_contexte_v7.png"
     }
   ]
 }
