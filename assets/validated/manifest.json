@@ -468,6 +468,27 @@
       "en": "The Rabbit",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/lapin_contexte_v1.png"
+    },
+    {
+      "id": "asset-cochon-d-inde-contexte-v1",
+      "fr": "Le cochon d’Inde",
+      "en": "The Guinea Pig",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/cochon-d-inde_contexte_v1.png"
+    },
+    {
+      "id": "asset-poisson-contexte-v1",
+      "fr": "Le poisson rouge",
+      "en": "The Goldfish",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/poisson_contexte_v1.png"
+    },
+    {
+      "id": "asset-hamster-contexte-v1",
+      "fr": "Le hamster",
+      "en": "The Hamster",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/hamster_contexte_v1.png"
     }
   ]
 }
