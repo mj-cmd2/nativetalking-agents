@@ -580,6 +580,62 @@
       "en": "Fireworks",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/feux-d-artifice_contexte_v2.png"
+    },
+    {
+      "id": "asset-hamster-solo-v1",
+      "fr": "Le hamster",
+      "en": "The Hamster",
+      "type": "solo",
+      "file": "assets/validated/solo/hamster_solo_v1.png"
+    },
+    {
+      "id": "asset-cochon-d-inde-solo-v1",
+      "fr": "Le cochon d’Inde",
+      "en": "The Guinea Pig",
+      "type": "solo",
+      "file": "assets/validated/solo/cochon-d-inde_solo_v1.png"
+    },
+    {
+      "id": "asset-iguane-solo-v1",
+      "fr": "L’iguane",
+      "en": "The Iguana",
+      "type": "solo",
+      "file": "assets/validated/solo/iguane_solo_v1.png"
+    },
+    {
+      "id": "asset-grenouille-solo-v1",
+      "fr": "La grenouille",
+      "en": "The Frog",
+      "type": "solo",
+      "file": "assets/validated/solo/grenouille_solo_v1.png"
+    },
+    {
+      "id": "asset-poisson-rouge-solo-v1",
+      "fr": "Le poisson rouge",
+      "en": "The Goldfish",
+      "type": "solo",
+      "file": "assets/validated/solo/poisson-rouge_solo_v1.png"
+    },
+    {
+      "id": "asset-perroquet-solo-v1",
+      "fr": "Le perroquet",
+      "en": "The Parrot",
+      "type": "solo",
+      "file": "assets/validated/solo/perroquet_solo_v1.png"
+    },
+    {
+      "id": "asset-tortue-solo-v1",
+      "fr": "La tortue",
+      "en": "The Turtle",
+      "type": "solo",
+      "file": "assets/validated/solo/tortue_solo_v1.png"
+    },
+    {
+      "id": "asset-serpent-contexte-v1",
+      "fr": "Le serpent",
+      "en": "The Snake",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/serpent_contexte_v1.png"
     }
   ]
 }
