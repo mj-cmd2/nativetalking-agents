@@ -559,6 +559,20 @@
       "en": "Balloon",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/ballon_contexte_v3.png"
+    },
+    {
+      "id": "asset-tortue-contexte-v3",
+      "fr": "La tortue",
+      "en": "The Turtle",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/tortue_contexte_v3.png"
+    },
+    {
+      "id": "asset-perroquet-contexte-v3",
+      "fr": "Le perroquet",
+      "en": "The Parrot",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/perroquet_contexte_v3.png"
     }
   ]
 }
