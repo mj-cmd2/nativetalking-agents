@@ -545,6 +545,20 @@
       "en": "Hat",
       "type": "en-contexte",
       "file": "assets/validated/en-contexte/chapeau_contexte_v2.png"
+    },
+    {
+      "id": "asset-confettis-contexte-v4",
+      "fr": "Confettis",
+      "en": "Confetti",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/confettis_contexte_v4.png"
+    },
+    {
+      "id": "asset-ballon-contexte-v3",
+      "fr": "Ballon",
+      "en": "Balloon",
+      "type": "en-contexte",
+      "file": "assets/validated/en-contexte/ballon_contexte_v3.png"
     }
   ]
 }
