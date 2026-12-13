@@ -741,6 +741,13 @@
       "en": "Pets",
       "type": "couverture",
       "file": "assets/validated/by-carnet/animaux-de-compagnie/couverture/animaux-de-compagnie_couverture_v1.png"
+    },
+    {
+      "id": "asset-animaux-de-compagnie-fond-carnet-v1",
+      "fr": "Fond du carnet Les animaux de compagnie",
+      "en": "Pets Coloring Book Background",
+      "type": "fiche-produit",
+      "file": "assets/validated/by-carnet/animaux-de-compagnie/fiche-produit/animaux-de-compagnie_fond-carnet_v1.png"
     }
   ]
 }
