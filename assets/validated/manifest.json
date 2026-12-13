@@ -755,6 +755,13 @@
       "en": "The Colored Dog",
       "type": "fiche-produit",
       "file": "assets/validated/by-carnet/animaux-de-compagnie/fiche-produit/animaux-de-compagnie_chien-colorie_v1.png"
+    },
+    {
+      "id": "asset-animaux-de-compagnie-fiche-produit-vignette-paysage-transparente-v1",
+      "fr": "Les animaux de compagnie",
+      "en": "Pets",
+      "type": "fiche-produit",
+      "file": "assets/validated/by-carnet/animaux-de-compagnie/fiche-produit/animaux-de-compagnie_vignette-paysage-transparente_v1.png"
     }
   ]
 }
