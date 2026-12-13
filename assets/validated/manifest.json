@@ -734,6 +734,13 @@
       "en": "The Terrarium",
       "type": "scene",
       "file": "assets/validated/scene/terrariums_scene_v4.png"
+    },
+    {
+      "id": "asset-animaux-de-compagnie-couverture-v1",
+      "fr": "Les animaux de compagnie",
+      "en": "Pets",
+      "type": "couverture",
+      "file": "assets/validated/by-carnet/animaux-de-compagnie/couverture/animaux-de-compagnie_couverture_v1.png"
     }
   ]
 }
