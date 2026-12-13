@@ -699,6 +699,20 @@
       "en": "New Year",
       "type": "couverture",
       "file": "assets/validated/by-carnet/nouvel-an/couverture/nouvel-an_couverture_v1.png"
+    },
+    {
+      "id": "asset-nouvel-an-fiche-produit-chapeau-colorie-v1",
+      "fr": "Chapeau de fête colorié",
+      "en": "Colored Party Hat",
+      "type": "fiche-produit",
+      "file": "assets/validated/by-carnet/nouvel-an/fiche-produit/nouvel-an_chapeau-colorie_v1.png"
+    },
+    {
+      "id": "asset-nouvel-an-fiche-produit-vignette-paysage-transparente-v1",
+      "fr": "Nouvel An",
+      "en": "New Year",
+      "type": "fiche-produit",
+      "file": "assets/validated/by-carnet/nouvel-an/fiche-produit/nouvel-an_vignette-paysage-transparente_v1.png"
     }
   ]
 }
