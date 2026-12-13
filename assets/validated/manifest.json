@@ -748,6 +748,13 @@
       "en": "Pets Coloring Book Background",
       "type": "fiche-produit",
       "file": "assets/validated/by-carnet/animaux-de-compagnie/fiche-produit/animaux-de-compagnie_fond-carnet_v1.png"
+    },
+    {
+      "id": "asset-animaux-de-compagnie-fiche-produit-chien-colorie-v1",
+      "fr": "Le chien colorié",
+      "en": "The Colored Dog",
+      "type": "fiche-produit",
+      "file": "assets/validated/by-carnet/animaux-de-compagnie/fiche-produit/animaux-de-compagnie_chien-colorie_v1.png"
     }
   ]
 }
