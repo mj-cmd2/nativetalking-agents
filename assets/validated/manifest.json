@@ -713,6 +713,27 @@
       "en": "New Year",
       "type": "fiche-produit",
       "file": "assets/validated/by-carnet/nouvel-an/fiche-produit/nouvel-an_vignette-paysage-transparente_v1.png"
+    },
+    {
+      "id": "asset-salon-scene-v3",
+      "fr": "Un après-midi au salon",
+      "en": "An Afternoon in the Living Room",
+      "type": "scene",
+      "file": "assets/validated/scene/salon_scene_v3.png"
+    },
+    {
+      "id": "asset-petits-compagnons-scene-v3",
+      "fr": "Le coin des petits compagnons",
+      "en": "The Small Pets’ Corner",
+      "type": "scene",
+      "file": "assets/validated/scene/petits-compagnons_scene_v3.png"
+    },
+    {
+      "id": "asset-terrariums-scene-v4",
+      "fr": "Le terrarium",
+      "en": "The Terrarium",
+      "type": "scene",
+      "file": "assets/validated/scene/terrariums_scene_v4.png"
     }
   ]
 }
